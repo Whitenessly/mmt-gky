@@ -1,0 +1,648 @@
+[
+  {
+    "id": 1089,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.89] FTP là từ viết tắt của:",
+    "options": [
+      "File Transfer Protocol",
+      "Folder Transfer Protocol",
+      "Protocol Transfer Program",
+      "Protocol Transfer Folder"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.89 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1090,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.90] HTTP là từ viết tắt của:",
+    "options": [
+      "HyperText Transmision Protocol",
+      "HyperText Transit Protocol",
+      "HyperText Transfer Protocol",
+      "HyperText Treat Protocol"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.90 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1091,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.91] Giao thức POP3 sử dụng cổng dịch vụ số:",
+    "options": [
+      "53",
+      "23",
+      "25",
+      "110"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.91 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1092,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.92] Dịch vụ DNS có chức năng chính là gì:",
+    "options": [
+      "Phân giải tên netbios",
+      "Phân giải tên miền (IP sang tên và ngược lại)",
+      "Phân giải địa chỉ MAC",
+      "Tất cả đều sai"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.92 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1093,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.93] Nhược điểm nếu xây dựng hệ thống dịch vụ tên miền (DNS) theo mô hình tập trung là:",
+    "options": [
+      "Nếu điểm tập trung bị hỏng, toàn bộ hệ thống sẽ bị tê liệt",
+      "Số lượng yêu cầu phục vụ tại điểm tập trung duy nhất sẽ rất lớn",
+      "Chi phí bảo trì hệ thống rất lớn",
+      "Tất cả câu trả lời trên"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.93 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1094,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.94] Số hiệu cổng (port) của giao thức truyền mail SMTP là:",
+    "options": [
+      "23",
+      "25",
+      "21",
+      "110"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.94 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1095,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.95] Giao thức truyền thông trong DNS sử dụng cổng dịch vụ số:",
+    "options": [
+      "21",
+      "25",
+      "53",
+      "110"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.95 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1096,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.96] Trong số các cặp giao thức và cổng dịch vụ sau, cặp nào là sai:",
+    "options": [
+      "SMTP:TCP Port 25",
+      "FTP:UDP Port 22",
+      "HTTP:TCP Port 80",
+      "DNS:UDP Port 53"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.96 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1097,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.97] Giao thức nào sau đây hoạt động trên nền giao thức UDP:",
+    "options": [
+      "ARP",
+      "DNS",
+      "Telnet",
+      "Tất cả các câu trên đều đúng"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.97 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1098,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.98] Khẳng định nào sau đây là đúng khi nói về ngôn ngữ đánh dấu siêu văn bản HTML:",
+    "options": [
+      "Là một thủ tục World Wide Web",
+      "Phương thức liên kết các file văn bản",
+      "Là công cụ soạn thảo trang thông tin Web",
+      "Giao diện Web"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.98 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1099,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.99] Khẳng định nào sau đây là đúng khi nói về tên gọi loại máy chủ cung cấp dịch vụ thư điện tử:",
+    "options": [
+      "Web Server",
+      "Mail Server",
+      "FTP Server",
+      "Proxy"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.99 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1100,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.100] Khẳng định nào sau đây là đúng khi nói về đơn vị dữ liệu của tầng Ứng dụng (Application):",
+    "options": [
+      "Message (Thông điệp)",
+      "Segment/ Datagram (Đoạn/Bó dữ liệu)",
+      "Packet (Gói dữ liệu)",
+      "Frame (Khung dữ liệu)"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.100 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1101,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.101] HTTP (Hypertex Transfer Protocol) là:",
+    "options": [
+      "Giao thức ứng dụng cho phép các máy tính giao tiếp với nhau qua Web và có khả năng liên kết các trang Web với nhau.",
+      "Giao thức tầng vận chuyển cho phép truyền tải các trang Web.",
+      "Một thành phần tên miền.",
+      "Giao diện Web."
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.101 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1102,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.102] Các giao thức ứng dụng hoạt động trên:",
+    "options": [
+      "Tầng trình diễn",
+      "Tầng phiên",
+      "Tầng ứng dụng",
+      "Tầng liên kết dữ liệu"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.102 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1103,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.103] HTTP làm nhiệm vụ gì:",
+    "options": [
+      "Cung cấp một cơ chế để lấy dữ liệu từ server chuyển đến client",
+      "Hiển thị các trang Web từ xa trên màn hình và giúp người dùng tương tác với chúng",
+      "Cung cấp giao diện người dùng như các nút bấm, thanh trượt,…",
+      "Cung cấp dữ liệu từ server sử dụng giao thức chuyển file (File Transport Protocol)"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.103 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1104,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.104] Trên Internet, email được gửi từ máy nguồn bằng cách thiết lập một kết nối TCP đến một cổng cụ thể trên máy đích. Cổng đó là:",
+    "options": [
+      "80",
+      "110",
+      "25",
+      "404"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.104 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1105,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.105] Giả sử có một bản ghi của dịch vụ DNS là (cnn.com, r1.infor.cnn.com, CNAME)",
+    "options": [
+      "cnn.com là tên viết tắt (rút gọn) của r1.infor.cnn.com",
+      "r1.infor.cnn.com là tên viết tắt (rút gọn) của cnn.com",
+      "Cả A và B đều đúng",
+      "Cả A và B đều sai"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.105 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1106,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.106] Giao thức được sử dụng để 2 bên truyền file là:",
+    "options": [
+      "HTTP",
+      "FTP",
+      "SMTP",
+      "SNMP"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.106 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1107,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.107] Giả sử có một bản ghi của dịch vụ DNS là (alpha.com, 123.4.5.7, NS). Chọn câu trả lời đúng:",
+    "options": [
+      "123.4.5.7 là địa chỉ IP của máy alpha.com",
+      "alpha.com là một tên miền, không phải là một máy",
+      "123.4.5.7 là địa chỉ IP của máy phục vụ thư (mail server) có tên miền là google.com",
+      "Tất cả đều sai"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.107 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1108,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.108] Giả sử tất cả các máy tính thuê bao Internet của FPT khi truy cập vào website google.com đều bị chuyển hướng sang một trang web khác. Các máy tính thuê bao các ISP khác không gặp tình huống này. Nguyên nhân gây ra lỗi lớn nhất sẽ là:",
+    "options": [
+      "Các máy tính bị nhiễm virus",
+      "Website google bị lỗi",
+      "DNS server của FPT bị lỗi",
+      "Router ra ngoài của ISP FPT bị lỗi"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.108 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1109,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.109] Các Web client thường được gọi là gì:",
+    "options": [
+      "Netscape Navigator",
+      "Browers",
+      "Mosaic",
+      "HTML interpreter (trình thông dịch HTML)"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.109 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1110,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.110] Web server thường sử dụng phần mềm chạy trên:",
+    "options": [
+      "Cổng 25",
+      "Cổng 404",
+      "Cổng 125",
+      "Cổng 80"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.110 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1111,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.111] Để thiết kế một trang Web như chúng ta vẫn thấy trên màn hình (các định dạng font chữ, màu sắc, các hiệu ứng đồ họa, các đường liên kết), người ta đã phát triển một kiểu định dạng đặc biệt. Định dạng trang chuẩn được dùng trong Web là:",
+    "options": [
+      "HTTP",
+      "Mosaic",
+      "HTML",
+      "Netscape"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.111 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1112,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.112] Phát biểu nào sau đây đúng về giao thức HTTP:",
+    "options": [
+      "Phiên bản giao thức luôn được đặt trong tất cả thông điệp",
+      "Tất cả các tiêu đề đều dưới dạng text",
+      "Tất cả dữ liệu đều truyền dưới dạng văn bản (text)",
+      "A và B"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.112 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1113,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.113] Trong những thông điệp HTTP trả lời dưới đây, thông điệp nào đúng:",
+    "options": [
+      "200 \"OK\"",
+      "201 \"Moved Permanently\"",
+      "404 \"Not Modified\"",
+      "20 \"Not Implemented\""
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.113 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1114,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.114] Những thông điệp nào dưới đây được giao thức POP3 hỗ trợ:",
+    "options": [
+      "Kiểm chứng (Authorization)",
+      "Đọc một thư (Retrieving a message)",
+      "Xoá một thư",
+      "Tất cả đều đúng"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.114 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1115,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.115] Giao thức nào thuộc tầng Application:",
+    "options": [
+      "IP",
+      "HTTP",
+      "NFS",
+      "TCP"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.115 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1116,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.116] Cho biết ứng dụng nào thuộc loại Client/Server:",
+    "options": [
+      "WinWord",
+      "WWW (World Wide Web)",
+      "Excel",
+      "Photoshop"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.116 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1117,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.117] Mã 404 trong thông điệp trả lời từ Web server cho Web client có ý nghĩa:",
+    "options": [
+      "Server không hiểu yêu cầu của client",
+      "Đối tượng client yêu cầu không có",
+      "Không có câu trả lời nào đúng",
+      "Yêu cầu của Client không hợp lệ"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.117 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1118,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.118] Giao thức được sử dụng để truyền thư giữa các máy chủ phục vụ thư (Mail server) là:",
+    "options": [
+      "HTTP",
+      "FTP",
+      "SMTP",
+      "POP"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.118 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1119,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.119] Ứng dụng nào sử dụng mô hình client/server:",
+    "options": [
+      "Bit Torrent",
+      "Email, Web",
+      "Skype",
+      "KaZaA"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.119 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1120,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.120] Ứng dụng nào sử dụng mô hình P2P:",
+    "options": [
+      "Telnet",
+      "Email",
+      "Web",
+      "Skype"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.120 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1121,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.121] Các ứng dụng dùng giao thức TCP:",
+    "options": [
+      "Web, truyền file, Email",
+      "Web, DNS, điện thoại Internet",
+      "Hội thảo từ xa, điện thoại Internet, streaming media",
+      "Telnet, DNS, Email"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.121 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1122,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.122] Các ứng dụng dùng giao thức UDP:",
+    "options": [
+      "Web, truyền file, Email",
+      "Web, DNS, điện thoại Internet",
+      "Hội thảo từ xa, điện thoại Internet, streaming media",
+      "Telnet, DNS, Email"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.122 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1123,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.123] Định danh (identifier) của tiến trình bao gồm:",
+    "options": [
+      "Địa chỉ IP của host",
+      "Địa chỉ IP và số hiệu cổng liên kết với tiến trình trên host",
+      "Địa chỉ IP nguồn và địa chỉ IP đích",
+      "Địa chỉ IP nguồn, số hiệu cổng nguồn, địa chỉ IP đích, số hiệu cổng đích"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.123 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1124,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.124] Đâu là một URL:",
+    "options": [
+      "www.someschool.edu",
+      "192.168.1.1",
+      "…/someDept/pic.gif",
+      "www.someschool.edu/someDept/pic.gif"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.124 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1125,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.125] RTT (Round Trip Time) là:",
+    "options": [
+      "Thời gian khởi tạo kết nối TCP",
+      "Thời gian để gửi một gói nhỏ đi từ client đến server",
+      "Thời gian để gửi một gói nhỏ đi từ client đến server và quay lại",
+      "Thời gian truyền file"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.125 (Phần 3: Tầng Ứng Dụng)."
+  },
+  {
+    "id": 1126,
+    "exam_type": "ngan_hang",
+    "chapter": 3,
+    "chapter_code": "nh_3",
+    "chapter_title": "Phần 3: Tầng Ứng Dụng",
+    "category": "Tầng Ứng Dụng",
+    "question": "[Câu 1.126] Trong cơ sở dữ liệu của DNS lưu trữ các resource record (RR) có dạng:",
+    "options": [
+      "(name, value, type, ttl)",
+      "(value, name, ttl, type)",
+      "(value, ttl, name, type)",
+      "(name, type, ttl, value)"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.126 (Phần 3: Tầng Ứng Dụng)."
+  }
+]

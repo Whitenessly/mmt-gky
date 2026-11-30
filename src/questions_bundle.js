@@ -1,4 +1,4 @@
-// Tự động tổng hợp từ src/de_goc và src/de_nangcao để hỗ trợ chạy local file:// không bị lỗi CORS
+// Tự động tổng hợp từ src/de_goc, src/de_nangcao và src/ngan_hang để hỗ trợ chạy local file:// không bị lỗi CORS
 window.MMT_QUESTIONS_BUNDLE = {
   "de_goc": {
     "de_1": [
@@ -4782,6 +4782,5056 @@ window.MMT_QUESTIONS_BUNDLE = {
         ],
         "correct": 0,
         "explanation": "Khi hai máy nối cùng switch và cổng đều sáng đèn nhưng không ping được: Nguyên nhân số 1 trong thực hành là hai cổng switch đã bị gán vào hai VLAN khác nhau (ví dụ PC1 thuộc VLAN 10, PC2 thuộc VLAN 20). Vì mỗi VLAN là một miền quảng bá độc lập, switch tầng 2 sẽ chặn hoàn toàn mọi lưu lượng giữa chúng; muốn thông nhau bắt buộc phải cấu hình định tuyến liên VLAN (Inter-VLAN routing)."
+      }
+    ]
+  },
+  "ngan_hang": {
+    "phan_1_khai_niem_co_ban": [
+      {
+        "id": 1001,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.1] Các mạng máy tính được thiết kế và cài đặt theo quan điểm:",
+        "options": [
+          "Có cấu trúc đa tầng",
+          "Nhiều tầng",
+          "Theo lớp",
+          "Tập hợp"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.1 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1002,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.2] Khi sử dụng mạng máy tính ta sẽ thu được các lợi ích:",
+        "options": [
+          "Chia sẻ tài nguyên (ổ cứng, cơ sở dữ liệu, máy in, các phần mềm tiện ích...)",
+          "Quản lý tập trung",
+          "Tận dụng năng lực xử lý của các máy tính rỗi kết hợp lại để thực hiện các công việc lớn",
+          "Tất cả đều đúng"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.2 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1003,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.3] Đơn vị cơ bản đo tốc độ truyền dữ liệu là:",
+        "options": [
+          "Bit",
+          "Byte",
+          "Bps (bit per second)",
+          "Hz"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.3 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1004,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.4] Quá trình dữ liệu di chuyển từ hệ thống máy tính này sang hệ thống máy tính khác phải trải qua giai đoạn nào:",
+        "options": [
+          "Phân tích dữ liệu",
+          "Nén dữ liệu",
+          "Đóng gói",
+          "Lọc dữ liệu"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.4 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1005,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.5] Kết nối mạng sử dụng các giao thức khác nhau bằng các:",
+        "options": [
+          "Bộ chuyển tiếp",
+          "Cổng giao tiếp",
+          "SONET",
+          "Bộ định tuyến Mẫu 2"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.5 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1006,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.6] Nhược điểm của mạng dạng hình sao (Star) là:",
+        "options": [
+          "Khó cài đặt và bảo trì",
+          "Khó khắc phục khi lỗi cáp xảy ra, và ảnh hưởng tới các nút mạng khác",
+          "Cần quá nhiều cáp để kết nối tới nút mạng trung tâm",
+          "Không có khả năng thay đổi khi đã lắp đặt"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.6 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1007,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.7] Đặc điểm của mạng dạng Bus:",
+        "options": [
+          "Tất cả các nút mạng kết nối vào nút mạng trung tâm (ví dụ như Hub)",
+          "Tất cả các nút kết nối trên cùng một đường truyền vật lý",
+          "Tất cả các nút mạng đều kết nối trực tiếp với nhau",
+          "Mỗi nút mạng kết nối với 2 nút mạng còn lại"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.7 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1008,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.8] Trong kỹ thuật chuyển mạch kênh, trước khi trao đổi thông tin, hệ thống sẽ thiết lập kết nối giữa 2 thực thể bằng một:",
+        "options": [
+          "Đường truyền vật lý",
+          "Kết nối ảo",
+          "Đường ảo",
+          "Đường truyền logic"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.8 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1009,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.9] Kết nối liên mạng các mạng LAN, WAN, MAN độc lập với nhau bằng các thiết bị có chức năng:",
+        "options": [
+          "Kiểm soát lỗi, kiểm soát luồng",
+          "Định tuyến",
+          "Điều khiển liên kết",
+          "Điều khiển lưu lượng và đồng bộ hoá"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.9 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1010,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.10] Cáp UTP Cat5e sử dụng đầu nối:",
+        "options": [
+          "RJ - 58",
+          "BNC",
+          "RJ - 45",
+          "ST"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.10 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1011,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.11] Cáp UTP Cat 5 có bao nhiêu đôi cáp:",
+        "options": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.11 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1012,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.12] Đặc điểm quan trọng của kiến trúc mạng client/server (khách/chủ):",
+        "options": [
+          "Client/server là kiến trúc phân cấp, client đóng vai trò yêu cầu và server đáp ứng lại các yêu cầu đó.",
+          "Server là host luôn hoạt động, thường có IP cố định, có nhóm các server để chia sẻ công việc. Client có kết nối không liên tục, địa chỉ IP có thể thay đổi, truyền thông với server và thường không truyền thông trực tiếp với client khác.",
+          "Câu A và B đều đúng",
+          "Câu A và B đều sai"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.12 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1013,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.13] Khẳng định nào sau đây là đúng khi nói về mạng có cấu trúc điểm- điểm:",
+        "options": [
+          "Mạng quảng bá",
+          "Nối từng cặp node lại với nhau theo một hình học xác định",
+          "Mạng lưu và chuyển tiếp (Store - and - Forward)",
+          "Các node trung gian: tiếp nhận, lưu trữ tạm thời và gửi tiếp thông tin"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.13 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1014,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.14] Khẳng định nào sau đây là đúng khi nói về nhược điểm của mạng có cấu trúc điểm- điểm:",
+        "options": [
+          "Khả năng đụng độ thông tin (collision) thấp",
+          "Hiệu suất sử dụng đường truyền thấp, chiếm dụng nhiều tài nguyên",
+          "Độ trễ lớn, tốn nhiều thời gian để thiết lập đường truyền và xử lý tại các node",
+          "Tốc độ trao đổi thông tin thấp"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.14 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1015,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.15] Khẳng định nào sau đây là đúng khi nói về đặc trưng của mạng quảng bá:",
+        "options": [
+          "Tất cả các node cùng truy nhập chung trên một đường truyền vật lý",
+          "Nối từng cặp node lại với nhau theo một hình học xác định",
+          "Các node trung gian: tiếp nhận, lưu trữ tạm thời và gửi tiếp thông tin",
+          "Khả năng đụng độ thông tin (collision) thấp"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.15 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1016,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.16] Khẳng định nào sau đây là đúng khi nói về mạng chuyển mạch kênh:",
+        "options": [
+          "Thiết lập liên kết vật lý, truyền dữ liệu và giải phóng liên kết giữa 2 thực thể",
+          "Thiết lập liên kết logic, truyền dữ liệu và giải phóng liên kết giữa 2 thực thể",
+          "Truyền dữ liệu giữa 2 thực thể",
+          "Thiết lập liên kết và giải phóng liên kết giữa 2 thực thể"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.16 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1017,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.17] Khẳng định nào sau đây là đúng khi nói về mạng chuyển mạch gói:",
+        "options": [
+          "Gói tin lưu chuyển trên các kết nối logic",
+          "Gói tin lưu chuyển trên các kết nối vật lý",
+          "Gói tin lưu chuyển độc lập hướng đích",
+          "Gói tin lưu chuyển trên các kết nối logic hướng đích và trên một đường có thể có nhiều gói tin cùng lưu chuyển"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.17 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1018,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.18] Khẳng định nào sau đây là đúng khi nói về quá trình phân mảnh gói tin:",
+        "options": [
+          "Làm giảm thời gian xử lý",
+          "Làm tăng tính linh hoạt của mạng",
+          "Ảnh hưởng đến tốc độ trao đổi dữ liệu trong mạng",
+          "Tăng tốc độ trao đổi thông tin trong mạng"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.18 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1019,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.19] Khẳng định nào sau đây là đúng khi nói về truyền dữ liệu theo phương thức hướng liên kết:",
+        "options": [
+          "Có độ tin cậy cao, đảm bảo chất lượng dịch vụ và có xác nhận",
+          "Không cần độ tin cậy cao, chất lượng dịch vụ thấp",
+          "Có xác nhận, không kiểm soát lỗi, kiểm soát luồng",
+          "Độ tin cậy cao, không xác nhận"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.19 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1020,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.20] Khẳng định nào sau đây là đúng nói về cấu trúc vật lý của mạng:",
+        "options": [
+          "Giao thức mạng (Protocol)",
+          "Hình trạng mạng (Topology )",
+          "Phương tiện truyền",
+          "Các dịch vụ mạng"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.20 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1021,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.21] Mạng Internet là:",
+        "options": [
+          "Mạng của các máy tính toàn cầu kết nối lại với nhau theo giao thức TCP/IP",
+          "Mạng diện rộng",
+          "Mạng máy tính toàn cầu",
+          "Mạng của các mạng con kết nối lại với nhau"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.21 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1022,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.22] Trong mạng hình BUS, tất cả các trạm truy nhập ngẫu nhiên vào:",
+        "options": [
+          "Đường truyền chung",
+          "Máy chủ mạng",
+          "Bộ nhớ đệm",
+          "Các thiết bị kết nối mạng"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.22 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1023,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.23] Mạng LAN hình sao (STAR) khi có sự cố:",
+        "options": [
+          "Sẽ ngừng hoạt động toàn bộ hệ thống",
+          "Không ảnh hưởng tới hoạt động toàn bộ hệ thống",
+          "Chỉ ảnh hướng đến trạm có sự cố",
+          "Chỉ ảnh hướng đến một phần của hệ thống"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.23 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1024,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.24] Với kiểu kết nối mạng theo dạng hình sao (Star), khi một trạm trong mạng ngưng hoạt động thì các trạm còn lại:",
+        "options": [
+          "Hoạt động bình thường",
+          "Đều ngưng hoạt động",
+          "Hoạt động không ổn định",
+          "Các câu trên đều sai"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.24 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1025,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.25] Hình trạng mạng nào cho phép tất cả các cặp thiết bị đều có 1 đường nối vật lý trực tiếp:",
+        "options": [
+          "Star (dạng sao)",
+          "Bus (dạng đường trục)",
+          "Mesh (dạng lưới)",
+          "Hierarchical (dạng phân cấp)"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.25 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1026,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.26] Về nguyên tắc cơ bản, dùng cáp UTP Cat5e nào sau đây để kết nối trực tiếp giữa 2 PC với nhau:",
+        "options": [
+          "Cáp thẳng",
+          "Cáp chéo",
+          "Cáp cuộn",
+          "Cả 3 loại trên"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.26 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1027,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.27] Kết quả nào sau đây không đúng:",
+        "options": [
+          "163 chuyển sang nhị phân sẽ có giá trị là: 10100011",
+          "111 chuyển sang nhị phân sẽ có giá trị là : 01110011",
+          "125 chuyển sang nhị phân sẽ có giá trị là : 01111101",
+          "178 chuyển sang nhị phân sẽ có giá trị là : 10110010"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.27 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1028,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.28] Kiểu mạng nào được hạn chế ở cấp tòa cao ốc hay một công sở:",
+        "options": [
+          "GAN",
+          "WAN",
+          "MAN",
+          "LAN"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.28 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1029,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.29] Chiều dài tối đa của một đoạn trong kiến trúc 100Base-TX:",
+        "options": [
+          "3 km",
+          "100 mét",
+          "550 mét",
+          "25 mét"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.29 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1030,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.30] Xét về tỷ lệ lỗi trên đường truyền dữ liệu thì loại mạng nào cao nhất:",
+        "options": [
+          "MAN",
+          "WAN",
+          "Internet",
+          "LAN"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.30 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1031,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.31] Độ dài tối đa cho phép khi sử dụng dây cáp mạng UTP là bao nhiêu mét:",
+        "options": [
+          "100",
+          "200",
+          "350",
+          "400"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.31 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1032,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.32] Quá trình dữ liệu di chuyển từ hệ thống máy tính này sang hệ thống máy tính khác phải trải qua giai đoạn nào:",
+        "options": [
+          "Phân tích dữ liệu",
+          "Lọc dữ liệu",
+          "Đóng gói dữ liệu",
+          "Kiểm thử dữ liệu"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.32 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1033,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.33] Khi nối mạng giữa 2 máy tính, thường sử dụng loại cáp nào để nối trực tiếp giữa chúng:",
+        "options": [
+          "Cáp quang",
+          "Cáp UTP thẳng",
+          "Cáp STP",
+          "Cáp UTP chéo"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.33 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1034,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.34] Các quy tắc điều quản việc truyền thông máy tính được gọi là:",
+        "options": [
+          "Các giao thức",
+          "Các dịch vụ",
+          "Các hệ điều hành mạng",
+          "Các thiết bị mang tải"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.34 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1035,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.35] Hai kiểu máy tính khác nhau có thể truyền thông nếu:",
+        "options": [
+          "Chúng cài đặt cùng hệ điều hành mạng",
+          "Chúng tuân thủ theo mô hình OSI",
+          "Chúng cùng dùng giao thức TCP/IP",
+          "Chúng có phần cứng giống nhau"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.35 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1036,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.36] Để kết nối hai máy tính với nhau ta có thể sử dụng:",
+        "options": [
+          "Hub",
+          "Switch",
+          "Nối cáp trực tiếp",
+          "Tất cả đều đúng"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.36 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1037,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.37] Biễu diễn số 125 từ cơ số decimal sang cơ số binary:",
+        "options": [
+          "01111101",
+          "01101111",
+          "01011111",
+          "1111101"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.37 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1038,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.38] Số nhị phân nào dưới đây có giá trị là 164:",
+        "options": [
+          "10100100",
+          "10010010",
+          "11000100",
+          "10101010"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.38 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1039,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.39] Thiết bị nào hoạt động ở tầng Vật lý:",
+        "options": [
+          "Switch",
+          "Card mạng",
+          "Hub và repeater",
+          "Router"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.39 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1040,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.40] Môi trường truyền tin thông thuờng trong mạng máy tính là:",
+        "options": [
+          "Các loại cáp như: UTP, STP, cáp điện thoại, cáp quang,...",
+          "Sóng hồng ngoại",
+          "Tất cả môi trườngng nêu trên",
+          "Không cái gì đúng"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.40 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1041,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.41] Các thành phần tạo nên mạng là:",
+        "options": [
+          "Máy tính, hub, switch",
+          "Network adapter, cable",
+          "Protocol",
+          "Tất cả đều đúng"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.41 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1042,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.42] Khẳng định nào sau đây là đúng khi nói về đặc tính để phân biệt một tế bào (cell) và một gói tin:",
+        "options": [
+          "Các tế bào nhỏ hơn một gói tin",
+          "Các tế bào không có địa chỉ vật lý",
+          "Các tế bào có độ dài cố định",
+          "Các gói tin có độ dài cố định"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.42 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1043,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.43] Protocol là:",
+        "options": [
+          "Các qui tắc để cho phép các máy tính có thể giao tiếp được với nhau",
+          "Một trong những thành phần không thể thiếu trong hệ thống mạng",
+          "A và B sai",
+          "A và B đúng"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.43 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1044,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.44] Thiết bị nào sau đây được sử dụng tại trung tâm của mạng hình sao:",
+        "options": [
+          "Switch, Brigde",
+          "Netcard",
+          "Port",
+          "Repeater"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.44 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1045,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.45] Kiến trúc một mạng LAN có thể là:",
+        "options": [
+          "RING",
+          "BUS",
+          "STAR",
+          "Có thể sử dụng riêng hoặc phối hợp cả A, B và C"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.45 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1046,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.46] Giá trị của 11101101 (giá trị các bit nhị phân) trong cơ số 16 là:",
+        "options": [
+          "CB",
+          "ED",
+          "CF",
+          "EC"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.46 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1047,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.47] Mô tả nào sau đây dành cho mạng hình sao (star):",
+        "options": [
+          "Truyền dữ liệu qua cáp đồng trục",
+          "Mỗi nút mạng đều kết nối trực tiếp với tất cả các nút khác",
+          "Có một nút trung tâm và các nút mạng khác kết nối đến",
+          "Các nút mạng sử dụng chung một đường cáp"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.47 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1048,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.48] Loại cáp nào được sử dụng phổ biến nhất hiện nay:",
+        "options": [
+          "Cáp đồng trục",
+          "Cáp STP",
+          "Cáp UTP (CAT 5)",
+          "Cáp quang"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.48 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1049,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.49] Giao thức mạng nào dưới đây được sử dụng trong mạng cục bộ LAN:",
+        "options": [
+          "TCP/IP",
+          "NetBIOS",
+          "IPX",
+          "Tất cả các câu trên"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.49 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1050,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.50] Khẳng định nào sau đây là đúng khi nói về giao thức sử dụng trên cáp sợi quang:",
+        "options": [
+          "Frame Relay",
+          "FDDI",
+          "SONET",
+          "Cả B và C đều đúng"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.50 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1051,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.51] Các chuẩn Internet là:",
+        "options": [
+          "TCP và UDP",
+          "ACK và NAK",
+          "RFC và IETF",
+          "FDM và TDM"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.51 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1052,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.52] Giải thông (bandwidth) là:",
+        "options": [
+          "Tốc độ truyền dữ liệu trên đường truyền",
+          "Độ đo phạm vi tần số mà đường truyền có thể đáp ứng được",
+          "Độ đo sự yếu đi của tín hiệu trên đường truyền",
+          "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.52 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1053,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.53] Thông lượng (throughput) là:",
+        "options": [
+          "Tốc độ truyền dữ liệu trên đường truyền",
+          "Độ đo phạm vi tần số mà đường truyền có thể đáp ứng được",
+          "Độ đo sự yếu đi của tín hiệu trên đường truyền",
+          "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.53 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1054,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.54] Độ suy hao là:",
+        "options": [
+          "Tốc độ truyền dữ liệu trên đường truyền",
+          "Độ đo phạm vi tần số mà đường truyền có thể đáp ứng được",
+          "Độ đo sự yếu đi của tín hiệu trên đường truyền",
+          "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.54 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1055,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.55] Độ nhiễu điện từ là:",
+        "options": [
+          "Tốc độ truyền dữ liệu trên đường truyền",
+          "Độ đo phạm vi tần số mà đường truyền có thể đáp ứng được",
+          "Độ đo sự yếu đi của tín hiệu trên đường truyền",
+          "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.55 (Phần 1: Các Khái Niệm Cơ Bản)."
+      },
+      {
+        "id": 1056,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.56] Truyền dẫn theo dải cơ sở (baseband):",
+        "options": [
+          "Toàn bộ khả năng đường truyền được dành cho một kênh thông duy nhất",
+          "Hai kênh truyền thông cùng phân chia giải thông của đường truyền",
+          "Ba kênh truyền thông cùng phân chia giải thông của đường truyền",
+          "Nhiều kênh truyền thông cùng phân chia giải thông của đường truyền"
+        ],
+        "correct": 0,
+        "explanation": "Truyền dẫn dải cơ sở (Baseband) sử dụng toàn bộ băng thông của đường truyền cho một kênh tín hiệu số duy nhất tại một thời điểm."
+      },
+      {
+        "id": 1057,
+        "exam_type": "ngan_hang",
+        "chapter": 1,
+        "chapter_code": "nh_1",
+        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "category": "Khái Niệm Cơ Bản",
+        "question": "[Câu 1.57] Truyền dẫn theo dải rộng (broadband):",
+        "options": [
+          "Toàn bộ khả năng đường truyền được dành cho một kênh thông duy nhất",
+          "Hai kênh truyền thông cùng phân chia giải thông của đường truyền",
+          "Ba kênh truyền thông cùng phân chia giải thông của đường truyền",
+          "Nhiều kênh truyền thông cùng phân chia giải thông của đường truyền"
+        ],
+        "correct": 3,
+        "explanation": "Truyền dẫn dải rộng (Broadband) chia băng thông đường truyền thành nhiều kênh tần số để truyền đồng thời nhiều tín hiệu (ghép kênh phân chia tần số FDM)."
+      }
+    ],
+    "phan_2_osi_tcpip": [
+      {
+        "id": 1058,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.58] Thứ tự của các tầng trong mô hình tham chiếu OSI:",
+        "options": [
+          "Physical, Data Link, Network, Transport, System, Presentation, Application",
+          "Physical, Data Link, Network, Transport, Session, Presentation, Application",
+          "Physical, Data Link, Network, Transform, Session, Presentation, Application",
+          "Presentation, Data Link, Network, Transport, Session, Physical, Application"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.58 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1059,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.59] Thứ tự các tầng từ cao đến thấp trong mô hình TCP/IP:",
+        "options": [
+          "Application, Internet, Transport, Network Access",
+          "Application, Network Access, Transport, Internet",
+          "Application, Transport, Internet, Network Access",
+          "Transport, Internet, Application, Network Access"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.59 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1060,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.60] Thứ tự đúng của các đơn vị dữ liệu trong mô hình TCP/IP:",
+        "options": [
+          "Data, Frame, Segment, Packet, Bit",
+          "Data, Segment, Frame, Packet, Bit",
+          "Data, Packet, Frame, Segment, Bit",
+          "Data, Segment, Packet, Frame, Bit"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.60 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1061,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.61] Thứ tự các tầng của mô hình OSI theo thứ tự từ trên xuống là:",
+        "options": [
+          "Ứng dụng, Trình diễn, Phiên, Giao vận, Liên kết, Mạng, Vật lý",
+          "Ứng dụng, Trình diễn, Phiên, Mạng, Giao vận, Liên kết, Vật lý",
+          "Ứng dụng, Trình diễn, Phiên, Giao vận, Mạng, Liên kết, Vật lý",
+          "Ứng dụng, Trình diễn, Giao vận, Phiên, Liên kết, Mạng, Vật lý"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.61 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1062,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.62] Chức năng của tầng trình diễn là chuyển đổi:",
+        "options": [
+          "Ngôn ngữ người sử dụng về ngôn ngữ chung của mạng",
+          "Cấu trúc thông tin về cấu trúc khung",
+          "Khuôn dạng của gói tin",
+          "Các phiên truyền thông giữa các thực thể"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.62 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1063,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.63] Chức năng của tầng giao vận là:",
+        "options": [
+          "Vận chuyển thông tin giữa các máy chủ (End to End)",
+          "Kiểm soát lỗi và luồng dữ liệu",
+          "Đóng gói và vận chuyển thông tin",
+          "Phân mảnh và đóng gói dữ liệu"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.63 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1064,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.64] Chức năng của tầng mạng là:",
+        "options": [
+          "Thực hiện chọn đường",
+          "Thực hiện chuyển mạch",
+          "Kiểm soát lỗi và luồng dữ liệu",
+          "Đóng gói dữ liệu"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.64 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1065,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.65] Chức năng của tầng liên kết dữ liệu là:",
+        "options": [
+          "Tạo khung thông tin (Frame)",
+          "Đóng gói dữ liệu",
+          "Chọn đường",
+          "Vận chuyển thông tin giữa các máy chủ (End to End)"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.65 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1066,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.66] Chức năng của tầng vật lý là:",
+        "options": [
+          "Đảm bảo các yêu cầu truyền/nhận các chuỗi bit qua các phương tiện vật lý",
+          "Kiểm soát lỗi và luồng dữ liệu",
+          "Tạo khung thông tin",
+          "Phân mảnh và đóng gói dữ liệu"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.66 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1067,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.67] Khi kết nối máy tính từ nhà vào ISP thông qua đường dây điện thoại, tín hiệu trên đường điện thoại sẽ thuộc về tầng:",
+        "options": [
+          "Giao vận",
+          "Mạng",
+          "Liên kết dữ liệu",
+          "Vật lý"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.67 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1068,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.68] Theo mô hình OSI, định dạng ảnh JPG nằm ở tầng:",
+        "options": [
+          "Ứng dụng",
+          "Phiên",
+          "Trình diễn",
+          "Mạng"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.68 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1069,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.69] Mô hình OSI chia hoạt động truyền thông thành mấy tầng:",
+        "options": [
+          "7 tầng",
+          "5 tầng.",
+          "4 tầng",
+          "3 tầng."
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.69 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1070,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.70] Các tầng của mô hình OSI theo thứ tự từ dưới lên là:",
+        "options": [
+          "Vật lý, TCP, IP, Mạng, Giao vận, Phiên, Trình diễn và Ứng dụng",
+          "Vật lý, Liên kết dữ liệu, Giao vận, Mạng, Phiên, Trình diễn và Ứng dụng.",
+          "Vật lý, Liên kết dữ liệu, Mạng, Giao vận, Phiên, Trình diễn và Ứng dụng.",
+          "Vật lý, Liên kết dữ liệu, Mạng, TCP, IP, Phiên và Ứng dụng."
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.70 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1071,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.71] Tầng nào xác định giao diện giữa người sử dụng và môi trường OSI:",
+        "options": [
+          "Tầng ứng dụng",
+          "Tầng trình diễn",
+          "Tầng phiên",
+          "Tầng vận chuyển"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.71 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1072,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.72] Tầng nào dưới đây thiết lập, duy trì, huỷ bỏ \"các giao dịch\" giữa các thực thể đầu cuối:",
+        "options": [
+          "Tầng mạng",
+          "Tầng liên kết dữ liệu",
+          "Tầng phiên",
+          "Tầng vật lý"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.72 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1073,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.73] Tầng nào thực hiện việc chuyển giao các thông điệp giữa các tiến trình trên các thiết bị:",
+        "options": [
+          "Tầng mạng",
+          "Tầng giao vận",
+          "Tầng liên kết dữ liệu",
+          "Tầng phiên"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.73 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1074,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.74] Điều khiển các cuộc liên lạc là chức năng của tầng nào:",
+        "options": [
+          "Vật lý",
+          "Tầng mạng",
+          "Tầng phiên",
+          "Tầng trình diễn"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.74 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1075,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.75] Trong mô hình OSI, tầng nào thực hiện việc chọn đường và chuyển tiếp thông tin:",
+        "options": [
+          "Network",
+          "Transport",
+          "Session",
+          "Data link"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.75 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1076,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.76] Trong mô hình OSI, việc mở và đóng các cuộc hội thoại giữa các máy tính là trách nhiệm của:",
+        "options": [
+          "Tầng phiên",
+          "Tầng giao vận",
+          "Tầng liên kết dữ liệu",
+          "Tầng vật lý"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.76 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1077,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.77] Trong mô hình OSI, đâu là mối quan hệ của một tầng (N) đối với tầng bên trên nó (N+1):",
+        "options": [
+          "Tầng N cung cấp các dịch vụ cho tầng N+1",
+          "Tầng N+1 bổ sung một phần đầu vào thông tin nhận được từ tầng N",
+          "Tầng N vận dụng các dịch vụ do tầng N+1 cung cấp",
+          "Tầng N không có tác động gì lên tầng N+1"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.77 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1078,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.78] Trong mô hình mạng Internet, chuẩn UNICODE (cho việc mã hoá các ký tự) sẽ nằm ở tầng:",
+        "options": [
+          "Ứng dụng",
+          "Giao vận",
+          "Mạng",
+          "Liên kết dữ liệu"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.78 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1079,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.79] Theo mô hình OSI, định dạng ảnh JPG nằm ở tầng:",
+        "options": [
+          "Ứng dụng",
+          "Phiên",
+          "Trình diễn",
+          "Mạng"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.79 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1080,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.80] Đơn vị dữ liệu ở tầng presentation là:",
+        "options": [
+          "Byte",
+          "Data",
+          "Frame",
+          "Packet"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.80 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1081,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.81] Chọn chức năng của tầng Presentation:",
+        "options": [
+          "Mã hoá dữ liệu và nén dữ liệu",
+          "Cung cấp các dịch vụ mạng người dùng",
+          "Đánh địa chỉ",
+          "Tất cả đều sai"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.81 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1082,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.82] Tầng nào trong mô hình OSI chịu trách nhiệm mã hoá dữ liệu:",
+        "options": [
+          "Application",
+          "Presentation",
+          "Session",
+          "Transport"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.82 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1083,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.83] Tầng nào trong mô hình OSI làm việc với các tín hiệu điện:",
+        "options": [
+          "Data Link",
+          "Network",
+          "Physical",
+          "Transport"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.83 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1084,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.84] Mô hình TCP/IP chia hoạt động truyền thông thành mấy tầng:",
+        "options": [
+          "7 tầng",
+          "6 tầng.",
+          "4 tầng",
+          "3 tầng."
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.84 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1085,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.85] Thứ tự các tầng từ thấp đến cao trong mô hình TCP/IP:",
+        "options": [
+          "Ứng dụng, Mạng, Giao vận, Truy nhập mạng",
+          "Mạng, Giao vận, Truy nhập mạng, Ứng dụng",
+          "Truy nhập mạng, Mạng, Giao vận, Ứng dụng",
+          "Truy nhập mạng, Giao vận, Mạng, Ứng dụng"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.85 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1086,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.86] Đơn vị dữ liệu ở tầng Data link là:",
+        "options": [
+          "Byte",
+          "Data",
+          "Frame",
+          "Packet"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.86 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1087,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.87] Đơn vị dữ liệu ở tầng Internet là:",
+        "options": [
+          "Byte",
+          "Data",
+          "Frame",
+          "Datagram"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.87 (Phần 2: Mô Hình OSI và TCP/IP)."
+      },
+      {
+        "id": 1088,
+        "exam_type": "ngan_hang",
+        "chapter": 2,
+        "chapter_code": "nh_2",
+        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "category": "Mô Hình OSI & TCP/IP",
+        "question": "[Câu 1.88] Chức năng của tầng ứng dụng là:",
+        "options": [
+          "Tạo khung thông tin (Frame)",
+          "Đóng gói dữ liệu",
+          "Cung cấp các phương tiện để người dùng có thể truy nhập được vào môi trường mạng",
+          "Vận chuyển thông tin giữa các máy chủ (End to End)"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.88 (Phần 2: Mô Hình OSI và TCP/IP)."
+      }
+    ],
+    "phan_3_tang_ung_dung": [
+      {
+        "id": 1089,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.89] FTP là từ viết tắt của:",
+        "options": [
+          "File Transfer Protocol",
+          "Folder Transfer Protocol",
+          "Protocol Transfer Program",
+          "Protocol Transfer Folder"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.89 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1090,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.90] HTTP là từ viết tắt của:",
+        "options": [
+          "HyperText Transmision Protocol",
+          "HyperText Transit Protocol",
+          "HyperText Transfer Protocol",
+          "HyperText Treat Protocol"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.90 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1091,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.91] Giao thức POP3 sử dụng cổng dịch vụ số:",
+        "options": [
+          "53",
+          "23",
+          "25",
+          "110"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.91 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1092,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.92] Dịch vụ DNS có chức năng chính là gì:",
+        "options": [
+          "Phân giải tên netbios",
+          "Phân giải tên miền (IP sang tên và ngược lại)",
+          "Phân giải địa chỉ MAC",
+          "Tất cả đều sai"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.92 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1093,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.93] Nhược điểm nếu xây dựng hệ thống dịch vụ tên miền (DNS) theo mô hình tập trung là:",
+        "options": [
+          "Nếu điểm tập trung bị hỏng, toàn bộ hệ thống sẽ bị tê liệt",
+          "Số lượng yêu cầu phục vụ tại điểm tập trung duy nhất sẽ rất lớn",
+          "Chi phí bảo trì hệ thống rất lớn",
+          "Tất cả câu trả lời trên"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.93 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1094,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.94] Số hiệu cổng (port) của giao thức truyền mail SMTP là:",
+        "options": [
+          "23",
+          "25",
+          "21",
+          "110"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.94 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1095,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.95] Giao thức truyền thông trong DNS sử dụng cổng dịch vụ số:",
+        "options": [
+          "21",
+          "25",
+          "53",
+          "110"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.95 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1096,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.96] Trong số các cặp giao thức và cổng dịch vụ sau, cặp nào là sai:",
+        "options": [
+          "SMTP:TCP Port 25",
+          "FTP:UDP Port 22",
+          "HTTP:TCP Port 80",
+          "DNS:UDP Port 53"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.96 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1097,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.97] Giao thức nào sau đây hoạt động trên nền giao thức UDP:",
+        "options": [
+          "ARP",
+          "DNS",
+          "Telnet",
+          "Tất cả các câu trên đều đúng"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.97 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1098,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.98] Khẳng định nào sau đây là đúng khi nói về ngôn ngữ đánh dấu siêu văn bản HTML:",
+        "options": [
+          "Là một thủ tục World Wide Web",
+          "Phương thức liên kết các file văn bản",
+          "Là công cụ soạn thảo trang thông tin Web",
+          "Giao diện Web"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.98 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1099,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.99] Khẳng định nào sau đây là đúng khi nói về tên gọi loại máy chủ cung cấp dịch vụ thư điện tử:",
+        "options": [
+          "Web Server",
+          "Mail Server",
+          "FTP Server",
+          "Proxy"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.99 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1100,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.100] Khẳng định nào sau đây là đúng khi nói về đơn vị dữ liệu của tầng Ứng dụng (Application):",
+        "options": [
+          "Message (Thông điệp)",
+          "Segment/ Datagram (Đoạn/Bó dữ liệu)",
+          "Packet (Gói dữ liệu)",
+          "Frame (Khung dữ liệu)"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.100 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1101,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.101] HTTP (Hypertex Transfer Protocol) là:",
+        "options": [
+          "Giao thức ứng dụng cho phép các máy tính giao tiếp với nhau qua Web và có khả năng liên kết các trang Web với nhau.",
+          "Giao thức tầng vận chuyển cho phép truyền tải các trang Web.",
+          "Một thành phần tên miền.",
+          "Giao diện Web."
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.101 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1102,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.102] Các giao thức ứng dụng hoạt động trên:",
+        "options": [
+          "Tầng trình diễn",
+          "Tầng phiên",
+          "Tầng ứng dụng",
+          "Tầng liên kết dữ liệu"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.102 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1103,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.103] HTTP làm nhiệm vụ gì:",
+        "options": [
+          "Cung cấp một cơ chế để lấy dữ liệu từ server chuyển đến client",
+          "Hiển thị các trang Web từ xa trên màn hình và giúp người dùng tương tác với chúng",
+          "Cung cấp giao diện người dùng như các nút bấm, thanh trượt,…",
+          "Cung cấp dữ liệu từ server sử dụng giao thức chuyển file (File Transport Protocol)"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.103 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1104,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.104] Trên Internet, email được gửi từ máy nguồn bằng cách thiết lập một kết nối TCP đến một cổng cụ thể trên máy đích. Cổng đó là:",
+        "options": [
+          "80",
+          "110",
+          "25",
+          "404"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.104 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1105,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.105] Giả sử có một bản ghi của dịch vụ DNS là (cnn.com, r1.infor.cnn.com, CNAME)",
+        "options": [
+          "cnn.com là tên viết tắt (rút gọn) của r1.infor.cnn.com",
+          "r1.infor.cnn.com là tên viết tắt (rút gọn) của cnn.com",
+          "Cả A và B đều đúng",
+          "Cả A và B đều sai"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.105 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1106,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.106] Giao thức được sử dụng để 2 bên truyền file là:",
+        "options": [
+          "HTTP",
+          "FTP",
+          "SMTP",
+          "SNMP"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.106 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1107,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.107] Giả sử có một bản ghi của dịch vụ DNS là (alpha.com, 123.4.5.7, NS). Chọn câu trả lời đúng:",
+        "options": [
+          "123.4.5.7 là địa chỉ IP của máy alpha.com",
+          "alpha.com là một tên miền, không phải là một máy",
+          "123.4.5.7 là địa chỉ IP của máy phục vụ thư (mail server) có tên miền là google.com",
+          "Tất cả đều sai"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.107 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1108,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.108] Giả sử tất cả các máy tính thuê bao Internet của FPT khi truy cập vào website google.com đều bị chuyển hướng sang một trang web khác. Các máy tính thuê bao các ISP khác không gặp tình huống này. Nguyên nhân gây ra lỗi lớn nhất sẽ là:",
+        "options": [
+          "Các máy tính bị nhiễm virus",
+          "Website google bị lỗi",
+          "DNS server của FPT bị lỗi",
+          "Router ra ngoài của ISP FPT bị lỗi"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.108 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1109,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.109] Các Web client thường được gọi là gì:",
+        "options": [
+          "Netscape Navigator",
+          "Browers",
+          "Mosaic",
+          "HTML interpreter (trình thông dịch HTML)"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.109 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1110,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.110] Web server thường sử dụng phần mềm chạy trên:",
+        "options": [
+          "Cổng 25",
+          "Cổng 404",
+          "Cổng 125",
+          "Cổng 80"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.110 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1111,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.111] Để thiết kế một trang Web như chúng ta vẫn thấy trên màn hình (các định dạng font chữ, màu sắc, các hiệu ứng đồ họa, các đường liên kết), người ta đã phát triển một kiểu định dạng đặc biệt. Định dạng trang chuẩn được dùng trong Web là:",
+        "options": [
+          "HTTP",
+          "Mosaic",
+          "HTML",
+          "Netscape"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.111 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1112,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.112] Phát biểu nào sau đây đúng về giao thức HTTP:",
+        "options": [
+          "Phiên bản giao thức luôn được đặt trong tất cả thông điệp",
+          "Tất cả các tiêu đề đều dưới dạng text",
+          "Tất cả dữ liệu đều truyền dưới dạng văn bản (text)",
+          "A và B"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.112 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1113,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.113] Trong những thông điệp HTTP trả lời dưới đây, thông điệp nào đúng:",
+        "options": [
+          "200 \"OK\"",
+          "201 \"Moved Permanently\"",
+          "404 \"Not Modified\"",
+          "20 \"Not Implemented\""
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.113 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1114,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.114] Những thông điệp nào dưới đây được giao thức POP3 hỗ trợ:",
+        "options": [
+          "Kiểm chứng (Authorization)",
+          "Đọc một thư (Retrieving a message)",
+          "Xoá một thư",
+          "Tất cả đều đúng"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.114 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1115,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.115] Giao thức nào thuộc tầng Application:",
+        "options": [
+          "IP",
+          "HTTP",
+          "NFS",
+          "TCP"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.115 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1116,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.116] Cho biết ứng dụng nào thuộc loại Client/Server:",
+        "options": [
+          "WinWord",
+          "WWW (World Wide Web)",
+          "Excel",
+          "Photoshop"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.116 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1117,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.117] Mã 404 trong thông điệp trả lời từ Web server cho Web client có ý nghĩa:",
+        "options": [
+          "Server không hiểu yêu cầu của client",
+          "Đối tượng client yêu cầu không có",
+          "Không có câu trả lời nào đúng",
+          "Yêu cầu của Client không hợp lệ"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.117 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1118,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.118] Giao thức được sử dụng để truyền thư giữa các máy chủ phục vụ thư (Mail server) là:",
+        "options": [
+          "HTTP",
+          "FTP",
+          "SMTP",
+          "POP"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.118 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1119,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.119] Ứng dụng nào sử dụng mô hình client/server:",
+        "options": [
+          "Bit Torrent",
+          "Email, Web",
+          "Skype",
+          "KaZaA"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.119 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1120,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.120] Ứng dụng nào sử dụng mô hình P2P:",
+        "options": [
+          "Telnet",
+          "Email",
+          "Web",
+          "Skype"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.120 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1121,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.121] Các ứng dụng dùng giao thức TCP:",
+        "options": [
+          "Web, truyền file, Email",
+          "Web, DNS, điện thoại Internet",
+          "Hội thảo từ xa, điện thoại Internet, streaming media",
+          "Telnet, DNS, Email"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.121 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1122,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.122] Các ứng dụng dùng giao thức UDP:",
+        "options": [
+          "Web, truyền file, Email",
+          "Web, DNS, điện thoại Internet",
+          "Hội thảo từ xa, điện thoại Internet, streaming media",
+          "Telnet, DNS, Email"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.122 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1123,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.123] Định danh (identifier) của tiến trình bao gồm:",
+        "options": [
+          "Địa chỉ IP của host",
+          "Địa chỉ IP và số hiệu cổng liên kết với tiến trình trên host",
+          "Địa chỉ IP nguồn và địa chỉ IP đích",
+          "Địa chỉ IP nguồn, số hiệu cổng nguồn, địa chỉ IP đích, số hiệu cổng đích"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.123 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1124,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.124] Đâu là một URL:",
+        "options": [
+          "www.someschool.edu",
+          "192.168.1.1",
+          "…/someDept/pic.gif",
+          "www.someschool.edu/someDept/pic.gif"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.124 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1125,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.125] RTT (Round Trip Time) là:",
+        "options": [
+          "Thời gian khởi tạo kết nối TCP",
+          "Thời gian để gửi một gói nhỏ đi từ client đến server",
+          "Thời gian để gửi một gói nhỏ đi từ client đến server và quay lại",
+          "Thời gian truyền file"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.125 (Phần 3: Tầng Ứng Dụng)."
+      },
+      {
+        "id": 1126,
+        "exam_type": "ngan_hang",
+        "chapter": 3,
+        "chapter_code": "nh_3",
+        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "category": "Tầng Ứng Dụng",
+        "question": "[Câu 1.126] Trong cơ sở dữ liệu của DNS lưu trữ các resource record (RR) có dạng:",
+        "options": [
+          "(name, value, type, ttl)",
+          "(value, name, ttl, type)",
+          "(value, ttl, name, type)",
+          "(name, type, ttl, value)"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.126 (Phần 3: Tầng Ứng Dụng)."
+      }
+    ],
+    "phan_4_tang_giao_van": [
+      {
+        "id": 1127,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.127] Những giao thức nào sau đây thuộc tầng vận chuyển (Transport Layer) trong mô hình TCP/IP:",
+        "options": [
+          "UDP",
+          "IP",
+          "TCP",
+          "Cả A và C đều đúng"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.127 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1128,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.128] Giao thức nào cung cấp tính năng vận chuyển gói tin có độ tin cậy cao:",
+        "options": [
+          "UDP",
+          "TCP",
+          "ARP",
+          "IP"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.128 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1129,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.129] Trường Window trong header của gói TCP liên quan đến:",
+        "options": [
+          "Kích thước bộ nhớ khả dụng",
+          "Hệ điều hành",
+          "Kích thước màn hình",
+          "Tất cả đều sai"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.129 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1130,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.130] Gói tin TCP yêu cầu kết nối sẽ có giá trị của các cờ:",
+        "options": [
+          "RST=1, SYN=1",
+          "ACK=1, SYN=1",
+          "ACK=0, SYN=1",
+          "FIN=1, SYN=0"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.130 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1131,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.131] TCP và UDP hoạt động ở tầng nào trong mô hình OSI:",
+        "options": [
+          "Session (Tầng 5)",
+          "Transport (Tầng 4)",
+          "Network (Tầng 3)",
+          "Data Link (Tầng 2)"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.131 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1132,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.132] Khẳng định nào sau đây là đúng khi nói về kỹ thuật sử dụng băng thông hiệu quả:",
+        "options": [
+          "Điều khiển luồng cửa sổ tĩnh",
+          "Điều khiển luồng tốc độ đảm bảo",
+          "Điều khiển luồng cửa sổ động",
+          "Điều khiển luồng tốc độ động"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.132 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1133,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.133] Giao thức TCP hoạt động cùng tầng với những giao thức nào:",
+        "options": [
+          "ARP, RARP",
+          "UDP",
+          "TELNET, FTP",
+          "IP, ARP"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.133 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1134,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.134] Các giao thức TCP và UDP hoạt động ở tầng nào:",
+        "options": [
+          "Application",
+          "Network",
+          "Transport",
+          "Presentation"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.134 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1135,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.135] Giao thức UDP được sử dụng cho những ứng dụng:",
+        "options": [
+          "Có yêu cầu liên kết",
+          "Đòi hỏi độ tin cậy cao",
+          "Yêu cầu độ trễ nhỏ",
+          "Không đòi hỏi độ tin cậy cao"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.135 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1136,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.136] Tầng giao vận Host to Host hoạt động bởi giao thức:",
+        "options": [
+          "TCP",
+          "IP",
+          "ICMP",
+          "ARP"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.136 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1137,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.137] Trong gói dữ liệu UDP (UDP segment), vùng dữ liệu thực sự bắt đầu từ byte thứ:",
+        "options": [
+          "4",
+          "5",
+          "8",
+          "9"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.137 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1138,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.138] Đẳng thức nào sau đây mô tả chính xác nhất giao thức UDP:",
+        "options": [
+          "UDP = IP",
+          "UDP = TCP - (tính tin cậy)",
+          "UDP = ICMP + (phân kênh theo địa chỉ cổng)",
+          "UDP = TCP – IP"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.138 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1139,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.139] Để phát hiện lỗi trong gói tin, người ta sử dụng kỹ thuật:",
+        "options": [
+          "Số thứ tự (sequence number)",
+          "Số thứ tự ghi nhận (acknowledgement number)",
+          "Bộ định thời (timer)",
+          "Checksum"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.139 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1140,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.140] Khi thực thể TCP gửi một gói SYNACK segment với trường Acknowledgement Number = 100, điều này có nghĩa là:",
+        "options": [
+          "Gói dữ liệu nó gửi đi bắt đầu bằng byte thứ 100 trong dòng dữ liệu",
+          "Byte dữ liệu đầu tiên trong dòng dữ liệu sẽ gửi đi có số thứ tự là 100",
+          "Nó sẽ gửi từ byte thứ 100",
+          "Nó hy vọng nhận được dữ liệu bắt đầu bằng byte có số thứ tự 100"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.140 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1141,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.141] Giao thức giao vận chạy phía trên IP mà không cần thiết lập kết nối trước khi truyền là:",
+        "options": [
+          "UDP",
+          "TCP",
+          "HTTP",
+          "FTP"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.141 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1142,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.142] Giao thức TCP có thể xử lý:",
+        "options": [
+          "Gói tin bị mất",
+          "Các gói tin bị trùng lặp",
+          "Các gói tin không theo thứ tự",
+          "Tất cả các phương án trên"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.142 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1143,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.143] Checksum trong gói dữ liệu UDP có độ dài:",
+        "options": [
+          "4 bit",
+          "8 bit",
+          "16 bit",
+          "32 bit"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.143 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1144,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.144] Vị trí dữ liệu thực sự trong gói dữ liệu TCP bắt đầu từ byte:",
+        "options": [
+          "40",
+          "32",
+          "5",
+          "Không xác định"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.144 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1145,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.145] Giả sử thực thể TCP A cần gửi 1500 byte cho thực thể giao vận B. Gói thứ nhất chứa 1000 byte dữ liệu, trường Sequence Number của gói này là 100. Trường Sequence Number của gói thứ hai sẽ là:",
+        "options": [
+          "1101",
+          "1100",
+          "500",
+          "501"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.145 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1146,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.146] Với giao thức TCP, bên nhận sẽ thông báo lại cho bên gửi về số lượng tối đa dữ liệu mà nó có thể nhận được. Giá trị này được xác định tại trường:",
+        "options": [
+          "Sequence Number",
+          "Acknowledgement Number",
+          "Rcvr Number",
+          "Header length"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.146 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1147,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.147] Sau khi thực thể TCP gửi đi gói SYN segment với trường Sequence Number = 100, nó nhận được gói ACKSYN với truờng Sequence Number = 200. Trường Acknowledgment Number của gói ACKSYN này sẽ là:",
+        "options": [
+          "100",
+          "101",
+          "200",
+          "201"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.147 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1148,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.148] Giả sử ứng dụng tạo ra một thông điệp 60 byte. Thông điệp này được đặt trong TCP segment rồi sau đó là IP datagram. Giả sử cả gói TCP lẫn gói IP không có trường dữ liệu đặc biệt (Optional = 0). Trong mỗi IP datagram sẽ chứa bao nhiêu phần trăm dữ liệu thật sự:",
+        "options": [
+          "20%",
+          "40%",
+          "60%",
+          "80%"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.148 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1149,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.149] TCP port mặc định được sử dụng cho FTP server có giá trị là bao nhiêu:",
+        "options": [
+          "20 và 21",
+          "80 và 8080",
+          "110 và 80",
+          "8080 và 1080"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.149 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1150,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.150] Trong gói dữ liệu UDP (UDP segment), địa chỉ dùng để xác định tiến trình nhận nằm ở:",
+        "options": [
+          "Byte 1 và 2",
+          "Byte 3 và 4",
+          "Byte 5 và 6",
+          "Không xác định"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.150 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1151,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.151] Các protocol TCP và UDP hoạt động ở tầng nào trong các tầng sau đây:",
+        "options": [
+          "Transport",
+          "Network",
+          "Application",
+          "Presentation"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.151 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1152,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.152] Giao thức TCP làm việc ở tầng nào của mô hình OSI:",
+        "options": [
+          "Tầng ứng dụng",
+          "Tầng giao vận",
+          "Tầng mạng",
+          "Tầng liên kết dữ liệu"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.152 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1153,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.153] Giao thức nào dưới đây không đảm bảo dữ liệu gửi đi có tới máy nhận hoàn chỉnh hay không:",
+        "options": [
+          "TCP",
+          "ASP",
+          "UDP",
+          "ARP"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.153 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1154,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.154] Các giao thức của tầng giao vận (Transport):",
+        "options": [
+          "Kiểm soát việc truyền tin giữa hai tiến trình trên mạng máy tính",
+          "Kiểm soát nội dung thông điệp trao đổi giữa hai tiến trình và hành vi của mỗi bên khi nhận được thông điệp",
+          "Kiểm soát việc truyền tin giữa hai máy tính trên mạng máy tính",
+          "Kiểm soát việc truyền dữ liệu giữa hai máy tính trên cùng một môi trường truyền"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.154 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1155,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.155] Giả sử trường Length của một gói dữ liệu UDP có giá trị 150. Dữ liệu thực sự sẽ có:",
+        "options": [
+          "67 byte",
+          "142 byte",
+          "150 byte",
+          "158 byte"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.155 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1156,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.156] Quan sát một người đang truy cập một trang web, thấy anh ta gõ đường dẫn như sau: http://www.tomang.net:3000. Hãy cho biết Server web mà trang web trên sử dụng TCP port như thế nào:",
+        "options": [
+          "Sử dụng port mặc định",
+          "Không sử dụng port mặc định",
+          "Sử dụng port chuẩn",
+          "Sử dụng port dành riêng cho Web server"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.156 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1157,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.157] UDP socket được xác định bởi:",
+        "options": [
+          "Địa chỉ IP nguồn, địa chỉ IP đích",
+          "Địa chỉ IP nguồn, số port nguồn",
+          "Địa chỉ IP đích, số port đích",
+          "Địa chỉ IP nguồn, địa chỉ IP đích, số port nguồn, số port đích"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.157 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1158,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.158] TCP socket được xác định bởi:",
+        "options": [
+          "Địa chỉ IP nguồn, địa chỉ IP đích",
+          "Địa chỉ IP nguồn, số port nguồn, địa chỉ IP đích",
+          "Địa chỉ IP nguồn, địa chỉ IP đích, số port đích",
+          "Địa chỉ IP nguồn, số port nguồn, địa chỉ IP đích, số port đích"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.158 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1159,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.159] Giao thức truyền tin cậy (rdt-reliable data transfer protocol) cần được sử dụng trên:",
+        "options": [
+          "Các kênh truyền có độ tin cậy cao",
+          "Các kênh truyền không tin cậy",
+          "Cả hai trường hợp trên đều đúng",
+          "Cả hai trường hợp trên đều sai"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.159 (Phần 4: Tầng Giao Vận)."
+      },
+      {
+        "id": 1160,
+        "exam_type": "ngan_hang",
+        "chapter": 4,
+        "chapter_code": "nh_4",
+        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "category": "Tầng Giao Vận",
+        "question": "[Câu 1.160] Độ phức tạp của giao thức truyền tin cậy (rdt-reliable data transfer protocol) phụ thuộc vào:",
+        "options": [
+          "Kiến trúc mạng",
+          "Các thiết bị mạng (router, switch, hub, …)",
+          "Các đặc tính của kênh truyền",
+          "Khoảng cách giữa các hosts"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.160 (Phần 4: Tầng Giao Vận)."
+      }
+    ],
+    "phan_5_tang_mang": [
+      {
+        "id": 1161,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.161] Byte đầu tiên của một địa chỉ IP có dạng: 11100001. Vậy nó thuộc lớp nào:",
+        "options": [
+          "Lớp B",
+          "Lớp C",
+          "Lớp D",
+          "Lớp E"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.161 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1162,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.162] Trong mạng máy tính dùng giao thức TCP/IP và đều dùng Subnet Mask là 255.255.255.0 thì cặp máy tính nào sau đây liên thông:",
+        "options": [
+          "192.168.1.3 và 192.168.100.1",
+          "192.168.15.1 và 192.168.15.254",
+          "192.168.100.15 và 192.186.100.16",
+          "172.25.11.1 và 172.26.11.2"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.162 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1163,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.163] Cho địa chỉ 192.64.10.0/28. Hãy cho biết số lượng mạng con và số lượng máy trên mỗi mạng con:",
+        "options": [
+          "6 mạng con, mỗi mạng con có 30 máy",
+          "14 mạng con, mỗi mạng con có 14 máy",
+          "16 mạng con, mỗi mạng con có 16 máy",
+          "8 mạng con, mỗi mạng con có 32 máy"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.163 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1164,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.164] Một mạng lớp B cần chia thành 3 mạng con sử dụng Subnet mask nào sau đây:",
+        "options": [
+          "255.255.224.0",
+          "255.0.0.255",
+          "255.255.192.0",
+          "255.255.255.224"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.164 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1165,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.165] Cho kết xuất lệnh <code>route print</code> trên máy X như sau:<pre class=\"mt-3 p-3.5 rounded-xl bg-slate-900 text-slate-100 text-xs font-mono overflow-x-auto leading-relaxed border border-slate-700\">Network Destination        Netmask          Gateway       Interface  Metric\n          0.0.0.0          0.0.0.0       172.16.9.1     172.16.9.12      20\n        127.0.0.0        255.0.0.0        127.0.0.1       127.0.0.1       1\n       172.16.9.0    255.255.255.0      172.16.9.12     172.16.9.12      20\n      172.16.9.12  255.255.255.255        127.0.0.1       127.0.0.1      20</pre><div class=\"mt-2\">Máy X có địa chỉ IP:</div>",
+        "options": [
+          "0.0.0.0",
+          "172.16.9.12",
+          "127.0.0.1",
+          "172.16.9.0"
+        ],
+        "correct": 1,
+        "explanation": "Quan sát bảng định tuyến (route print): cột Interface hiển thị 172.16.9.12 và dòng địa chỉ host 172.16.9.12 (netmask 255.255.255.255) trỏ về loopback 127.0.0.1, chứng tỏ địa chỉ IP của máy X là 172.16.9.12."
+      },
+      {
+        "id": 1166,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.166] Các địa chỉ IP cùng mạng con với địa chỉ 131.107.2.56/28:",
+        "options": [
+          "Từ 131.107.2.48 đến 131.107.2.63",
+          "Từ 131.107.2.49 đến 131.107.2.63",
+          "Từ 131.107.2.48 đến 131.107.2.62",
+          "Từ 131.107.2.55 đến 131.107.2.126"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.166 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1167,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.167] Địa chỉ IP nào sau đây cùng địa chỉ mạng (Subnet) với địa chỉ IP 192.168.1.10/24:",
+        "options": [
+          "192.168.10.1/24",
+          "192.168.1.256/24",
+          "192.168.11.12/24",
+          "192.168.1.33/24"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.167 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1168,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.168] Để biết một địa chỉ IP thuộc lớp địa chỉ nào, căn cứ vào:",
+        "options": [
+          "Giá trị của octet (byte) đầu",
+          "Giao thức ARP",
+          "Số dấu chấm trong địa chỉ",
+          "Địa chỉ của DHCP"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.168 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1169,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.169] Một địa chỉ mạng lớp C được chia thành 5 mạng con (subnet). Mặt nạ mạng (subnet mask) cần dùng:",
+        "options": [
+          "255.255.255.224",
+          "255.255.255.252",
+          "255.255.255.240",
+          "255.255.255.248"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.169 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1170,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.170] Trong địa chỉ IPv4, có 5 lớp tất cả: A, B, C, D, E. Lớp C là lớp có dãy địa chỉ:",
+        "options": [
+          "224.0.0.0 tới 239.255.255.255",
+          "192.0.0.0 tới 223.255.255.255",
+          "128.0.0.0 tới 191.255.255.255",
+          "240.0.0.0 tới 255.255.255.255"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.170 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1171,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.171] Địa chỉ IP nào sau đây là hợp lệ:",
+        "options": [
+          "230.20.30.40",
+          "192.168.1.2",
+          "255.255.255.255",
+          "Tất cả các câu trên"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.171 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1172,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.172] Cho địa chỉ IP: 192.168.5.39/28. Cho biết địa chỉ mạng của địa chỉ IP này:",
+        "options": [
+          "192.168.5.39",
+          "192.168.5.32",
+          "192.168.5.0",
+          "Tất cả đều sai"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.172 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1173,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.173] IPv4 có bao nhiêu địa chỉ IP:",
+        "options": [
+          "2<sup>12</sup>",
+          "2<sup>22</sup>",
+          "2<sup>32</sup>",
+          "2<sup>42</sup>"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.173 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1174,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.174] IPv4, lớp B có số NetIDs/HostIDs sử dụng tương ứng là:",
+        "options": [
+          "2<sup>11</sup> / 2<sup>21</sup> - 2",
+          "2<sup>14</sup> / 2<sup>16</sup> - 2",
+          "2<sup>13</sup> / 2<sup>19</sup> - 2",
+          "2<sup>10</sup> / 2<sup>22</sup> – 2"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.174 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1175,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.175] Giao thức OSPF sử dụng thuật toán tìm đường đi nào:",
+        "options": [
+          "Flooding",
+          "Distance vector routing",
+          "Link state",
+          "Bellman-Ford"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.175 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1176,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.176] Giao thức RIP sử dụng thuật toán tìm đường đi nào:",
+        "options": [
+          "Flooding",
+          "Distance vector routing",
+          "Link state",
+          "Bellman-Ford"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.176 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1177,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.177] Thông điệp ICMP được đặt trong gói dữ liệu:",
+        "options": [
+          "UDP",
+          "TCP",
+          "IP",
+          "Không xác định"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.177 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1178,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.178] Địa chỉ IP nào sau đây là hợp lệ:",
+        "options": [
+          "192.168.1.2",
+          "255.255.255.254",
+          "10.20.30.40",
+          "A và C đều đúng"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.178 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1179,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.179] Địa chỉ lớp nào cho phép mượn 15 bits để chia subnets:",
+        "options": [
+          "Lớp A",
+          "Lớp B",
+          "Lớp C",
+          "Không câu nào đúng"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.179 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1180,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.180] Giao thức nào sau đây thuộc tầng mạng (Internet Layer) trong mô hình TCP/IP:",
+        "options": [
+          "FTP",
+          "IP",
+          "ARP",
+          "Cả B và C đều đúng"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.180 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1181,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.181] Việt Nam được trung tâm thông tin Châu Á Thái bình dương APNIC phân địa chỉ IP thuộc lớp nào:",
+        "options": [
+          "Lớp A",
+          "Lớp B",
+          "Lớp C",
+          "Lớp D"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.181 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1182,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.182] Địa chỉ IP 203.162.0.11 thuộc địa chỉ lớp nào:",
+        "options": [
+          "Lớp A",
+          "Lớp B",
+          "Lớp C",
+          "Lớp D"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.182 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1183,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.183] Những thuật ngữ nào dùng để mô tả các đơn vị dữ liệu tại tầng mạng:",
+        "options": [
+          "Datagram",
+          "Khung (Frame)",
+          "Gói tin (Packed).",
+          "Cả A và C đều đúng"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.183 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1184,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.184] Giao thức IP là giao thức:",
+        "options": [
+          "Hướng liên kết",
+          "Không liên kết",
+          "Đòi hỏi độ tin cậy cao trong quá trình trao đổi thông tin",
+          "Yêu cầu kiểm soát luồng và kiểm soát lỗi"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.184 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1185,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.185] Cấu trúc khuôn dạng của địa chỉ IP lớp A là:",
+        "options": [
+          "Bit 1: 0, bit 2- 8: NetID, 9-32: HostID",
+          "Bit 1: 0, bit 2- 16: NetID, 17-32: HostID",
+          "Bit 1-2: 10, bit 3- 8: NetID, 9 - 32: HostID",
+          "Bit 1-2: 10, bit 3- 16: NetID, 17 - 32: HostID"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.185 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1186,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.186] Cấu trúc khuôn dạng của địa chỉ IP lớp B là:",
+        "options": [
+          "Bit 1: 0, bit 2- 8: NetID, 9-32: HostID",
+          "Bit 1: 0, bit 2- 16: NetID, 17-32: HostID",
+          "Bit 1-2: 10, bit 3- 8: NetID, 9 - 32: HostID",
+          "Bit 1-2: 10, bit 3- 16: NetID, 17 - 32: HostID"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.186 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1187,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.187] Địa chỉ mạng NetID: 192.168.0.32/27 có dãy địa chỉ máy HostIDs sử dụng tương ứng là:",
+        "options": [
+          "192.168.0.33 =&gt; 192.168.0.63",
+          "192.168.0.32 =&gt; 192.168.0.64",
+          "192.168.0.32 =&gt; 192.168.0.62",
+          "192.168.0.33 =&gt; 192.168.0.62"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.187 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1188,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.188] Trong Header của IP Packet có chứa:",
+        "options": [
+          "Địa chỉ nguồn",
+          "Địa chỉ đích",
+          "Không chứa địa chỉ nào cả",
+          "Cả địa chỉ nguồn và địa chỉ đích"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.188 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1189,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.189] Giao thức nào được router hay máy tính sử dụng để thông báo cho các máy tính khác về tình trạng lỗi:",
+        "options": [
+          "TCP",
+          "UDP",
+          "IP",
+          "ICMP"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.189 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1190,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.190] Dịch vụ mạng nào sau đây phải dựa trên ICMP:",
+        "options": [
+          "DNS",
+          "Ping",
+          "SMTP",
+          "X Windows"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.190 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1191,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.191] Giải pháp nào sau đây có thể giải quyết tình trạng khan hiếm địa chỉ IP:",
+        "options": [
+          "IPv6",
+          "Network Address Translation",
+          "Subnet mask",
+          "Tất cả các phương án trên"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.191 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1192,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.192] Giao thức RIP được triển khai tại:",
+        "options": [
+          "Máy tính đầu cuối",
+          "Router",
+          "Hub",
+          "Switch"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.192 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1193,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.193] Giao thức nào trong số các giao thức sau thuộc tầng mạng:",
+        "options": [
+          "TCP",
+          "Telnet",
+          "FTP",
+          "IP"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.193 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1194,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.194] Trong mạng máy tính dùng giao thức TCP/IP và Subnet Mask là 255.255.255.224 hãy xác định địa chỉ broadcast của mạng nếu biết rằng một máy tính trong mạng có địa chỉ là 192.168.1.1:",
+        "options": [
+          "192.168.1.31",
+          "192.168.1.255",
+          "192.168.1.15",
+          "192.168.1.96"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.194 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1195,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.195] Router hoạt động tại tầng nào trong mô hình OSI:",
+        "options": [
+          "Network Layer",
+          "Data Link Layer",
+          "Transport Layer",
+          "Application Layer"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.195 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1196,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.196] Nếu 4 PCs kết nối với nhau thông qua HUB thì cần bao nhiêu địa chỉ IP cho 5 trang thiếi bị mạng này:",
+        "options": [
+          "1",
+          "3",
+          "4",
+          "2"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.196 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1197,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.197] Các thiết bị mạng nào sau đây có khả năng duy trì và trao đổi thông tin với nhau về hiện trạng kết nối của toàn bộ mạng trong một xí nghiệp hoặc một khuôn viên:",
+        "options": [
+          "Bridge",
+          "Router",
+          "Repeater",
+          "Connector"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.197 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1198,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.198] Router là một thiết bị dùng để:",
+        "options": [
+          "Định tuyến giữa các mạng",
+          "Lọc các gói tin dư thừa",
+          "Mở rộng một hệ thống mạng",
+          "Cả 3 đều đúng"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.198 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1199,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.199] Thiết bị Router cho phép:",
+        "options": [
+          "Kéo dài 1 nhánh LAN thông qua việc khuyếch đại tín hiệu truyền đến nó",
+          "Kết nối nhiều máy tính lại với nhau",
+          "Liên kết nhiều mạng LAN lại với nhau, đồng thời ngăn không cho các packet thuộc loại broadcast đi qua nó và giúp việc định tuyến cho các packet",
+          "Định tuyến cho các packet, chia nhỏ các Collision Domain nhưng không chia nhỏ các Broadcast Domain"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.199 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1200,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.200] Tầng Network chịu trách nhiệm:",
+        "options": [
+          "Dựa trên địa chỉ IP đích có trong packet mà quyết định chọn đường thích hợp cho packet",
+          "Quyết định đích đến của packet",
+          "Phát hiện packet bị mất và cho gửi lại packet mất",
+          "Chia nhỏ packet thành các frame"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.200 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1201,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.201] Các thiết bị mạng nào sau đây có khả năng định tuyến cho một gói tin (chuyển gói tin sang một mạng kế khác nằm trên đường đến mạng đích) bằng cách dựa vào địa chỉ IP của máy đích có trong gói tin và thông tin hiện thời về tình trạng mạng được thể hiện trong bảng định tuyến có trong thiết bị:",
+        "options": [
+          "Bridge",
+          "Router",
+          "Switch",
+          "Cả A, B và C"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.201 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1202,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.202] Địa chỉ nào thuộc về lớp A:",
+        "options": [
+          "10001100 11001100 11111111 01011010",
+          "11001111 11110000 10101010 01010101",
+          "01111010 10100101 11000011 11100011",
+          "11011010 10101010 01010101 11110011"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.202 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1203,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.203] Nếu lấy một địa chỉ lớp B để chia subnet với netmask là 255.255.240.0 thì có bao nhiêu subnets có thể sử dụng được:",
+        "options": [
+          "2",
+          "6",
+          "30",
+          "16"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.203 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1204,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.204] Địa chỉ nào sau đây thuộc lớp A:",
+        "options": [
+          "172.29.14.10",
+          "10.1.1.1",
+          "140.8.8.8",
+          "203.5.6.7"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.204 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1205,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.205] Máy tính đóng vai trò Router có bao nhiêu địa chỉ IP:",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.205 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1206,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.206] Chức năng chính của router là:",
+        "options": [
+          "Kết nối network với network",
+          "Chia nhỏ broadcast domain",
+          "A và B đều đúng",
+          "A và B đều sai"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.206 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1207,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.207] Trong các địa chỉ sau, chọn địa chỉ không nằm cùng mạng với các địa chỉ còn lại:",
+        "options": [
+          "203.29.100.100/255.255.255.240",
+          "203.29.100.110/255.255.255.240",
+          "203.29.103.113/255.255.255.240",
+          "203.29.100.98/255.255.255.240"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.207 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1208,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.208] Địa chỉ nào sau đây là địa chỉ broadcast của mạng lớp B:",
+        "options": [
+          "149.255.255.255",
+          "149.6.255.255",
+          "149.6.7.255",
+          "Tất cả đều đúng"
+        ],
+        "correct": 1,
+        "explanation": "Octet đầu 149 nằm trong dải lớp B (128–191), nên phần NetID gồm 2 octet đầu (149.6) và địa chỉ broadcast đặt toàn bộ 2 octet HostID cuối bằng 255 → 149.6.255.255."
+      },
+      {
+        "id": 1209,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.209] Địa chỉ IP 172.200.25.55/255.255.0.0",
+        "options": [
+          "Thuộc lớp A",
+          "Thuộc lớp C",
+          "Là địa chỉ riêng",
+          "Là địa chỉ broadcast"
+        ],
+        "correct": 2,
+        "explanation": "Đáp án tô đỏ trong tài liệu Ngân hàng câu hỏi PTIT là C (Là địa chỉ riêng). Lưu ý chuẩn RFC 1918: dải Private IP lớp B thực tế là 172.16.0.0 – 172.31.255.255."
+      },
+      {
+        "id": 1210,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.210] Thuật toán chạy trên gateway router là:",
+        "options": [
+          "Inter-routing",
+          "Intra-routing",
+          "Cả hai đều sai",
+          "Cả hai đều đúng"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.210 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1211,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.211] Chức năng chính của Router:",
+        "options": [
+          "Đẩy các gói tin từ kết nối vào đến kết nối ra",
+          "Thực hiện các giao thức/giải thuật định tuyến",
+          "Cả hai chức năng A và B",
+          "Không thực hiện chức năng nào ở trên"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.211 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1212,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.212] Kết nối mạng có giá trị MTU là 1500 bytes. Kích thước gói dữ liệu lớn nhất có thể truyền qua kết nối này là:",
+        "options": [
+          "1400 bytes",
+          "1480 bytes",
+          "1500 bytes",
+          "1600 bytes"
+        ],
+        "correct": 2,
+        "explanation": "MTU (Maximum Transmission Unit) là kích thước tối đa của một gói tin (IP datagram) có thể truyền qua khung tầng liên kết mà không cần phân mảnh, bằng đúng 1500 bytes (gồm 20 bytes IP header + 1480 bytes dữ liệu)."
+      },
+      {
+        "id": 1213,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.213] Có địa chỉ 200.23.16.0/23, giá trị 23 là:",
+        "options": [
+          "Số bit trong phần subnet của địa chỉ",
+          "Số bit trong phần hostID của địa chỉ",
+          "Số bit xác định lớp A, B, C, D, E",
+          "Không là giá trị nào trong các trường hợp trên"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.213 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1214,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.214] IPv6 có không gian địa chỉ là:",
+        "options": [
+          "32 bit",
+          "64 bit",
+          "128 bit",
+          "256 bit"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.214 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1215,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.215] Gói tin IPv6 có bao nhiêu byte trong phần tiêu đề:",
+        "options": [
+          "20 byte",
+          "30 byte",
+          "40 byte",
+          "50 byte"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.215 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1216,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.216] Đâu là biểu diễn của một địa chỉ IPv6:",
+        "options": [
+          "1080:0000:0000:0000:0008:0800:200C:417A",
+          "1080:0000:0000:0008:0800:200C:417A",
+          "1080:0000:0000:0000:0000:0008:0800:200C:417A",
+          "1080::0008:0800:200C::417A"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.216 (Phần 5: Tầng Mạng)."
+      },
+      {
+        "id": 1217,
+        "exam_type": "ngan_hang",
+        "chapter": 5,
+        "chapter_code": "nh_5",
+        "chapter_title": "Phần 5: Tầng Mạng",
+        "category": "Tầng Mạng",
+        "question": "[Câu 1.217] Đâu là biểu diễn dạng rút gọn của địa chỉ IPv6: 2001:0F68:0000:0000:0000:0000:1986:69AF",
+        "options": [
+          "2001:F68:0:0:0:0:1986:69AF",
+          "2001:F68::1986:69AF",
+          "Cả hai biểu diễn trên đều đúng",
+          "Cả hai biểu diễn trên đều sai"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.217 (Phần 5: Tầng Mạng)."
+      }
+    ],
+    "phan_6_lien_ket_vat_ly": [
+      {
+        "id": 1218,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.218] Frame là dữ liệu ở tầng:",
+        "options": [
+          "Physical",
+          "Network",
+          "Data Link",
+          "Transport"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.218 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1219,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.219] Kiểm soát lỗi và kiểm soát luồng dữ liệu được thực hiện bởi:",
+        "options": [
+          "Tầng mạng",
+          "Tầng liên kết dữ liệu",
+          "Tầng vật lý",
+          "Tầng phiên"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.219 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1220,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.220] Giao thức nào dùng để chuyển đổi từ địa chỉ IP sang địa chỉ vật lý MAC:",
+        "options": [
+          "ARP",
+          "RARP",
+          "ICMP",
+          "TCP"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.220 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1221,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.221] Tiến trình cho phép host tự động lấy địa chỉ IP cho nó từ server khi kết nối vào mạng:",
+        "options": [
+          "Host broadcasts thông điệp \"DHCP discover\" --&gt; DHCP server đáp ứng với \"DHCP offer\" --&gt; host gửi thông điệp \"DHCP request\" --&gt; DHCP server gửi \"DHCP ack\"",
+          "Host gửi thông điệp \"DHCP request\" --&gt; DHCP server gửi \"DHCP ack\" --&gt; host broadcasts thông điệp \"DHCP discover\" --&gt; DHCP server đáp ứng với \"DHCP offer\"",
+          "Host broadcasts thông điệp \"DHCP discover\"--&gt; DHCP server gửi \"DHCP ack\" --&gt; host gửi thông điệp \"DHCP request\" --&gt; DHCP server đáp ứng với \"DHCP offer\"",
+          "Host gửi thông điệp \"DHCP request\" --&gt; DHCP server đáp ứng với \"DHCP offer\" --&gt; host broadcasts thông điệp \"DHCP discover\" --&gt; DHCP server gửi \"DHCP ack\""
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.221 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1222,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.222] CSMA/CD là phương pháp truy nhập ngẫu nhiên sử dụng cho mạng có cấu trúc hình:",
+        "options": [
+          "Sao (STAR)",
+          "BUS",
+          "Vòng (RING)",
+          "Lai ghép BUS-STAR"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.222 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1223,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.223] CSMA/CD là viết tắt của:",
+        "options": [
+          "Collision Sense Multiple Access/ Collision Detection",
+          "Carrier Sense Multiple Access/ Collision Deterence",
+          "Carrier Sense Multiple Access/ Collision Detection",
+          "Collision Sense Multiple Access/ Carrier Detection"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.223 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1224,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.224] Ba byte đầu tiên của địa chỉ MAC cho biết thông tin gì:",
+        "options": [
+          "Tên nhà sản xuất card mạng (NIC)",
+          "Vùng địa lý của card mạng",
+          "Số hiệu phiên bản của card mạng",
+          "Tất cả các câu trên đều sai"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.224 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1225,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.225] Trang thiết bị mạng nào dùng để nối các mạng và kiểm soát được broadcast:",
+        "options": [
+          "Ethernet switch",
+          "Bridge",
+          "Router",
+          "Hub"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.225 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1226,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.226] Địa chỉ nào dưới đây là địa chỉ tầng 2 (địa chỉ MAC):",
+        "options": [
+          "192.201.63.251",
+          "0000.1234.FEG",
+          "19-22-01-63-25",
+          "00-00-12-34-FE-AA"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.226 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1227,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.227] CSMA/CD là kiểu truy cập nào trong các kiểu sau đây:",
+        "options": [
+          "Phân chia kênh truyền (channel partitioning)",
+          "Truy cập ngẫu nhiên (random access)",
+          "Lần lượt (taking turn)",
+          "Tất cả đều sai"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.227 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1228,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.228] Phương pháp truy nhập nào dưới đây lắng nghe lưu thông mạng trên đường truyền trước khi truyền dữ liệu:",
+        "options": [
+          "CSMA/CD",
+          "CSMA/CA",
+          "Token RING",
+          "Token BUS"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.228 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1229,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.229] Chuẩn nào dưới đây đặc tả về chuẩn kiến trúc mạng cục bộ cho Ethernet, bao gồm các chuẩn tầng vật lý và tầng con MAC:",
+        "options": [
+          "IEEE802.2",
+          "IEEE802.3",
+          "Token Bus",
+          "Token Ring"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.229 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1230,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.230] Địa chỉ vật lý (MAC Address) nào sau đây là không đúng:",
+        "options": [
+          "00-2A-43-16-23-A8",
+          "00-2A-43-3E-33-A0",
+          "00-4G-43-26-36-0D",
+          "00-C0-9F-C3-27-F6"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.230 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1231,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.231] Thiết bị Hub cho phép:",
+        "options": [
+          "Kéo dài 1 nhánh LAN thông qua việc khuyếch đại tín hiệu truyền đến nó",
+          "Ngăn không cho các packet thuộc loại Broadcast đi qua nó",
+          "Giúp định tuyến cho các packet",
+          "Kết nối nhiều máy tính lại với nhau để tạo thành một nhánh LAN (segment)"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.231 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1232,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.232] Máy tính A và Z có địa chỉ trên 2 SUBNET khác nhau. Điều gì xảy ra khi máy tính A gửi broadcasts (ARP request) đi tìm địa chỉ MAC của máy tính Z:",
+        "options": [
+          "Không có trả lời (no response)",
+          "Router sẽ trả lời với địa chỉ MAC của Z",
+          "Router sẽ trả lời với địa chỉ MAC của mình",
+          "Router sẽ gửi tiếp yêu cầu (ARP request) tới subnet của Z và lúc đó Z có thể trả lời A"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.232 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1233,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.233] Điều gì xảy ra khi máy tính A gửi broadcasts (ARP request) đi tìm địa chỉ MAC của máy tính B trên cùng một mạng:",
+        "options": [
+          "Máy chủ DNS sẽ trả lời A với địa chỉ MAC của B",
+          "Tất cả các máy tính trong mạng đều nhận được yêu cầu (ARP request) và tất cả sẽ trả lời A với địa chỉ MAC của B",
+          "Tất cả các máy tính trong mạng đều nhận được yêu cầu (ARP request) nhưng chỉ có B mới trả lời A với địa chỉ MAC của mình",
+          "Các Router gần nhất nhận được yêu cầu (ARP request) sẽ trả lời A với địa chỉ MAC của B hoặc sẽ gửi tiếp yêu cầu này tới các router khác (forwards the request to another router)"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.233 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1234,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.234] Trong mô hình OSI, việc xác định địa chỉ vật lý từ địa chỉ logic là trách nhiệm của:",
+        "options": [
+          "Tầng ứng dụng",
+          "Tầng liên kết dữ liệu",
+          "Tầng mạng",
+          "Tầng giao vận"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.234 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1235,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.235] Dịch vụ nào sau đây mà tầng liên kết dữ liệu phải cung cấp:",
+        "options": [
+          "Đặt gói tin tầng mạng vào các Frame",
+          "Mã hoá các bit thành các tín hiệu vật lý",
+          "Tạo đường truyền tin cậy",
+          "Câu A và B đều đúng"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.235 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1236,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.236] Giả sử người ta sẽ bổ sung 1 bit kiểm tra vào cuối của dòng dữ liệu gửi đi sao cho tổng số bit 1 trong chuỗi mới là một số lẻ. Bên nhận nhận được chuỗi 1000101010001 thì:",
+        "options": [
+          "Chuỗi nhận được bị lỗi",
+          "Chuỗi nhận được đúng hoàn toàn",
+          "Có thể phát hiện và sửa được lỗi trong chuỗi bit này",
+          "Không xác định lỗi trong chuỗi nhận được"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.236 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1237,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.237] Switch là thiết bị hoạt động ở tầng:",
+        "options": [
+          "Vật lý",
+          "Liên kết dữ liệu",
+          "Mạng",
+          "Vận chuyển"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.237 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1238,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.238] Công nghệ Ethernet sử dụng phương pháp truy nhập đường truyền nào sau đây:",
+        "options": [
+          "CSMA",
+          "ALOHA",
+          "CSMA/CD",
+          "TDMA"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.238 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1239,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.239] Phát biểu nào sau đây là đúng nhất cho Switch:",
+        "options": [
+          "Sử dụng địa chỉ vật lý và hoạt động tại tầng Physical của mô hình OSI",
+          "Sử dụng địa chỉ vật lý và hoạt động tại tầng Network của mô hình OSI",
+          "Sử dụng địa chỉ vật lý và hoạt động tại tầng DataLink của mô hình OSI",
+          "Sử dụng địa chỉ IP và hoạt động tại tầng Network của mô hình OSI"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.239 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1240,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.240] Điều gì sẽ xảy ra với dữ liệu khi có xung đột (collision) trong quá trình truyền dữ liệu:",
+        "options": [
+          "Hub/Switch sẽ gửi lại dữ liệu",
+          "Dữ liệu sẽ bị phá hỏng",
+          "Dữ liệu sẽ được khôi phục lại tại máy nhận",
+          "Cả A và C đúng"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.240 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1241,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.241] Công nghệ LAN nào sử dụng kỹ thuật CSMA/CD:",
+        "options": [
+          "Token Ring",
+          "Ethernet",
+          "FDDI",
+          "Tất cả các câu trên"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.241 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1242,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.242] Trang thiết bị mạng nào sau đây làm giảm bớt sự xung đột (collisions):",
+        "options": [
+          "Hub",
+          "NIC",
+          "Switch",
+          "Transceiver"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.242 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1243,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.243] Để hạn chế sự đụng độ (collision) của các gói tin trên mạng, người ta chia mạng thành các mạng nhỏ hơn và nối kết chúng lại bằng các thiết bị:",
+        "options": [
+          "Repeater",
+          "Hub",
+          "Switch",
+          "Card mạng (NIC)"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.243 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1244,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.244] Chuỗi số \"00-08-ac-41-5d-9f\" có thể là:",
+        "options": [
+          "Địa chỉ IP",
+          "Địa chỉ port",
+          "Địa chỉ MAC",
+          "Tất cả đều sai"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.244 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1245,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.245] Địa chỉ nào được Switch sử dụng khi quyết định gửi data sang cổng (port) nào:",
+        "options": [
+          "Source MAC address",
+          "Destination MAC address",
+          "Network address",
+          "Subnetwork address"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.245 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1246,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.246] Dịch vụ nào sau đây mà tầng liên kết dữ liệu phải cung cấp:",
+        "options": [
+          "Đặt gói tin tầng mạng vào các Frame",
+          "Định tuyến",
+          "Mã hoá các bit thành các tín hiệu vật lý",
+          "Tạo đường truyền tin cậy"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.246 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1247,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.247] Giả sử có một Hệ thống 2 LAN segment được nối với nhau qua một router là máy tính. Máy tính đóng vai trò Router có bao nhiêu card mạng:",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.247 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1248,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.248] Chọn định nghĩa đúng về địa chỉ MAC:",
+        "options": [
+          "Được ghi sẵn trên card mạng (NIC)",
+          "Do người quản trị mạng khai báo",
+          "Câu A và B đúng",
+          "Tất cả đều đúng"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.248 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1249,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.249] Công nghệ nào sau đây có độ đài của khung dữ liệu cố định:",
+        "options": [
+          "X25",
+          "Frame Relay",
+          "ISDN",
+          "ATM"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.249 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1250,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.250] Độ dài của khung dữ liệu của ATM là:",
+        "options": [
+          "53 byte",
+          "128 byte",
+          "512 byte",
+          "1500 byte"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.250 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1251,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.251] ATM có tốc độ trao đổi thông tin từ:",
+        "options": [
+          "2 Mbps đến 8 Mbps",
+          "155 Mbps đến 1 Gbps",
+          "100 Mbps đến 155 Mbps",
+          "155 Mbps đến 622 Mbps"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.251 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1252,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.252] Chuẩn IEEE 802 chia tầng Liên kết dữ liệu của mô hình OSI thành 2 tầng con:",
+        "options": [
+          "LLC và MAC",
+          "TCP và UDP",
+          "TCP và IP",
+          "ARP và RARP"
+        ],
+        "correct": 0,
+        "explanation": "Chuẩn IEEE 802 chia tầng Liên kết dữ liệu (Data Link Layer) thành 2 tầng con: LLC (Logical Link Control) và MAC (Media Access Control)."
+      },
+      {
+        "id": 1253,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.253] Fast Ethernet còn được gọi là:",
+        "options": [
+          "10BaseT",
+          "100BaseFX",
+          "10BaseFX",
+          "100BaseT"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.253 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1254,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.254] Tốc độ truyền dữ liệu của topology 1000Base-FX là:",
+        "options": [
+          "10 Mbps",
+          "100 Mbps",
+          "1000 Mbps",
+          "10 Gbps"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.254 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1255,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.255] Kỹ thuật mạng LAN Fast Ethernet có tốc độ truyền dữ liệu cơ bản là:",
+        "options": [
+          "10 Mbps",
+          "100 Mbps",
+          "1.000 Mbps",
+          "10.000 Mbps"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.255 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1256,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.256] Chuẩn WLAN 802.11b/g có tốc độ truyền dữ liệu tương ứng là:",
+        "options": [
+          "11/100 Mbps",
+          "11/54 Mbps",
+          "11/108 Mbps",
+          "2/54 Mbps"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.256 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1257,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.257] Tần số hoạt động của chuẩn WLAN 802.11g là:",
+        "options": [
+          "5 Ghz",
+          "2,3 Ghz",
+          "2,4 Ghz",
+          "2,5 Ghz"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.257 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1258,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.258] Đường truyền tín hiệu tương tự, đường truyền âm thoại chuẩn được sử dụng trong các cuộc giao tiếp qua điện thoại gọi là đường truyền:",
+        "options": [
+          "Quay số",
+          "Tín hiệu số trực tiếp",
+          "Any-to-any",
+          "Chuyên dụng (thuê bao)"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.258 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1259,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.259] Chức năng của Proxy là gì:",
+        "options": [
+          "Là máy đại diện cho một nhóm máy đi thực hiện một dịch vụ máy khách (client service) nào đó",
+          "Là một thiết bị thống kê lưu lượng mạng",
+          "Tất cả đều đúng",
+          "Tất cả đều sai"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.259 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1260,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.260] Trình điều khiển (driver) là:",
+        "options": [
+          "Phần cứng",
+          "Phần mềm",
+          "Thiết bị ngoại vi",
+          "Card"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.260 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1261,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.261] Giao thức nào trong các giao thức sau dùng trong mô hình mạng WAN:",
+        "options": [
+          "TCP/IP",
+          "NetBEUI",
+          "DLC",
+          "Tất cả phương án trên"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.261 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      },
+      {
+        "id": 1262,
+        "exam_type": "ngan_hang",
+        "chapter": 6,
+        "chapter_code": "nh_6",
+        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "category": "Tầng Liên Kết & Vật Lý",
+        "question": "[Câu 1.262] Giao thức nào trong các giao thức sau dùng trong mô hình mạng LAN:",
+        "options": [
+          "TCP/IP",
+          "IPX/SPX",
+          "NetBEUI",
+          "Tất cả"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.262 (Phần 6: Tầng Liên Kết & Vật Lý)."
+      }
+    ],
+    "phan_7_an_toan_bao_mat": [
+      {
+        "id": 1263,
+        "exam_type": "ngan_hang",
+        "chapter": 7,
+        "chapter_code": "nh_7",
+        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "category": "An Toàn & Bảo Mật Mạng",
+        "question": "[Câu 1.263] Bảo vệ các tài nguyên thông tin trên mạng là cần thiết và cấp bách, vì:",
+        "options": [
+          "Các máy tính được nối thành mạng",
+          "Nhiều người sử dụng và phân tán về mặt vật lý",
+          "Bảo vệ các máy chủ",
+          "Chống nghe trộm thông tin."
+        ],
+        "correct": 1,
+        "explanation": "Mạng máy tính có đặc điểm là nhiều người dùng cùng khai thác và tài nguyên phân tán về mặt vật lý nên việc bảo vệ tài nguyên thông tin là rất cần thiết và cấp bách."
+      },
+      {
+        "id": 1264,
+        "exam_type": "ngan_hang",
+        "chapter": 7,
+        "chapter_code": "nh_7",
+        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "category": "An Toàn & Bảo Mật Mạng",
+        "question": "[Câu 1.264] An toàn mạng theo nghĩa là bảo vệ và đảm bảo an toàn:",
+        "options": [
+          "Phần mềm trên mạng",
+          "Tài nguyên của mạng",
+          "Phần cứng của mạng",
+          "Kho dữ liệu"
+        ],
+        "correct": 1,
+        "explanation": "An toàn mạng bao hàm việc bảo vệ và đảm bảo an toàn cho toàn bộ tài nguyên của mạng (bao gồm phần cứng, phần mềm và dữ liệu)."
+      },
+      {
+        "id": 1265,
+        "exam_type": "ngan_hang",
+        "chapter": 7,
+        "chapter_code": "nh_7",
+        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "category": "An Toàn & Bảo Mật Mạng",
+        "question": "[Câu 1.265] Vi phạm an toàn thông tin hiểu theo nghĩa:",
+        "options": [
+          "Can thiệp vào các hoạt động của mạng",
+          "Can thiệp vào các hoạt động của người sử dụng",
+          "Nội dung thông tin và luồng thông tin thay đổi",
+          "Từ chối dịch vụ"
+        ],
+        "correct": 2,
+        "explanation": "Theo giáo trình Mạng máy tính PTIT, vi phạm an toàn thông tin được hiểu là hành vi làm thay đổi nội dung thông tin và luồng thông tin truyền trên mạng."
+      },
+      {
+        "id": 1266,
+        "exam_type": "ngan_hang",
+        "chapter": 7,
+        "chapter_code": "nh_7",
+        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "category": "An Toàn & Bảo Mật Mạng",
+        "question": "[Câu 1.266] Mật mã là quá trình chuyển đối thông tin từ bản rõ sang:",
+        "options": [
+          "Dạng mã hóa",
+          "Dạng từ chối dịch vụ",
+          "Phủ nhận",
+          "Không được quyền truy xuất"
+        ],
+        "correct": 0,
+        "explanation": "Mật mã (Encryption) là quá trình chuyển đổi thông tin từ bản rõ (plaintext) sang dạng mã hóa (ciphertext) để bảo vệ tính bí mật."
+      },
+      {
+        "id": 1267,
+        "exam_type": "ngan_hang",
+        "chapter": 7,
+        "chapter_code": "nh_7",
+        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "category": "An Toàn & Bảo Mật Mạng",
+        "question": "[Câu 1.267] Firewall là một hệ thống kiểm soát, ngăn chặn:",
+        "options": [
+          "Đột nhập bất hợp pháp từ bên ngoài vào hệ thống",
+          "Sử dụng tài nguyên của mạng",
+          "Quyền truy xuất thông tin",
+          "Gián điệp"
+        ],
+        "correct": 0,
+        "explanation": "Firewall (Tường lửa) là hệ thống kiểm soát lưu lượng mạng, ngăn chặn các truy cập/đột nhập bất hợp pháp từ bên ngoài vào hệ thống mạng nội bộ."
+      },
+      {
+        "id": 1268,
+        "exam_type": "ngan_hang",
+        "chapter": 7,
+        "chapter_code": "nh_7",
+        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "category": "An Toàn & Bảo Mật Mạng",
+        "question": "[Câu 1.268] Một bộ lọc packet (cài đặt trên firewall) có thể:",
+        "options": [
+          "Chỉ các máy tính phía trong mới có khả năng khởi tạo các kết nối TCP ra các máy tính ở bên ngoài mạng",
+          "Cho phép FTP client ở bên trong có thể truy cập tới FTP server bên ngoài mà máy tính bên trong không bị hack",
+          "Cho phép FTP client ở bên ngoài có thể truy cập tới FTP server bên trong mà máy tính bên trong không bị hack",
+          "Tất cả đều đúng"
+        ],
+        "correct": 0,
+        "explanation": "Bộ lọc gói (packet filter) trên firewall có thể lọc cờ TCP (chặn các gói SYN không có ACK từ bên ngoài vào), đảm bảo chỉ các máy tính bên trong mới có thể khởi tạo kết nối TCP ra bên ngoài."
+      },
+      {
+        "id": 1269,
+        "exam_type": "ngan_hang",
+        "chapter": 7,
+        "chapter_code": "nh_7",
+        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "category": "An Toàn & Bảo Mật Mạng",
+        "question": "[Câu 1.269] Chứng thực là:",
+        "options": [
+          "Người gửi mã hóa thông điệp, người nhận giải mã thông điệp",
+          "Người gửi và người nhận xác định là nhận ra nhau",
+          "Người gửi và người nhận muốn đảm bảo thông điệp không bị thay đổi",
+          "Các dịch vụ phải có khả năng truy nhập và sẵn sàng với người dùng"
+        ],
+        "correct": 1,
+        "explanation": "Chứng thực (Authentication) là cơ chế giúp người gửi và người nhận xác minh và nhận ra đúng danh tính của nhau."
+      },
+      {
+        "id": 1270,
+        "exam_type": "ngan_hang",
+        "chapter": 7,
+        "chapter_code": "nh_7",
+        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "category": "An Toàn & Bảo Mật Mạng",
+        "question": "[Câu 1.270] Sự toàn vẹn thông điệp là:",
+        "options": [
+          "Người gửi mã hóa thông điệp, người nhận giải mã thông điệp",
+          "Người gửi và người nhận xác định là nhận ra nhau",
+          "Người gửi và người nhận muốn đảm bảo thông điệp không bị thay đổi",
+          "Các dịch vụ phải có khả năng truy nhập và sẵn sàng với người dùng"
+        ],
+        "correct": 2,
+        "explanation": "Tính toàn vẹn thông điệp (Message Integrity) đảm bảo rằng dữ liệu/thông điệp không bị sửa đổi trái phép trong quá trình truyền."
+      },
+      {
+        "id": 1271,
+        "exam_type": "ngan_hang",
+        "chapter": 7,
+        "chapter_code": "nh_7",
+        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "category": "An Toàn & Bảo Mật Mạng",
+        "question": "[Câu 1.271] DES (Data Encryption Standard) được sử dụng trong:",
+        "options": [
+          "Mã hóa khóa đối xứng",
+          "Mã hóa khóa công khai",
+          "Cả mã hóa khóa đối xứng và mã hóa khóa công khai",
+          "Tất cả các phương án trên đều sai"
+        ],
+        "correct": 0,
+        "explanation": "DES (Data Encryption Standard) là thuật toán mã hóa khóa đối xứng (Symmetric Key Encryption), dùng chung một khóa bí mật cho cả mã hóa và giải mã."
+      },
+      {
+        "id": 1272,
+        "exam_type": "ngan_hang",
+        "chapter": 7,
+        "chapter_code": "nh_7",
+        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "category": "An Toàn & Bảo Mật Mạng",
+        "question": "[Câu 1.272] Giải thuật RSA được sử dụng trong:",
+        "options": [
+          "Mã hóa khóa đối xứng",
+          "Mã hóa khóa công khai",
+          "Cả mã hóa khóa đối xứng và mã hóa khóa công khai",
+          "Tất cả các phương án trên đều sai"
+        ],
+        "correct": 1,
+        "explanation": "RSA là thuật toán mã hóa khóa công khai / bất đối xứng (Public-Key Cryptography) nổi tiếng nhất, sử dụng cặp khóa công khai và khóa bí mật."
+      }
+    ],
+    "phan_8_cong_cu_mang": [
+      {
+        "id": 1273,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.273] Sử dụng lệnh IPconfig khi muốn:",
+        "options": [
+          "Xác định đường đi của các gói tin từ nguồn đến đích",
+          "Biết trạng thái cấu hình TCP/IP của máy tính (cấu hình về các card mạng)",
+          "Phân tích gói tin nhằm giải quyết một vấn đề cụ thể của mạng",
+          "Kiểm tra lỗi mạng"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.273 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+      },
+      {
+        "id": 1274,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.274] Lệnh Tracert dùng để:",
+        "options": [
+          "Xác định đường đi của các gói tin từ nguồn đến đích (qua các nút mạng nào)",
+          "Biết trạng thái cấu hình TCP/IP của máy tính (cấu hình về các card mạng)",
+          "Phân tích gói tin nhằm giải quyết một vấn đề cụ thể của mạng",
+          "Kiểm tra lỗi mạng"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.274 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+      },
+      {
+        "id": 1275,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.275] Lệnh Netstat dùng để:",
+        "options": [
+          "Biết trạng thái cấu hình TCP/IP của máy tính (cấu hình về các card mạng)",
+          "Phân tích gói tin nhằm giải quyết một vấn đề cụ thể của mạng",
+          "Xác định đường đi của các gói tin từ nguồn đến đích",
+          "Liệt kê tất cả các kết nối vào ra máy tính"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.275 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+      },
+      {
+        "id": 1276,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.276] Trong cú pháp lệnh telnet ip/host port bao gồm các tham số:",
+        "options": [
+          "ip là địa chỉ IP của thiết bị nguồn, host là tên thiết bị đầu cuối, port là cổng giao tiếp với thiết bị đầu cuối",
+          "ip là địa chỉ IP của thiết bị đầu cuối, host là tên thiết bị đầu cuối, port là cổng để giao tiếp với thiết bị đầu cuối",
+          "ip là địa chỉ IP của thiết bị nguồn, host là tên thiết bị nguồn, port là cổng nguồn",
+          "ip là địa chỉ IP của thiết bị nguồn, host là tên thiết bị đầu cuối, port là cổng nguồn"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.276 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+      },
+      {
+        "id": 1277,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.277] Wireshark là một công cụ để:",
+        "options": [
+          "Cho biết trạng thái cấu hình của mạng",
+          "Xác định đường đi của các gói tin từ nguồn đến đích",
+          "Phân tích gói tin nhằm giải quyết một vấn đề cụ thể của mạng",
+          "Truy nhập từ xa"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.277 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+      },
+      {
+        "id": 1278,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.278] Lệnh nào sẽ hiển thị kết quả dưới đây:<pre class=\"mt-3 p-3.5 rounded-xl bg-slate-900 text-slate-100 text-xs font-mono overflow-x-auto leading-relaxed border border-slate-700\">Reply from 74.125.128.102: byte=32 time=50ms TTL=45\nReply from 74.125.128.102: byte=32 time=51ms TTL=45\nReply from 74.125.128.102: byte=32 time=56ms TTL=45\nReply from 74.125.128.102: byte=32 time=52ms TTL=45\nPackets: Sent = 4, Received = 4, Lost = 0 &lt;0% lost&gt;\nApproximate round trip times in milli-seconds:\nMinimum = 50ms, Maximum = 56ms, Average = 52ms</pre>",
+        "options": [
+          "Ping",
+          "Tracert",
+          "Telnet",
+          "Ipconfig"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.278 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+      },
+      {
+        "id": 1279,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.279] Lệnh nào sẽ hiển thị kết quả dưới đây:<pre class=\"mt-3 p-3.5 rounded-xl bg-slate-900 text-slate-100 text-xs font-mono overflow-x-auto leading-relaxed border border-slate-700\">Proto  Local Address          Foreign Address        State\nTCP    0.0.0.0:7              nam-PC:0               LISTENING\nTCP    0.0.0.0:9              nam-PC:0               LISTENING\nTCP    0.0.0.0:13             nam-PC:0               LISTENING\nTCP    0.0.0.0:17             nam-PC:0               LISTENING</pre>",
+        "options": [
+          "Ping",
+          "Tracert",
+          "Netstat",
+          "Ipconfig"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.279 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+      },
+      {
+        "id": 1280,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.280] Công cụ nào sẽ hiển thị các thông tin như dưới đây:<pre class=\"mt-3 p-3.5 rounded-xl bg-slate-900 text-slate-100 text-xs font-mono overflow-x-auto leading-relaxed border border-slate-700\">+ Frame 2 (228 bytes on wire, 228 bytes captured)\n+ Ethernet II, Src: Microsof_2a:45:d2 (00:03:ff:2a:45:d2), Dst: Broadcast (ff:ff:ff:ff:ff:ff)\n+ Internet Protocol, Src: 192.168.0.122 (192.168.0.122), Dst: 192.168.0.255 (192.168.0.255)\n+ User Datagram Protocol, Src Port: netbios-dgm (138), Dst Port: netbios-dgm (138)\n- NetBIOS Datagram Service\n    Message Type: Direct_group datagram (17)\n    More fragments follow: No\n    This is first fragment: Yes\n    Node Type: B node (0)\n    Datagram ID: 0x8050\n    Source IP: 192.168.0.122 (192.168.0.122)\n    Source Port: 138\n    Datagram length: 172 bytes</pre>",
+        "options": [
+          "Ping",
+          "Tracert",
+          "Netstat",
+          "Wireshark"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.280 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+      },
+      {
+        "id": 1281,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.281] Lệnh nào sẽ hiển thị kết quả dưới đây:<pre class=\"mt-3 p-3.5 rounded-xl bg-slate-900 text-slate-100 text-xs font-mono overflow-x-auto leading-relaxed border border-slate-700\">  1    &lt;1 ms    &lt;1 ms    &lt;1 ms  RouterA [172.16.9.1]\n  2     1 ms     1 ms     1 ms  routerB [203.162.39.97]\n  3    30 ms     9 ms    47 ms  serverX [203.162.204.21]</pre>",
+        "options": [
+          "Ping",
+          "Ping –a",
+          "Tracert",
+          "Netstat"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.281 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+      },
+      {
+        "id": 1282,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.282] Lệnh nào sau đây cho biết địa chỉ IP của máy tính:",
+        "options": [
+          "IP",
+          "IPCONFIG",
+          "TCP_IP",
+          "FTP"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.282 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+      },
+      {
+        "id": 1283,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.283] Lệnh PING dùng để:",
+        "options": [
+          "Kiểm tra các máy tính có đĩa cứng hay không",
+          "Kiểm tra các máy tính trong mạng có liên thông không",
+          "Kiểm tra các máy tính có hoạt động tốt hay không",
+          "Kiểm tra các máy tính có truy cập vào Internet không"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.283 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+      },
+      {
+        "id": 1284,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.284] Lệnh nào dưới đây được dùng để xác định đường truyền (trong hệ điều hành Windows):",
+        "options": [
+          "Nslookup",
+          "ipconfig",
+          "Route",
+          "Tracert"
+        ],
+        "correct": 0,
+        "explanation": "Đáp án tô đỏ trong tài liệu Ngân hàng câu hỏi PTIT là A (Nslookup). Lưu ý thực tế trên Windows: lệnh xác định đường đi (route) của gói tin là Tracert (D), còn Nslookup dùng để tra cứu DNS."
+      },
+      {
+        "id": 1285,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.285] Tiện ích TCP/IP nào dùng để kiểm tra sự kết nối mạng:",
+        "options": [
+          "Route",
+          "ARP",
+          "Ping",
+          "Netstat"
+        ],
+        "correct": 2,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.285 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+      },
+      {
+        "id": 1286,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.286] Những khẳng định nào sau đây là đúng khi nói về các mô hình kết nối ADSL:",
+        "options": [
+          "Mô hình PPPoA (Point to Point over ATM)",
+          "Mô hình PPPoE (Point to Point over Ethernet) RFC 2516",
+          "Mô hình IP over ATM (RFC 1483R)",
+          "Tất cả đều đúng"
+        ],
+        "correct": 3,
+        "explanation": "Các mô hình kết nối ADSL phổ biến bao gồm cả PPPoA (Point-to-Point over ATM), PPPoE (RFC 2516) và IP over ATM (RFC 1483R)."
+      },
+      {
+        "id": 1287,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.287] Công nghệ ADSL là công nghệ đường dây thuê bao số truy nhập:",
+        "options": [
+          "Không đối xứng",
+          "Ngẫu nhiên",
+          "Tuần tự",
+          "Đối xứng"
+        ],
+        "correct": 0,
+        "explanation": "ADSL là viết tắt của Asymmetric Digital Subscriber Line — đường dây thuê bao số bất đối xứng (tốc độ tải xuống lớn hơn tốc độ tải lên)."
+      },
+      {
+        "id": 1288,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.288] Khi quên mật khẩu của ADSL Router, làm cách nào để khôi phục mật khẩu mặc định:",
+        "options": [
+          "Tra cứu trong cuốn hướng dẫn sử dụng của nhà cung cấp",
+          "Cấp điện cho ADSL Router và ấn giữ nút Reset trong một khoảng thời gian nhất định",
+          "Dùng software để dò Username và Password",
+          "Không thể khôi phục mật khẩu mặc định"
+        ],
+        "correct": 0,
+        "explanation": "Đáp án tô đỏ trong tài liệu Ngân hàng câu hỏi PTIT là A. Lưu ý thực tế: để khôi phục mật khẩu mặc định khi quên mật khẩu đã đổi trên ADSL Router, cần nhấn giữ nút Reset phần cứng (B)."
+      },
+      {
+        "id": 1289,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.289] Thực hiện cấu hình ADSL Router để kết nối Internet, những thông số cơ bản cần thiết lập là:",
+        "options": [
+          "VCI/VPI, LAN IP Address, Tài khoản kết nối đến nhà cung cấp dịch vụ (user, password)",
+          "DHCP Service",
+          "Câu a và b đúng",
+          "Tất cả các câu trên đều sai"
+        ],
+        "correct": 2,
+        "explanation": "Khi cấu hình ADSL Router cần thiết lập cả thông số kết nối nhà mạng (VPI/VCI, PPPoE user/password, LAN IP) lẫn dịch vụ cấp phát IP động DHCP Service cho mạng LAN."
+      },
+      {
+        "id": 1290,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.290] Trang thiết bị mạng trung tâm dùng để kết nối các máy tính trong mạng hình sao (STAR):",
+        "options": [
+          "Switch/Hub",
+          "Router",
+          "Repeater",
+          "NIC"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.290 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+      },
+      {
+        "id": 1291,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.291] Chương trình Traceroute sử dụng các giao thức nào:",
+        "options": [
+          "UDP",
+          "UDP và ICMP",
+          "TCP và ICMP",
+          "IGMP"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.291 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+      },
+      {
+        "id": 1292,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.292] Thiết bị Bridge cho phép:",
+        "options": [
+          "Giúp định tuyến cho các packet",
+          "Kết nối 2 mạng LAN lại với nhau đồng thời đóng vai trò như một bộ lọc (filter): chỉ cho phép các packet, mà địa chỉ đích nằm ngoài nhánh LAN mà packet xuất phát, đi qua.",
+          "Tăng cường tín hiệu điện để mở rộng đoạn mạng",
+          "Cả A, B, C đều đúng"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.292 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+      },
+      {
+        "id": 1293,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.293] Modem dùng để:",
+        "options": [
+          "Giao tiếp với mạng",
+          "Truyền dữ liệu đi xa",
+          "Truyền dữ liệu trong mạng LAN",
+          "A và B đều đúng"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.293 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+      },
+      {
+        "id": 1294,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.294] Bạn đang sử dụng FTP trong Command Promt, bạn muốn tạo một thư mục mang tên \"Test\" trên máy cục bộ của bạn (bạn vẫn không thoát khỏi FTP). Bạn sẽ sử dụng lệnh gì:",
+        "options": [
+          "#md test",
+          "!md test",
+          "Md Test",
+          "Mkdir test"
+        ],
+        "correct": 1,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.294 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+      },
+      {
+        "id": 1295,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.295] Trong các cơ chế sau đây, cơ chế nào được sử dụng để cài đặt Web cache:",
+        "options": [
+          "Kiểm chứng và Mã kiểm chứng 401 Authorization require",
+          "Trường tiêu đề \"Last-Modified\" và \"If-Modified-Since\"",
+          "Phương thức yêu cầu POST",
+          "A và B"
+        ],
+        "correct": 3,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.295 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+      },
+      {
+        "id": 1296,
+        "exam_type": "ngan_hang",
+        "chapter": 8,
+        "chapter_code": "nh_8",
+        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "category": "Công Cụ & Thực Hành Mạng",
+        "question": "[Câu 1.296] Sợi cáp xoắn nối giữa card mạng với hub thì:",
+        "options": [
+          "Bấm thứ tự 2 đầu cáp giống nhau",
+          "Đổi vị trí các sợi 1, 2 với sợi 3, 6",
+          "Một đầu bấm theo chuẩn TIA/EIA T-568A, đầu kia theo chuẩn TIA/EIA T568-B",
+          "Tất cả đều sai"
+        ],
+        "correct": 0,
+        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.296 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
       }
     ]
   }

@@ -1,0 +1,767 @@
+[
+  {
+    "id": 1218,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.218] Frame là dữ liệu ở tầng:",
+    "options": [
+      "Physical",
+      "Network",
+      "Data Link",
+      "Transport"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.218 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1219,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.219] Kiểm soát lỗi và kiểm soát luồng dữ liệu được thực hiện bởi:",
+    "options": [
+      "Tầng mạng",
+      "Tầng liên kết dữ liệu",
+      "Tầng vật lý",
+      "Tầng phiên"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.219 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1220,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.220] Giao thức nào dùng để chuyển đổi từ địa chỉ IP sang địa chỉ vật lý MAC:",
+    "options": [
+      "ARP",
+      "RARP",
+      "ICMP",
+      "TCP"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.220 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1221,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.221] Tiến trình cho phép host tự động lấy địa chỉ IP cho nó từ server khi kết nối vào mạng:",
+    "options": [
+      "Host broadcasts thông điệp \"DHCP discover\" --&gt; DHCP server đáp ứng với \"DHCP offer\" --&gt; host gửi thông điệp \"DHCP request\" --&gt; DHCP server gửi \"DHCP ack\"",
+      "Host gửi thông điệp \"DHCP request\" --&gt; DHCP server gửi \"DHCP ack\" --&gt; host broadcasts thông điệp \"DHCP discover\" --&gt; DHCP server đáp ứng với \"DHCP offer\"",
+      "Host broadcasts thông điệp \"DHCP discover\"--&gt; DHCP server gửi \"DHCP ack\" --&gt; host gửi thông điệp \"DHCP request\" --&gt; DHCP server đáp ứng với \"DHCP offer\"",
+      "Host gửi thông điệp \"DHCP request\" --&gt; DHCP server đáp ứng với \"DHCP offer\" --&gt; host broadcasts thông điệp \"DHCP discover\" --&gt; DHCP server gửi \"DHCP ack\""
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.221 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1222,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.222] CSMA/CD là phương pháp truy nhập ngẫu nhiên sử dụng cho mạng có cấu trúc hình:",
+    "options": [
+      "Sao (STAR)",
+      "BUS",
+      "Vòng (RING)",
+      "Lai ghép BUS-STAR"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.222 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1223,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.223] CSMA/CD là viết tắt của:",
+    "options": [
+      "Collision Sense Multiple Access/ Collision Detection",
+      "Carrier Sense Multiple Access/ Collision Deterence",
+      "Carrier Sense Multiple Access/ Collision Detection",
+      "Collision Sense Multiple Access/ Carrier Detection"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.223 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1224,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.224] Ba byte đầu tiên của địa chỉ MAC cho biết thông tin gì:",
+    "options": [
+      "Tên nhà sản xuất card mạng (NIC)",
+      "Vùng địa lý của card mạng",
+      "Số hiệu phiên bản của card mạng",
+      "Tất cả các câu trên đều sai"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.224 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1225,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.225] Trang thiết bị mạng nào dùng để nối các mạng và kiểm soát được broadcast:",
+    "options": [
+      "Ethernet switch",
+      "Bridge",
+      "Router",
+      "Hub"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.225 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1226,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.226] Địa chỉ nào dưới đây là địa chỉ tầng 2 (địa chỉ MAC):",
+    "options": [
+      "192.201.63.251",
+      "0000.1234.FEG",
+      "19-22-01-63-25",
+      "00-00-12-34-FE-AA"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.226 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1227,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.227] CSMA/CD là kiểu truy cập nào trong các kiểu sau đây:",
+    "options": [
+      "Phân chia kênh truyền (channel partitioning)",
+      "Truy cập ngẫu nhiên (random access)",
+      "Lần lượt (taking turn)",
+      "Tất cả đều sai"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.227 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1228,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.228] Phương pháp truy nhập nào dưới đây lắng nghe lưu thông mạng trên đường truyền trước khi truyền dữ liệu:",
+    "options": [
+      "CSMA/CD",
+      "CSMA/CA",
+      "Token RING",
+      "Token BUS"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.228 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1229,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.229] Chuẩn nào dưới đây đặc tả về chuẩn kiến trúc mạng cục bộ cho Ethernet, bao gồm các chuẩn tầng vật lý và tầng con MAC:",
+    "options": [
+      "IEEE802.2",
+      "IEEE802.3",
+      "Token Bus",
+      "Token Ring"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.229 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1230,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.230] Địa chỉ vật lý (MAC Address) nào sau đây là không đúng:",
+    "options": [
+      "00-2A-43-16-23-A8",
+      "00-2A-43-3E-33-A0",
+      "00-4G-43-26-36-0D",
+      "00-C0-9F-C3-27-F6"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.230 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1231,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.231] Thiết bị Hub cho phép:",
+    "options": [
+      "Kéo dài 1 nhánh LAN thông qua việc khuyếch đại tín hiệu truyền đến nó",
+      "Ngăn không cho các packet thuộc loại Broadcast đi qua nó",
+      "Giúp định tuyến cho các packet",
+      "Kết nối nhiều máy tính lại với nhau để tạo thành một nhánh LAN (segment)"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.231 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1232,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.232] Máy tính A và Z có địa chỉ trên 2 SUBNET khác nhau. Điều gì xảy ra khi máy tính A gửi broadcasts (ARP request) đi tìm địa chỉ MAC của máy tính Z:",
+    "options": [
+      "Không có trả lời (no response)",
+      "Router sẽ trả lời với địa chỉ MAC của Z",
+      "Router sẽ trả lời với địa chỉ MAC của mình",
+      "Router sẽ gửi tiếp yêu cầu (ARP request) tới subnet của Z và lúc đó Z có thể trả lời A"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.232 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1233,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.233] Điều gì xảy ra khi máy tính A gửi broadcasts (ARP request) đi tìm địa chỉ MAC của máy tính B trên cùng một mạng:",
+    "options": [
+      "Máy chủ DNS sẽ trả lời A với địa chỉ MAC của B",
+      "Tất cả các máy tính trong mạng đều nhận được yêu cầu (ARP request) và tất cả sẽ trả lời A với địa chỉ MAC của B",
+      "Tất cả các máy tính trong mạng đều nhận được yêu cầu (ARP request) nhưng chỉ có B mới trả lời A với địa chỉ MAC của mình",
+      "Các Router gần nhất nhận được yêu cầu (ARP request) sẽ trả lời A với địa chỉ MAC của B hoặc sẽ gửi tiếp yêu cầu này tới các router khác (forwards the request to another router)"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.233 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1234,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.234] Trong mô hình OSI, việc xác định địa chỉ vật lý từ địa chỉ logic là trách nhiệm của:",
+    "options": [
+      "Tầng ứng dụng",
+      "Tầng liên kết dữ liệu",
+      "Tầng mạng",
+      "Tầng giao vận"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.234 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1235,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.235] Dịch vụ nào sau đây mà tầng liên kết dữ liệu phải cung cấp:",
+    "options": [
+      "Đặt gói tin tầng mạng vào các Frame",
+      "Mã hoá các bit thành các tín hiệu vật lý",
+      "Tạo đường truyền tin cậy",
+      "Câu A và B đều đúng"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.235 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1236,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.236] Giả sử người ta sẽ bổ sung 1 bit kiểm tra vào cuối của dòng dữ liệu gửi đi sao cho tổng số bit 1 trong chuỗi mới là một số lẻ. Bên nhận nhận được chuỗi 1000101010001 thì:",
+    "options": [
+      "Chuỗi nhận được bị lỗi",
+      "Chuỗi nhận được đúng hoàn toàn",
+      "Có thể phát hiện và sửa được lỗi trong chuỗi bit này",
+      "Không xác định lỗi trong chuỗi nhận được"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.236 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1237,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.237] Switch là thiết bị hoạt động ở tầng:",
+    "options": [
+      "Vật lý",
+      "Liên kết dữ liệu",
+      "Mạng",
+      "Vận chuyển"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.237 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1238,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.238] Công nghệ Ethernet sử dụng phương pháp truy nhập đường truyền nào sau đây:",
+    "options": [
+      "CSMA",
+      "ALOHA",
+      "CSMA/CD",
+      "TDMA"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.238 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1239,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.239] Phát biểu nào sau đây là đúng nhất cho Switch:",
+    "options": [
+      "Sử dụng địa chỉ vật lý và hoạt động tại tầng Physical của mô hình OSI",
+      "Sử dụng địa chỉ vật lý và hoạt động tại tầng Network của mô hình OSI",
+      "Sử dụng địa chỉ vật lý và hoạt động tại tầng DataLink của mô hình OSI",
+      "Sử dụng địa chỉ IP và hoạt động tại tầng Network của mô hình OSI"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.239 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1240,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.240] Điều gì sẽ xảy ra với dữ liệu khi có xung đột (collision) trong quá trình truyền dữ liệu:",
+    "options": [
+      "Hub/Switch sẽ gửi lại dữ liệu",
+      "Dữ liệu sẽ bị phá hỏng",
+      "Dữ liệu sẽ được khôi phục lại tại máy nhận",
+      "Cả A và C đúng"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.240 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1241,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.241] Công nghệ LAN nào sử dụng kỹ thuật CSMA/CD:",
+    "options": [
+      "Token Ring",
+      "Ethernet",
+      "FDDI",
+      "Tất cả các câu trên"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.241 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1242,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.242] Trang thiết bị mạng nào sau đây làm giảm bớt sự xung đột (collisions):",
+    "options": [
+      "Hub",
+      "NIC",
+      "Switch",
+      "Transceiver"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.242 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1243,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.243] Để hạn chế sự đụng độ (collision) của các gói tin trên mạng, người ta chia mạng thành các mạng nhỏ hơn và nối kết chúng lại bằng các thiết bị:",
+    "options": [
+      "Repeater",
+      "Hub",
+      "Switch",
+      "Card mạng (NIC)"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.243 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1244,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.244] Chuỗi số \"00-08-ac-41-5d-9f\" có thể là:",
+    "options": [
+      "Địa chỉ IP",
+      "Địa chỉ port",
+      "Địa chỉ MAC",
+      "Tất cả đều sai"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.244 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1245,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.245] Địa chỉ nào được Switch sử dụng khi quyết định gửi data sang cổng (port) nào:",
+    "options": [
+      "Source MAC address",
+      "Destination MAC address",
+      "Network address",
+      "Subnetwork address"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.245 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1246,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.246] Dịch vụ nào sau đây mà tầng liên kết dữ liệu phải cung cấp:",
+    "options": [
+      "Đặt gói tin tầng mạng vào các Frame",
+      "Định tuyến",
+      "Mã hoá các bit thành các tín hiệu vật lý",
+      "Tạo đường truyền tin cậy"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.246 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1247,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.247] Giả sử có một Hệ thống 2 LAN segment được nối với nhau qua một router là máy tính. Máy tính đóng vai trò Router có bao nhiêu card mạng:",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.247 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1248,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.248] Chọn định nghĩa đúng về địa chỉ MAC:",
+    "options": [
+      "Được ghi sẵn trên card mạng (NIC)",
+      "Do người quản trị mạng khai báo",
+      "Câu A và B đúng",
+      "Tất cả đều đúng"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.248 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1249,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.249] Công nghệ nào sau đây có độ đài của khung dữ liệu cố định:",
+    "options": [
+      "X25",
+      "Frame Relay",
+      "ISDN",
+      "ATM"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.249 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1250,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.250] Độ dài của khung dữ liệu của ATM là:",
+    "options": [
+      "53 byte",
+      "128 byte",
+      "512 byte",
+      "1500 byte"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.250 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1251,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.251] ATM có tốc độ trao đổi thông tin từ:",
+    "options": [
+      "2 Mbps đến 8 Mbps",
+      "155 Mbps đến 1 Gbps",
+      "100 Mbps đến 155 Mbps",
+      "155 Mbps đến 622 Mbps"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.251 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1252,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.252] Chuẩn IEEE 802 chia tầng Liên kết dữ liệu của mô hình OSI thành 2 tầng con:",
+    "options": [
+      "LLC và MAC",
+      "TCP và UDP",
+      "TCP và IP",
+      "ARP và RARP"
+    ],
+    "correct": 0,
+    "explanation": "Chuẩn IEEE 802 chia tầng Liên kết dữ liệu (Data Link Layer) thành 2 tầng con: LLC (Logical Link Control) và MAC (Media Access Control)."
+  },
+  {
+    "id": 1253,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.253] Fast Ethernet còn được gọi là:",
+    "options": [
+      "10BaseT",
+      "100BaseFX",
+      "10BaseFX",
+      "100BaseT"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.253 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1254,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.254] Tốc độ truyền dữ liệu của topology 1000Base-FX là:",
+    "options": [
+      "10 Mbps",
+      "100 Mbps",
+      "1000 Mbps",
+      "10 Gbps"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.254 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1255,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.255] Kỹ thuật mạng LAN Fast Ethernet có tốc độ truyền dữ liệu cơ bản là:",
+    "options": [
+      "10 Mbps",
+      "100 Mbps",
+      "1.000 Mbps",
+      "10.000 Mbps"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.255 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1256,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.256] Chuẩn WLAN 802.11b/g có tốc độ truyền dữ liệu tương ứng là:",
+    "options": [
+      "11/100 Mbps",
+      "11/54 Mbps",
+      "11/108 Mbps",
+      "2/54 Mbps"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.256 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1257,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.257] Tần số hoạt động của chuẩn WLAN 802.11g là:",
+    "options": [
+      "5 Ghz",
+      "2,3 Ghz",
+      "2,4 Ghz",
+      "2,5 Ghz"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.257 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1258,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.258] Đường truyền tín hiệu tương tự, đường truyền âm thoại chuẩn được sử dụng trong các cuộc giao tiếp qua điện thoại gọi là đường truyền:",
+    "options": [
+      "Quay số",
+      "Tín hiệu số trực tiếp",
+      "Any-to-any",
+      "Chuyên dụng (thuê bao)"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.258 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1259,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.259] Chức năng của Proxy là gì:",
+    "options": [
+      "Là máy đại diện cho một nhóm máy đi thực hiện một dịch vụ máy khách (client service) nào đó",
+      "Là một thiết bị thống kê lưu lượng mạng",
+      "Tất cả đều đúng",
+      "Tất cả đều sai"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.259 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1260,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.260] Trình điều khiển (driver) là:",
+    "options": [
+      "Phần cứng",
+      "Phần mềm",
+      "Thiết bị ngoại vi",
+      "Card"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.260 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1261,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.261] Giao thức nào trong các giao thức sau dùng trong mô hình mạng WAN:",
+    "options": [
+      "TCP/IP",
+      "NetBEUI",
+      "DLC",
+      "Tất cả phương án trên"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.261 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  },
+  {
+    "id": 1262,
+    "exam_type": "ngan_hang",
+    "chapter": 6,
+    "chapter_code": "nh_6",
+    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "category": "Tầng Liên Kết & Vật Lý",
+    "question": "[Câu 1.262] Giao thức nào trong các giao thức sau dùng trong mô hình mạng LAN:",
+    "options": [
+      "TCP/IP",
+      "IPX/SPX",
+      "NetBEUI",
+      "Tất cả"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.262 (Phần 6: Tầng Liên Kết & Vật Lý)."
+  }
+]

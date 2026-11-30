@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1263,
+    "exam_type": "ngan_hang",
+    "chapter": 7,
+    "chapter_code": "nh_7",
+    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "category": "An Toàn & Bảo Mật Mạng",
+    "question": "[Câu 1.263] Bảo vệ các tài nguyên thông tin trên mạng là cần thiết và cấp bách, vì:",
+    "options": [
+      "Các máy tính được nối thành mạng",
+      "Nhiều người sử dụng và phân tán về mặt vật lý",
+      "Bảo vệ các máy chủ",
+      "Chống nghe trộm thông tin."
+    ],
+    "correct": 1,
+    "explanation": "Mạng máy tính có đặc điểm là nhiều người dùng cùng khai thác và tài nguyên phân tán về mặt vật lý nên việc bảo vệ tài nguyên thông tin là rất cần thiết và cấp bách."
+  },
+  {
+    "id": 1264,
+    "exam_type": "ngan_hang",
+    "chapter": 7,
+    "chapter_code": "nh_7",
+    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "category": "An Toàn & Bảo Mật Mạng",
+    "question": "[Câu 1.264] An toàn mạng theo nghĩa là bảo vệ và đảm bảo an toàn:",
+    "options": [
+      "Phần mềm trên mạng",
+      "Tài nguyên của mạng",
+      "Phần cứng của mạng",
+      "Kho dữ liệu"
+    ],
+    "correct": 1,
+    "explanation": "An toàn mạng bao hàm việc bảo vệ và đảm bảo an toàn cho toàn bộ tài nguyên của mạng (bao gồm phần cứng, phần mềm và dữ liệu)."
+  },
+  {
+    "id": 1265,
+    "exam_type": "ngan_hang",
+    "chapter": 7,
+    "chapter_code": "nh_7",
+    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "category": "An Toàn & Bảo Mật Mạng",
+    "question": "[Câu 1.265] Vi phạm an toàn thông tin hiểu theo nghĩa:",
+    "options": [
+      "Can thiệp vào các hoạt động của mạng",
+      "Can thiệp vào các hoạt động của người sử dụng",
+      "Nội dung thông tin và luồng thông tin thay đổi",
+      "Từ chối dịch vụ"
+    ],
+    "correct": 2,
+    "explanation": "Theo giáo trình Mạng máy tính PTIT, vi phạm an toàn thông tin được hiểu là hành vi làm thay đổi nội dung thông tin và luồng thông tin truyền trên mạng."
+  },
+  {
+    "id": 1266,
+    "exam_type": "ngan_hang",
+    "chapter": 7,
+    "chapter_code": "nh_7",
+    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "category": "An Toàn & Bảo Mật Mạng",
+    "question": "[Câu 1.266] Mật mã là quá trình chuyển đối thông tin từ bản rõ sang:",
+    "options": [
+      "Dạng mã hóa",
+      "Dạng từ chối dịch vụ",
+      "Phủ nhận",
+      "Không được quyền truy xuất"
+    ],
+    "correct": 0,
+    "explanation": "Mật mã (Encryption) là quá trình chuyển đổi thông tin từ bản rõ (plaintext) sang dạng mã hóa (ciphertext) để bảo vệ tính bí mật."
+  },
+  {
+    "id": 1267,
+    "exam_type": "ngan_hang",
+    "chapter": 7,
+    "chapter_code": "nh_7",
+    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "category": "An Toàn & Bảo Mật Mạng",
+    "question": "[Câu 1.267] Firewall là một hệ thống kiểm soát, ngăn chặn:",
+    "options": [
+      "Đột nhập bất hợp pháp từ bên ngoài vào hệ thống",
+      "Sử dụng tài nguyên của mạng",
+      "Quyền truy xuất thông tin",
+      "Gián điệp"
+    ],
+    "correct": 0,
+    "explanation": "Firewall (Tường lửa) là hệ thống kiểm soát lưu lượng mạng, ngăn chặn các truy cập/đột nhập bất hợp pháp từ bên ngoài vào hệ thống mạng nội bộ."
+  },
+  {
+    "id": 1268,
+    "exam_type": "ngan_hang",
+    "chapter": 7,
+    "chapter_code": "nh_7",
+    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "category": "An Toàn & Bảo Mật Mạng",
+    "question": "[Câu 1.268] Một bộ lọc packet (cài đặt trên firewall) có thể:",
+    "options": [
+      "Chỉ các máy tính phía trong mới có khả năng khởi tạo các kết nối TCP ra các máy tính ở bên ngoài mạng",
+      "Cho phép FTP client ở bên trong có thể truy cập tới FTP server bên ngoài mà máy tính bên trong không bị hack",
+      "Cho phép FTP client ở bên ngoài có thể truy cập tới FTP server bên trong mà máy tính bên trong không bị hack",
+      "Tất cả đều đúng"
+    ],
+    "correct": 0,
+    "explanation": "Bộ lọc gói (packet filter) trên firewall có thể lọc cờ TCP (chặn các gói SYN không có ACK từ bên ngoài vào), đảm bảo chỉ các máy tính bên trong mới có thể khởi tạo kết nối TCP ra bên ngoài."
+  },
+  {
+    "id": 1269,
+    "exam_type": "ngan_hang",
+    "chapter": 7,
+    "chapter_code": "nh_7",
+    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "category": "An Toàn & Bảo Mật Mạng",
+    "question": "[Câu 1.269] Chứng thực là:",
+    "options": [
+      "Người gửi mã hóa thông điệp, người nhận giải mã thông điệp",
+      "Người gửi và người nhận xác định là nhận ra nhau",
+      "Người gửi và người nhận muốn đảm bảo thông điệp không bị thay đổi",
+      "Các dịch vụ phải có khả năng truy nhập và sẵn sàng với người dùng"
+    ],
+    "correct": 1,
+    "explanation": "Chứng thực (Authentication) là cơ chế giúp người gửi và người nhận xác minh và nhận ra đúng danh tính của nhau."
+  },
+  {
+    "id": 1270,
+    "exam_type": "ngan_hang",
+    "chapter": 7,
+    "chapter_code": "nh_7",
+    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "category": "An Toàn & Bảo Mật Mạng",
+    "question": "[Câu 1.270] Sự toàn vẹn thông điệp là:",
+    "options": [
+      "Người gửi mã hóa thông điệp, người nhận giải mã thông điệp",
+      "Người gửi và người nhận xác định là nhận ra nhau",
+      "Người gửi và người nhận muốn đảm bảo thông điệp không bị thay đổi",
+      "Các dịch vụ phải có khả năng truy nhập và sẵn sàng với người dùng"
+    ],
+    "correct": 2,
+    "explanation": "Tính toàn vẹn thông điệp (Message Integrity) đảm bảo rằng dữ liệu/thông điệp không bị sửa đổi trái phép trong quá trình truyền."
+  },
+  {
+    "id": 1271,
+    "exam_type": "ngan_hang",
+    "chapter": 7,
+    "chapter_code": "nh_7",
+    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "category": "An Toàn & Bảo Mật Mạng",
+    "question": "[Câu 1.271] DES (Data Encryption Standard) được sử dụng trong:",
+    "options": [
+      "Mã hóa khóa đối xứng",
+      "Mã hóa khóa công khai",
+      "Cả mã hóa khóa đối xứng và mã hóa khóa công khai",
+      "Tất cả các phương án trên đều sai"
+    ],
+    "correct": 0,
+    "explanation": "DES (Data Encryption Standard) là thuật toán mã hóa khóa đối xứng (Symmetric Key Encryption), dùng chung một khóa bí mật cho cả mã hóa và giải mã."
+  },
+  {
+    "id": 1272,
+    "exam_type": "ngan_hang",
+    "chapter": 7,
+    "chapter_code": "nh_7",
+    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "category": "An Toàn & Bảo Mật Mạng",
+    "question": "[Câu 1.272] Giải thuật RSA được sử dụng trong:",
+    "options": [
+      "Mã hóa khóa đối xứng",
+      "Mã hóa khóa công khai",
+      "Cả mã hóa khóa đối xứng và mã hóa khóa công khai",
+      "Tất cả các phương án trên đều sai"
+    ],
+    "correct": 1,
+    "explanation": "RSA là thuật toán mã hóa khóa công khai / bất đối xứng (Public-Key Cryptography) nổi tiếng nhất, sử dụng cặp khóa công khai và khóa bí mật."
+  }
+]

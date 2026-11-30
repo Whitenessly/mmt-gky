@@ -1,13 +1,13 @@
 /**
  * Hệ Thống Trắc Nghiệm Mạng Máy Tính - PTIT (Đề Thi Giữa Kỳ & Nâng Cao Theo Chương)
- * Hỗ trợ 290 câu hỏi (55 câu Đề gốc + 235 câu Đề nâng cao 5 chương & thực hành mạng)
+ * Hỗ trợ 586 câu hỏi (55 câu Đề gốc + 235 câu Đề nâng cao + 296 câu Ngân hàng câu hỏi INT1336)
  */
 
 const state = {
   allQuestions: [],
   filteredQuestions: [],
-  groupFilter: 'all',     // 'all' | 'de_goc' | 'de_nangcao' | 'saved' | 'wrong'
-  chapterFilter: 'all',   // 'all' | 'goc_1' | 'goc_2' | 'ch1' | 'ch2' | 'ch3' | 'ch4' | 'ch5' | 'practice'
+  groupFilter: 'all',     // 'all' | 'de_goc' | 'de_nangcao' | 'ngan_hang' | 'saved' | 'wrong'
+  chapterFilter: 'all',   // 'all' | 'goc_1' | 'goc_2' | 'ch1'..'ch5' | 'practice' | 'nh_1'..'nh_8'
   categoryFilter: 'all',  // 'all' | specific category name
   searchQuery: '',
   mode: 'study',          // 'study' | 'exam'
@@ -107,6 +107,10 @@ function getChapterBadge(q) {
   if (q.chapter_code === 'practice') {
     return '<span class="px-2.5 py-1 text-xs font-semibold rounded-md bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300">Thực Hành & Lệnh Mạng</span>';
   }
+  if (q.exam_type === 'ngan_hang' || (q.chapter_code && q.chapter_code.startsWith('nh_'))) {
+    const label = q.chapter_title || 'Ngân Hàng Câu Hỏi';
+    return `<span class="px-2.5 py-1 text-xs font-semibold rounded-md bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">Ngân hàng • ${label}</span>`;
+  }
   return '<span class="px-2.5 py-1 text-xs font-semibold rounded-md bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300">MMT PTIT</span>';
 }
 async function loadAllQuestions() {
@@ -148,6 +152,26 @@ async function loadAllQuestions() {
         });
       });
     }
+    if (b.ngan_hang) {
+      const nhCodeMap = {
+        'phan_1_khai_niem_co_ban': 'nh_1',
+        'phan_2_osi_tcpip': 'nh_2',
+        'phan_3_tang_ung_dung': 'nh_3',
+        'phan_4_tang_giao_van': 'nh_4',
+        'phan_5_tang_mang': 'nh_5',
+        'phan_6_lien_ket_vat_ly': 'nh_6',
+        'phan_7_an_toan_bao_mat': 'nh_7',
+        'phan_8_cong_cu_mang': 'nh_8'
+      };
+      Object.keys(b.ngan_hang).forEach(k => {
+        const arr = b.ngan_hang[k] || [];
+        arr.forEach(q => {
+          q.exam_type = 'ngan_hang';
+          q.chapter_code = q.chapter_code || nhCodeMap[k] || 'nh_' + (q.chapter || 1);
+          loadedQuestions.push(q);
+        });
+      });
+    }
   }
 
   // 2. Nếu bundle chưa có hoặc chạy qua Web Server, thử fetch thêm từ file JSON
@@ -161,7 +185,15 @@ async function loadAllQuestions() {
         { url: 'src/de_nangcao/chuong_3_tang_giao_van.json', type: 'nang_cao', code: 'ch3' },
         { url: 'src/de_nangcao/chuong_4_tang_mang.json', type: 'nang_cao', code: 'ch4' },
         { url: 'src/de_nangcao/chuong_5_tang_lien_ket.json', type: 'nang_cao', code: 'ch5' },
-        { url: 'src/de_nangcao/cong_cu_thuc_hanh_mang.json', type: 'nang_cao', code: 'practice' }
+        { url: 'src/de_nangcao/cong_cu_thuc_hanh_mang.json', type: 'nang_cao', code: 'practice' },
+        { url: 'src/ngan_hang/phan_1_khai_niem_co_ban.json', type: 'ngan_hang', code: 'nh_1' },
+        { url: 'src/ngan_hang/phan_2_osi_tcpip.json', type: 'ngan_hang', code: 'nh_2' },
+        { url: 'src/ngan_hang/phan_3_tang_ung_dung.json', type: 'ngan_hang', code: 'nh_3' },
+        { url: 'src/ngan_hang/phan_4_tang_giao_van.json', type: 'ngan_hang', code: 'nh_4' },
+        { url: 'src/ngan_hang/phan_5_tang_mang.json', type: 'ngan_hang', code: 'nh_5' },
+        { url: 'src/ngan_hang/phan_6_lien_ket_vat_ly.json', type: 'ngan_hang', code: 'nh_6' },
+        { url: 'src/ngan_hang/phan_7_an_toan_bao_mat.json', type: 'ngan_hang', code: 'nh_7' },
+        { url: 'src/ngan_hang/phan_8_cong_cu_mang.json', type: 'ngan_hang', code: 'nh_8' }
       ];
 
       for (const item of fetchList) {
@@ -215,7 +247,15 @@ function populateChapterFilter() {
     { value: 'ch3', group: 'de_nangcao', label: '⚡ Chương 3 (Nâng cao): Tầng Giao Vận (35 câu)' },
     { value: 'ch4', group: 'de_nangcao', label: '🔀 Chương 4 (Nâng cao): Tầng Mạng (40 câu)' },
     { value: 'ch5', group: 'de_nangcao', label: '🔗 Chương 5 (Nâng cao): Tầng Liên Kết & LAN (35 câu)' },
-    { value: 'practice', group: 'de_nangcao', label: '💻 Chuyên đề Thực Hành & Công Cụ Mạng (55 câu)' }
+    { value: 'practice', group: 'de_nangcao', label: '💻 Chuyên đề Thực Hành & Công Cụ Mạng (55 câu)' },
+    { value: 'nh_1', group: 'ngan_hang', label: '📚 Phần 1 (Ngân hàng): Các Khái Niệm Cơ Bản (57 câu)' },
+    { value: 'nh_2', group: 'ngan_hang', label: '📚 Phần 2 (Ngân hàng): Mô Hình OSI & TCP/IP (31 câu)' },
+    { value: 'nh_3', group: 'ngan_hang', label: '📚 Phần 3 (Ngân hàng): Tầng Ứng Dụng (38 câu)' },
+    { value: 'nh_4', group: 'ngan_hang', label: '📚 Phần 4 (Ngân hàng): Tầng Giao Vận (34 câu)' },
+    { value: 'nh_5', group: 'ngan_hang', label: '📚 Phần 5 (Ngân hàng): Tầng Mạng (57 câu)' },
+    { value: 'nh_6', group: 'ngan_hang', label: '📚 Phần 6 (Ngân hàng): Tầng Liên Kết & Vật Lý (45 câu)' },
+    { value: 'nh_7', group: 'ngan_hang', label: '📚 Phần 7 (Ngân hàng): An Toàn & Bảo Mật Mạng (10 câu)' },
+    { value: 'nh_8', group: 'ngan_hang', label: '📚 Phần 8 (Ngân hàng): Các Công Cụ Mạng (24 câu)' }
   ];
 
   dom.chapterSelect.innerHTML = '';
@@ -224,6 +264,7 @@ function populateChapterFilter() {
     if (ch.value === 'all') return true;
     if (group === 'de_goc') return ch.group === 'de_goc';
     if (group === 'de_nangcao') return ch.group === 'de_nangcao';
+    if (group === 'ngan_hang') return ch.group === 'ngan_hang';
     return true; // group === 'all' | 'saved' | 'wrong'
   });
 
@@ -251,6 +292,8 @@ function populateCategoryFilter() {
     relevantQuestions = relevantQuestions.filter(q => q.exam_type === 'goc');
   } else if (state.groupFilter === 'de_nangcao') {
     relevantQuestions = relevantQuestions.filter(q => q.exam_type === 'nang_cao');
+  } else if (state.groupFilter === 'ngan_hang') {
+    relevantQuestions = relevantQuestions.filter(q => q.exam_type === 'ngan_hang');
   }
 
   // Thu hẹp theo chương
@@ -575,6 +618,8 @@ function applyFilters() {
     list = list.filter(q => q.exam_type === 'goc');
   } else if (state.groupFilter === 'de_nangcao') {
     list = list.filter(q => q.exam_type === 'nang_cao');
+  } else if (state.groupFilter === 'ngan_hang') {
+    list = list.filter(q => q.exam_type === 'ngan_hang');
   } else if (state.groupFilter === 'saved') {
     list = list.filter(q => state.flaggedQuestions.has(q.id));
   } else if (state.groupFilter === 'wrong') {

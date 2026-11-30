@@ -1,0 +1,529 @@
+[
+  {
+    "id": 1058,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.58] Thứ tự của các tầng trong mô hình tham chiếu OSI:",
+    "options": [
+      "Physical, Data Link, Network, Transport, System, Presentation, Application",
+      "Physical, Data Link, Network, Transport, Session, Presentation, Application",
+      "Physical, Data Link, Network, Transform, Session, Presentation, Application",
+      "Presentation, Data Link, Network, Transport, Session, Physical, Application"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.58 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1059,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.59] Thứ tự các tầng từ cao đến thấp trong mô hình TCP/IP:",
+    "options": [
+      "Application, Internet, Transport, Network Access",
+      "Application, Network Access, Transport, Internet",
+      "Application, Transport, Internet, Network Access",
+      "Transport, Internet, Application, Network Access"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.59 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1060,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.60] Thứ tự đúng của các đơn vị dữ liệu trong mô hình TCP/IP:",
+    "options": [
+      "Data, Frame, Segment, Packet, Bit",
+      "Data, Segment, Frame, Packet, Bit",
+      "Data, Packet, Frame, Segment, Bit",
+      "Data, Segment, Packet, Frame, Bit"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.60 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1061,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.61] Thứ tự các tầng của mô hình OSI theo thứ tự từ trên xuống là:",
+    "options": [
+      "Ứng dụng, Trình diễn, Phiên, Giao vận, Liên kết, Mạng, Vật lý",
+      "Ứng dụng, Trình diễn, Phiên, Mạng, Giao vận, Liên kết, Vật lý",
+      "Ứng dụng, Trình diễn, Phiên, Giao vận, Mạng, Liên kết, Vật lý",
+      "Ứng dụng, Trình diễn, Giao vận, Phiên, Liên kết, Mạng, Vật lý"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.61 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1062,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.62] Chức năng của tầng trình diễn là chuyển đổi:",
+    "options": [
+      "Ngôn ngữ người sử dụng về ngôn ngữ chung của mạng",
+      "Cấu trúc thông tin về cấu trúc khung",
+      "Khuôn dạng của gói tin",
+      "Các phiên truyền thông giữa các thực thể"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.62 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1063,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.63] Chức năng của tầng giao vận là:",
+    "options": [
+      "Vận chuyển thông tin giữa các máy chủ (End to End)",
+      "Kiểm soát lỗi và luồng dữ liệu",
+      "Đóng gói và vận chuyển thông tin",
+      "Phân mảnh và đóng gói dữ liệu"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.63 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1064,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.64] Chức năng của tầng mạng là:",
+    "options": [
+      "Thực hiện chọn đường",
+      "Thực hiện chuyển mạch",
+      "Kiểm soát lỗi và luồng dữ liệu",
+      "Đóng gói dữ liệu"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.64 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1065,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.65] Chức năng của tầng liên kết dữ liệu là:",
+    "options": [
+      "Tạo khung thông tin (Frame)",
+      "Đóng gói dữ liệu",
+      "Chọn đường",
+      "Vận chuyển thông tin giữa các máy chủ (End to End)"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.65 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1066,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.66] Chức năng của tầng vật lý là:",
+    "options": [
+      "Đảm bảo các yêu cầu truyền/nhận các chuỗi bit qua các phương tiện vật lý",
+      "Kiểm soát lỗi và luồng dữ liệu",
+      "Tạo khung thông tin",
+      "Phân mảnh và đóng gói dữ liệu"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.66 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1067,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.67] Khi kết nối máy tính từ nhà vào ISP thông qua đường dây điện thoại, tín hiệu trên đường điện thoại sẽ thuộc về tầng:",
+    "options": [
+      "Giao vận",
+      "Mạng",
+      "Liên kết dữ liệu",
+      "Vật lý"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.67 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1068,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.68] Theo mô hình OSI, định dạng ảnh JPG nằm ở tầng:",
+    "options": [
+      "Ứng dụng",
+      "Phiên",
+      "Trình diễn",
+      "Mạng"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.68 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1069,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.69] Mô hình OSI chia hoạt động truyền thông thành mấy tầng:",
+    "options": [
+      "7 tầng",
+      "5 tầng.",
+      "4 tầng",
+      "3 tầng."
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.69 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1070,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.70] Các tầng của mô hình OSI theo thứ tự từ dưới lên là:",
+    "options": [
+      "Vật lý, TCP, IP, Mạng, Giao vận, Phiên, Trình diễn và Ứng dụng",
+      "Vật lý, Liên kết dữ liệu, Giao vận, Mạng, Phiên, Trình diễn và Ứng dụng.",
+      "Vật lý, Liên kết dữ liệu, Mạng, Giao vận, Phiên, Trình diễn và Ứng dụng.",
+      "Vật lý, Liên kết dữ liệu, Mạng, TCP, IP, Phiên và Ứng dụng."
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.70 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1071,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.71] Tầng nào xác định giao diện giữa người sử dụng và môi trường OSI:",
+    "options": [
+      "Tầng ứng dụng",
+      "Tầng trình diễn",
+      "Tầng phiên",
+      "Tầng vận chuyển"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.71 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1072,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.72] Tầng nào dưới đây thiết lập, duy trì, huỷ bỏ \"các giao dịch\" giữa các thực thể đầu cuối:",
+    "options": [
+      "Tầng mạng",
+      "Tầng liên kết dữ liệu",
+      "Tầng phiên",
+      "Tầng vật lý"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.72 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1073,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.73] Tầng nào thực hiện việc chuyển giao các thông điệp giữa các tiến trình trên các thiết bị:",
+    "options": [
+      "Tầng mạng",
+      "Tầng giao vận",
+      "Tầng liên kết dữ liệu",
+      "Tầng phiên"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.73 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1074,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.74] Điều khiển các cuộc liên lạc là chức năng của tầng nào:",
+    "options": [
+      "Vật lý",
+      "Tầng mạng",
+      "Tầng phiên",
+      "Tầng trình diễn"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.74 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1075,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.75] Trong mô hình OSI, tầng nào thực hiện việc chọn đường và chuyển tiếp thông tin:",
+    "options": [
+      "Network",
+      "Transport",
+      "Session",
+      "Data link"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.75 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1076,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.76] Trong mô hình OSI, việc mở và đóng các cuộc hội thoại giữa các máy tính là trách nhiệm của:",
+    "options": [
+      "Tầng phiên",
+      "Tầng giao vận",
+      "Tầng liên kết dữ liệu",
+      "Tầng vật lý"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.76 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1077,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.77] Trong mô hình OSI, đâu là mối quan hệ của một tầng (N) đối với tầng bên trên nó (N+1):",
+    "options": [
+      "Tầng N cung cấp các dịch vụ cho tầng N+1",
+      "Tầng N+1 bổ sung một phần đầu vào thông tin nhận được từ tầng N",
+      "Tầng N vận dụng các dịch vụ do tầng N+1 cung cấp",
+      "Tầng N không có tác động gì lên tầng N+1"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.77 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1078,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.78] Trong mô hình mạng Internet, chuẩn UNICODE (cho việc mã hoá các ký tự) sẽ nằm ở tầng:",
+    "options": [
+      "Ứng dụng",
+      "Giao vận",
+      "Mạng",
+      "Liên kết dữ liệu"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.78 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1079,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.79] Theo mô hình OSI, định dạng ảnh JPG nằm ở tầng:",
+    "options": [
+      "Ứng dụng",
+      "Phiên",
+      "Trình diễn",
+      "Mạng"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.79 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1080,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.80] Đơn vị dữ liệu ở tầng presentation là:",
+    "options": [
+      "Byte",
+      "Data",
+      "Frame",
+      "Packet"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.80 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1081,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.81] Chọn chức năng của tầng Presentation:",
+    "options": [
+      "Mã hoá dữ liệu và nén dữ liệu",
+      "Cung cấp các dịch vụ mạng người dùng",
+      "Đánh địa chỉ",
+      "Tất cả đều sai"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.81 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1082,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.82] Tầng nào trong mô hình OSI chịu trách nhiệm mã hoá dữ liệu:",
+    "options": [
+      "Application",
+      "Presentation",
+      "Session",
+      "Transport"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.82 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1083,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.83] Tầng nào trong mô hình OSI làm việc với các tín hiệu điện:",
+    "options": [
+      "Data Link",
+      "Network",
+      "Physical",
+      "Transport"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.83 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1084,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.84] Mô hình TCP/IP chia hoạt động truyền thông thành mấy tầng:",
+    "options": [
+      "7 tầng",
+      "6 tầng.",
+      "4 tầng",
+      "3 tầng."
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.84 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1085,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.85] Thứ tự các tầng từ thấp đến cao trong mô hình TCP/IP:",
+    "options": [
+      "Ứng dụng, Mạng, Giao vận, Truy nhập mạng",
+      "Mạng, Giao vận, Truy nhập mạng, Ứng dụng",
+      "Truy nhập mạng, Mạng, Giao vận, Ứng dụng",
+      "Truy nhập mạng, Giao vận, Mạng, Ứng dụng"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.85 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1086,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.86] Đơn vị dữ liệu ở tầng Data link là:",
+    "options": [
+      "Byte",
+      "Data",
+      "Frame",
+      "Packet"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.86 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1087,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.87] Đơn vị dữ liệu ở tầng Internet là:",
+    "options": [
+      "Byte",
+      "Data",
+      "Frame",
+      "Datagram"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.87 (Phần 2: Mô Hình OSI và TCP/IP)."
+  },
+  {
+    "id": 1088,
+    "exam_type": "ngan_hang",
+    "chapter": 2,
+    "chapter_code": "nh_2",
+    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "category": "Mô Hình OSI & TCP/IP",
+    "question": "[Câu 1.88] Chức năng của tầng ứng dụng là:",
+    "options": [
+      "Tạo khung thông tin (Frame)",
+      "Đóng gói dữ liệu",
+      "Cung cấp các phương tiện để người dùng có thể truy nhập được vào môi trường mạng",
+      "Vận chuyển thông tin giữa các máy chủ (End to End)"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.88 (Phần 2: Mô Hình OSI và TCP/IP)."
+  }
+]

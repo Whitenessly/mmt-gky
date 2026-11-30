@@ -1,0 +1,971 @@
+[
+  {
+    "id": 1001,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.1] Các mạng máy tính được thiết kế và cài đặt theo quan điểm:",
+    "options": [
+      "Có cấu trúc đa tầng",
+      "Nhiều tầng",
+      "Theo lớp",
+      "Tập hợp"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.1 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1002,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.2] Khi sử dụng mạng máy tính ta sẽ thu được các lợi ích:",
+    "options": [
+      "Chia sẻ tài nguyên (ổ cứng, cơ sở dữ liệu, máy in, các phần mềm tiện ích...)",
+      "Quản lý tập trung",
+      "Tận dụng năng lực xử lý của các máy tính rỗi kết hợp lại để thực hiện các công việc lớn",
+      "Tất cả đều đúng"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.2 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1003,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.3] Đơn vị cơ bản đo tốc độ truyền dữ liệu là:",
+    "options": [
+      "Bit",
+      "Byte",
+      "Bps (bit per second)",
+      "Hz"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.3 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1004,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.4] Quá trình dữ liệu di chuyển từ hệ thống máy tính này sang hệ thống máy tính khác phải trải qua giai đoạn nào:",
+    "options": [
+      "Phân tích dữ liệu",
+      "Nén dữ liệu",
+      "Đóng gói",
+      "Lọc dữ liệu"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.4 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1005,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.5] Kết nối mạng sử dụng các giao thức khác nhau bằng các:",
+    "options": [
+      "Bộ chuyển tiếp",
+      "Cổng giao tiếp",
+      "SONET",
+      "Bộ định tuyến Mẫu 2"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.5 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1006,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.6] Nhược điểm của mạng dạng hình sao (Star) là:",
+    "options": [
+      "Khó cài đặt và bảo trì",
+      "Khó khắc phục khi lỗi cáp xảy ra, và ảnh hưởng tới các nút mạng khác",
+      "Cần quá nhiều cáp để kết nối tới nút mạng trung tâm",
+      "Không có khả năng thay đổi khi đã lắp đặt"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.6 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1007,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.7] Đặc điểm của mạng dạng Bus:",
+    "options": [
+      "Tất cả các nút mạng kết nối vào nút mạng trung tâm (ví dụ như Hub)",
+      "Tất cả các nút kết nối trên cùng một đường truyền vật lý",
+      "Tất cả các nút mạng đều kết nối trực tiếp với nhau",
+      "Mỗi nút mạng kết nối với 2 nút mạng còn lại"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.7 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1008,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.8] Trong kỹ thuật chuyển mạch kênh, trước khi trao đổi thông tin, hệ thống sẽ thiết lập kết nối giữa 2 thực thể bằng một:",
+    "options": [
+      "Đường truyền vật lý",
+      "Kết nối ảo",
+      "Đường ảo",
+      "Đường truyền logic"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.8 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1009,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.9] Kết nối liên mạng các mạng LAN, WAN, MAN độc lập với nhau bằng các thiết bị có chức năng:",
+    "options": [
+      "Kiểm soát lỗi, kiểm soát luồng",
+      "Định tuyến",
+      "Điều khiển liên kết",
+      "Điều khiển lưu lượng và đồng bộ hoá"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.9 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1010,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.10] Cáp UTP Cat5e sử dụng đầu nối:",
+    "options": [
+      "RJ - 58",
+      "BNC",
+      "RJ - 45",
+      "ST"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.10 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1011,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.11] Cáp UTP Cat 5 có bao nhiêu đôi cáp:",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.11 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1012,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.12] Đặc điểm quan trọng của kiến trúc mạng client/server (khách/chủ):",
+    "options": [
+      "Client/server là kiến trúc phân cấp, client đóng vai trò yêu cầu và server đáp ứng lại các yêu cầu đó.",
+      "Server là host luôn hoạt động, thường có IP cố định, có nhóm các server để chia sẻ công việc. Client có kết nối không liên tục, địa chỉ IP có thể thay đổi, truyền thông với server và thường không truyền thông trực tiếp với client khác.",
+      "Câu A và B đều đúng",
+      "Câu A và B đều sai"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.12 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1013,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.13] Khẳng định nào sau đây là đúng khi nói về mạng có cấu trúc điểm- điểm:",
+    "options": [
+      "Mạng quảng bá",
+      "Nối từng cặp node lại với nhau theo một hình học xác định",
+      "Mạng lưu và chuyển tiếp (Store - and - Forward)",
+      "Các node trung gian: tiếp nhận, lưu trữ tạm thời và gửi tiếp thông tin"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.13 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1014,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.14] Khẳng định nào sau đây là đúng khi nói về nhược điểm của mạng có cấu trúc điểm- điểm:",
+    "options": [
+      "Khả năng đụng độ thông tin (collision) thấp",
+      "Hiệu suất sử dụng đường truyền thấp, chiếm dụng nhiều tài nguyên",
+      "Độ trễ lớn, tốn nhiều thời gian để thiết lập đường truyền và xử lý tại các node",
+      "Tốc độ trao đổi thông tin thấp"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.14 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1015,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.15] Khẳng định nào sau đây là đúng khi nói về đặc trưng của mạng quảng bá:",
+    "options": [
+      "Tất cả các node cùng truy nhập chung trên một đường truyền vật lý",
+      "Nối từng cặp node lại với nhau theo một hình học xác định",
+      "Các node trung gian: tiếp nhận, lưu trữ tạm thời và gửi tiếp thông tin",
+      "Khả năng đụng độ thông tin (collision) thấp"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.15 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1016,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.16] Khẳng định nào sau đây là đúng khi nói về mạng chuyển mạch kênh:",
+    "options": [
+      "Thiết lập liên kết vật lý, truyền dữ liệu và giải phóng liên kết giữa 2 thực thể",
+      "Thiết lập liên kết logic, truyền dữ liệu và giải phóng liên kết giữa 2 thực thể",
+      "Truyền dữ liệu giữa 2 thực thể",
+      "Thiết lập liên kết và giải phóng liên kết giữa 2 thực thể"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.16 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1017,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.17] Khẳng định nào sau đây là đúng khi nói về mạng chuyển mạch gói:",
+    "options": [
+      "Gói tin lưu chuyển trên các kết nối logic",
+      "Gói tin lưu chuyển trên các kết nối vật lý",
+      "Gói tin lưu chuyển độc lập hướng đích",
+      "Gói tin lưu chuyển trên các kết nối logic hướng đích và trên một đường có thể có nhiều gói tin cùng lưu chuyển"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.17 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1018,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.18] Khẳng định nào sau đây là đúng khi nói về quá trình phân mảnh gói tin:",
+    "options": [
+      "Làm giảm thời gian xử lý",
+      "Làm tăng tính linh hoạt của mạng",
+      "Ảnh hưởng đến tốc độ trao đổi dữ liệu trong mạng",
+      "Tăng tốc độ trao đổi thông tin trong mạng"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.18 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1019,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.19] Khẳng định nào sau đây là đúng khi nói về truyền dữ liệu theo phương thức hướng liên kết:",
+    "options": [
+      "Có độ tin cậy cao, đảm bảo chất lượng dịch vụ và có xác nhận",
+      "Không cần độ tin cậy cao, chất lượng dịch vụ thấp",
+      "Có xác nhận, không kiểm soát lỗi, kiểm soát luồng",
+      "Độ tin cậy cao, không xác nhận"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.19 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1020,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.20] Khẳng định nào sau đây là đúng nói về cấu trúc vật lý của mạng:",
+    "options": [
+      "Giao thức mạng (Protocol)",
+      "Hình trạng mạng (Topology )",
+      "Phương tiện truyền",
+      "Các dịch vụ mạng"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.20 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1021,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.21] Mạng Internet là:",
+    "options": [
+      "Mạng của các máy tính toàn cầu kết nối lại với nhau theo giao thức TCP/IP",
+      "Mạng diện rộng",
+      "Mạng máy tính toàn cầu",
+      "Mạng của các mạng con kết nối lại với nhau"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.21 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1022,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.22] Trong mạng hình BUS, tất cả các trạm truy nhập ngẫu nhiên vào:",
+    "options": [
+      "Đường truyền chung",
+      "Máy chủ mạng",
+      "Bộ nhớ đệm",
+      "Các thiết bị kết nối mạng"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.22 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1023,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.23] Mạng LAN hình sao (STAR) khi có sự cố:",
+    "options": [
+      "Sẽ ngừng hoạt động toàn bộ hệ thống",
+      "Không ảnh hưởng tới hoạt động toàn bộ hệ thống",
+      "Chỉ ảnh hướng đến trạm có sự cố",
+      "Chỉ ảnh hướng đến một phần của hệ thống"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.23 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1024,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.24] Với kiểu kết nối mạng theo dạng hình sao (Star), khi một trạm trong mạng ngưng hoạt động thì các trạm còn lại:",
+    "options": [
+      "Hoạt động bình thường",
+      "Đều ngưng hoạt động",
+      "Hoạt động không ổn định",
+      "Các câu trên đều sai"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.24 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1025,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.25] Hình trạng mạng nào cho phép tất cả các cặp thiết bị đều có 1 đường nối vật lý trực tiếp:",
+    "options": [
+      "Star (dạng sao)",
+      "Bus (dạng đường trục)",
+      "Mesh (dạng lưới)",
+      "Hierarchical (dạng phân cấp)"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.25 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1026,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.26] Về nguyên tắc cơ bản, dùng cáp UTP Cat5e nào sau đây để kết nối trực tiếp giữa 2 PC với nhau:",
+    "options": [
+      "Cáp thẳng",
+      "Cáp chéo",
+      "Cáp cuộn",
+      "Cả 3 loại trên"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.26 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1027,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.27] Kết quả nào sau đây không đúng:",
+    "options": [
+      "163 chuyển sang nhị phân sẽ có giá trị là: 10100011",
+      "111 chuyển sang nhị phân sẽ có giá trị là : 01110011",
+      "125 chuyển sang nhị phân sẽ có giá trị là : 01111101",
+      "178 chuyển sang nhị phân sẽ có giá trị là : 10110010"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.27 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1028,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.28] Kiểu mạng nào được hạn chế ở cấp tòa cao ốc hay một công sở:",
+    "options": [
+      "GAN",
+      "WAN",
+      "MAN",
+      "LAN"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.28 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1029,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.29] Chiều dài tối đa của một đoạn trong kiến trúc 100Base-TX:",
+    "options": [
+      "3 km",
+      "100 mét",
+      "550 mét",
+      "25 mét"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.29 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1030,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.30] Xét về tỷ lệ lỗi trên đường truyền dữ liệu thì loại mạng nào cao nhất:",
+    "options": [
+      "MAN",
+      "WAN",
+      "Internet",
+      "LAN"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.30 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1031,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.31] Độ dài tối đa cho phép khi sử dụng dây cáp mạng UTP là bao nhiêu mét:",
+    "options": [
+      "100",
+      "200",
+      "350",
+      "400"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.31 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1032,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.32] Quá trình dữ liệu di chuyển từ hệ thống máy tính này sang hệ thống máy tính khác phải trải qua giai đoạn nào:",
+    "options": [
+      "Phân tích dữ liệu",
+      "Lọc dữ liệu",
+      "Đóng gói dữ liệu",
+      "Kiểm thử dữ liệu"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.32 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1033,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.33] Khi nối mạng giữa 2 máy tính, thường sử dụng loại cáp nào để nối trực tiếp giữa chúng:",
+    "options": [
+      "Cáp quang",
+      "Cáp UTP thẳng",
+      "Cáp STP",
+      "Cáp UTP chéo"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.33 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1034,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.34] Các quy tắc điều quản việc truyền thông máy tính được gọi là:",
+    "options": [
+      "Các giao thức",
+      "Các dịch vụ",
+      "Các hệ điều hành mạng",
+      "Các thiết bị mang tải"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.34 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1035,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.35] Hai kiểu máy tính khác nhau có thể truyền thông nếu:",
+    "options": [
+      "Chúng cài đặt cùng hệ điều hành mạng",
+      "Chúng tuân thủ theo mô hình OSI",
+      "Chúng cùng dùng giao thức TCP/IP",
+      "Chúng có phần cứng giống nhau"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.35 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1036,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.36] Để kết nối hai máy tính với nhau ta có thể sử dụng:",
+    "options": [
+      "Hub",
+      "Switch",
+      "Nối cáp trực tiếp",
+      "Tất cả đều đúng"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.36 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1037,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.37] Biễu diễn số 125 từ cơ số decimal sang cơ số binary:",
+    "options": [
+      "01111101",
+      "01101111",
+      "01011111",
+      "1111101"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.37 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1038,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.38] Số nhị phân nào dưới đây có giá trị là 164:",
+    "options": [
+      "10100100",
+      "10010010",
+      "11000100",
+      "10101010"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.38 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1039,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.39] Thiết bị nào hoạt động ở tầng Vật lý:",
+    "options": [
+      "Switch",
+      "Card mạng",
+      "Hub và repeater",
+      "Router"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.39 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1040,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.40] Môi trường truyền tin thông thuờng trong mạng máy tính là:",
+    "options": [
+      "Các loại cáp như: UTP, STP, cáp điện thoại, cáp quang,...",
+      "Sóng hồng ngoại",
+      "Tất cả môi trườngng nêu trên",
+      "Không cái gì đúng"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.40 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1041,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.41] Các thành phần tạo nên mạng là:",
+    "options": [
+      "Máy tính, hub, switch",
+      "Network adapter, cable",
+      "Protocol",
+      "Tất cả đều đúng"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.41 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1042,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.42] Khẳng định nào sau đây là đúng khi nói về đặc tính để phân biệt một tế bào (cell) và một gói tin:",
+    "options": [
+      "Các tế bào nhỏ hơn một gói tin",
+      "Các tế bào không có địa chỉ vật lý",
+      "Các tế bào có độ dài cố định",
+      "Các gói tin có độ dài cố định"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.42 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1043,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.43] Protocol là:",
+    "options": [
+      "Các qui tắc để cho phép các máy tính có thể giao tiếp được với nhau",
+      "Một trong những thành phần không thể thiếu trong hệ thống mạng",
+      "A và B sai",
+      "A và B đúng"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.43 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1044,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.44] Thiết bị nào sau đây được sử dụng tại trung tâm của mạng hình sao:",
+    "options": [
+      "Switch, Brigde",
+      "Netcard",
+      "Port",
+      "Repeater"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.44 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1045,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.45] Kiến trúc một mạng LAN có thể là:",
+    "options": [
+      "RING",
+      "BUS",
+      "STAR",
+      "Có thể sử dụng riêng hoặc phối hợp cả A, B và C"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.45 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1046,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.46] Giá trị của 11101101 (giá trị các bit nhị phân) trong cơ số 16 là:",
+    "options": [
+      "CB",
+      "ED",
+      "CF",
+      "EC"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.46 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1047,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.47] Mô tả nào sau đây dành cho mạng hình sao (star):",
+    "options": [
+      "Truyền dữ liệu qua cáp đồng trục",
+      "Mỗi nút mạng đều kết nối trực tiếp với tất cả các nút khác",
+      "Có một nút trung tâm và các nút mạng khác kết nối đến",
+      "Các nút mạng sử dụng chung một đường cáp"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.47 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1048,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.48] Loại cáp nào được sử dụng phổ biến nhất hiện nay:",
+    "options": [
+      "Cáp đồng trục",
+      "Cáp STP",
+      "Cáp UTP (CAT 5)",
+      "Cáp quang"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.48 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1049,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.49] Giao thức mạng nào dưới đây được sử dụng trong mạng cục bộ LAN:",
+    "options": [
+      "TCP/IP",
+      "NetBIOS",
+      "IPX",
+      "Tất cả các câu trên"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.49 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1050,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.50] Khẳng định nào sau đây là đúng khi nói về giao thức sử dụng trên cáp sợi quang:",
+    "options": [
+      "Frame Relay",
+      "FDDI",
+      "SONET",
+      "Cả B và C đều đúng"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.50 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1051,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.51] Các chuẩn Internet là:",
+    "options": [
+      "TCP và UDP",
+      "ACK và NAK",
+      "RFC và IETF",
+      "FDM và TDM"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.51 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1052,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.52] Giải thông (bandwidth) là:",
+    "options": [
+      "Tốc độ truyền dữ liệu trên đường truyền",
+      "Độ đo phạm vi tần số mà đường truyền có thể đáp ứng được",
+      "Độ đo sự yếu đi của tín hiệu trên đường truyền",
+      "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.52 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1053,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.53] Thông lượng (throughput) là:",
+    "options": [
+      "Tốc độ truyền dữ liệu trên đường truyền",
+      "Độ đo phạm vi tần số mà đường truyền có thể đáp ứng được",
+      "Độ đo sự yếu đi của tín hiệu trên đường truyền",
+      "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.53 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1054,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.54] Độ suy hao là:",
+    "options": [
+      "Tốc độ truyền dữ liệu trên đường truyền",
+      "Độ đo phạm vi tần số mà đường truyền có thể đáp ứng được",
+      "Độ đo sự yếu đi của tín hiệu trên đường truyền",
+      "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.54 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1055,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.55] Độ nhiễu điện từ là:",
+    "options": [
+      "Tốc độ truyền dữ liệu trên đường truyền",
+      "Độ đo phạm vi tần số mà đường truyền có thể đáp ứng được",
+      "Độ đo sự yếu đi của tín hiệu trên đường truyền",
+      "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.55 (Phần 1: Các Khái Niệm Cơ Bản)."
+  },
+  {
+    "id": 1056,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.56] Truyền dẫn theo dải cơ sở (baseband):",
+    "options": [
+      "Toàn bộ khả năng đường truyền được dành cho một kênh thông duy nhất",
+      "Hai kênh truyền thông cùng phân chia giải thông của đường truyền",
+      "Ba kênh truyền thông cùng phân chia giải thông của đường truyền",
+      "Nhiều kênh truyền thông cùng phân chia giải thông của đường truyền"
+    ],
+    "correct": 0,
+    "explanation": "Truyền dẫn dải cơ sở (Baseband) sử dụng toàn bộ băng thông của đường truyền cho một kênh tín hiệu số duy nhất tại một thời điểm."
+  },
+  {
+    "id": 1057,
+    "exam_type": "ngan_hang",
+    "chapter": 1,
+    "chapter_code": "nh_1",
+    "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+    "category": "Khái Niệm Cơ Bản",
+    "question": "[Câu 1.57] Truyền dẫn theo dải rộng (broadband):",
+    "options": [
+      "Toàn bộ khả năng đường truyền được dành cho một kênh thông duy nhất",
+      "Hai kênh truyền thông cùng phân chia giải thông của đường truyền",
+      "Ba kênh truyền thông cùng phân chia giải thông của đường truyền",
+      "Nhiều kênh truyền thông cùng phân chia giải thông của đường truyền"
+    ],
+    "correct": 3,
+    "explanation": "Truyền dẫn dải rộng (Broadband) chia băng thông đường truyền thành nhiều kênh tần số để truyền đồng thời nhiều tín hiệu (ghép kênh phân chia tần số FDM)."
+  }
+]

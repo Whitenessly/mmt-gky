@@ -1,0 +1,580 @@
+[
+  {
+    "id": 1127,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.127] Những giao thức nào sau đây thuộc tầng vận chuyển (Transport Layer) trong mô hình TCP/IP:",
+    "options": [
+      "UDP",
+      "IP",
+      "TCP",
+      "Cả A và C đều đúng"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.127 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1128,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.128] Giao thức nào cung cấp tính năng vận chuyển gói tin có độ tin cậy cao:",
+    "options": [
+      "UDP",
+      "TCP",
+      "ARP",
+      "IP"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.128 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1129,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.129] Trường Window trong header của gói TCP liên quan đến:",
+    "options": [
+      "Kích thước bộ nhớ khả dụng",
+      "Hệ điều hành",
+      "Kích thước màn hình",
+      "Tất cả đều sai"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.129 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1130,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.130] Gói tin TCP yêu cầu kết nối sẽ có giá trị của các cờ:",
+    "options": [
+      "RST=1, SYN=1",
+      "ACK=1, SYN=1",
+      "ACK=0, SYN=1",
+      "FIN=1, SYN=0"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.130 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1131,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.131] TCP và UDP hoạt động ở tầng nào trong mô hình OSI:",
+    "options": [
+      "Session (Tầng 5)",
+      "Transport (Tầng 4)",
+      "Network (Tầng 3)",
+      "Data Link (Tầng 2)"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.131 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1132,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.132] Khẳng định nào sau đây là đúng khi nói về kỹ thuật sử dụng băng thông hiệu quả:",
+    "options": [
+      "Điều khiển luồng cửa sổ tĩnh",
+      "Điều khiển luồng tốc độ đảm bảo",
+      "Điều khiển luồng cửa sổ động",
+      "Điều khiển luồng tốc độ động"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.132 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1133,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.133] Giao thức TCP hoạt động cùng tầng với những giao thức nào:",
+    "options": [
+      "ARP, RARP",
+      "UDP",
+      "TELNET, FTP",
+      "IP, ARP"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.133 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1134,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.134] Các giao thức TCP và UDP hoạt động ở tầng nào:",
+    "options": [
+      "Application",
+      "Network",
+      "Transport",
+      "Presentation"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.134 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1135,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.135] Giao thức UDP được sử dụng cho những ứng dụng:",
+    "options": [
+      "Có yêu cầu liên kết",
+      "Đòi hỏi độ tin cậy cao",
+      "Yêu cầu độ trễ nhỏ",
+      "Không đòi hỏi độ tin cậy cao"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.135 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1136,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.136] Tầng giao vận Host to Host hoạt động bởi giao thức:",
+    "options": [
+      "TCP",
+      "IP",
+      "ICMP",
+      "ARP"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.136 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1137,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.137] Trong gói dữ liệu UDP (UDP segment), vùng dữ liệu thực sự bắt đầu từ byte thứ:",
+    "options": [
+      "4",
+      "5",
+      "8",
+      "9"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.137 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1138,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.138] Đẳng thức nào sau đây mô tả chính xác nhất giao thức UDP:",
+    "options": [
+      "UDP = IP",
+      "UDP = TCP - (tính tin cậy)",
+      "UDP = ICMP + (phân kênh theo địa chỉ cổng)",
+      "UDP = TCP – IP"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.138 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1139,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.139] Để phát hiện lỗi trong gói tin, người ta sử dụng kỹ thuật:",
+    "options": [
+      "Số thứ tự (sequence number)",
+      "Số thứ tự ghi nhận (acknowledgement number)",
+      "Bộ định thời (timer)",
+      "Checksum"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.139 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1140,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.140] Khi thực thể TCP gửi một gói SYNACK segment với trường Acknowledgement Number = 100, điều này có nghĩa là:",
+    "options": [
+      "Gói dữ liệu nó gửi đi bắt đầu bằng byte thứ 100 trong dòng dữ liệu",
+      "Byte dữ liệu đầu tiên trong dòng dữ liệu sẽ gửi đi có số thứ tự là 100",
+      "Nó sẽ gửi từ byte thứ 100",
+      "Nó hy vọng nhận được dữ liệu bắt đầu bằng byte có số thứ tự 100"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.140 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1141,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.141] Giao thức giao vận chạy phía trên IP mà không cần thiết lập kết nối trước khi truyền là:",
+    "options": [
+      "UDP",
+      "TCP",
+      "HTTP",
+      "FTP"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.141 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1142,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.142] Giao thức TCP có thể xử lý:",
+    "options": [
+      "Gói tin bị mất",
+      "Các gói tin bị trùng lặp",
+      "Các gói tin không theo thứ tự",
+      "Tất cả các phương án trên"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.142 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1143,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.143] Checksum trong gói dữ liệu UDP có độ dài:",
+    "options": [
+      "4 bit",
+      "8 bit",
+      "16 bit",
+      "32 bit"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.143 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1144,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.144] Vị trí dữ liệu thực sự trong gói dữ liệu TCP bắt đầu từ byte:",
+    "options": [
+      "40",
+      "32",
+      "5",
+      "Không xác định"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.144 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1145,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.145] Giả sử thực thể TCP A cần gửi 1500 byte cho thực thể giao vận B. Gói thứ nhất chứa 1000 byte dữ liệu, trường Sequence Number của gói này là 100. Trường Sequence Number của gói thứ hai sẽ là:",
+    "options": [
+      "1101",
+      "1100",
+      "500",
+      "501"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.145 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1146,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.146] Với giao thức TCP, bên nhận sẽ thông báo lại cho bên gửi về số lượng tối đa dữ liệu mà nó có thể nhận được. Giá trị này được xác định tại trường:",
+    "options": [
+      "Sequence Number",
+      "Acknowledgement Number",
+      "Rcvr Number",
+      "Header length"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.146 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1147,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.147] Sau khi thực thể TCP gửi đi gói SYN segment với trường Sequence Number = 100, nó nhận được gói ACKSYN với truờng Sequence Number = 200. Trường Acknowledgment Number của gói ACKSYN này sẽ là:",
+    "options": [
+      "100",
+      "101",
+      "200",
+      "201"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.147 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1148,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.148] Giả sử ứng dụng tạo ra một thông điệp 60 byte. Thông điệp này được đặt trong TCP segment rồi sau đó là IP datagram. Giả sử cả gói TCP lẫn gói IP không có trường dữ liệu đặc biệt (Optional = 0). Trong mỗi IP datagram sẽ chứa bao nhiêu phần trăm dữ liệu thật sự:",
+    "options": [
+      "20%",
+      "40%",
+      "60%",
+      "80%"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.148 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1149,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.149] TCP port mặc định được sử dụng cho FTP server có giá trị là bao nhiêu:",
+    "options": [
+      "20 và 21",
+      "80 và 8080",
+      "110 và 80",
+      "8080 và 1080"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.149 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1150,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.150] Trong gói dữ liệu UDP (UDP segment), địa chỉ dùng để xác định tiến trình nhận nằm ở:",
+    "options": [
+      "Byte 1 và 2",
+      "Byte 3 và 4",
+      "Byte 5 và 6",
+      "Không xác định"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.150 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1151,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.151] Các protocol TCP và UDP hoạt động ở tầng nào trong các tầng sau đây:",
+    "options": [
+      "Transport",
+      "Network",
+      "Application",
+      "Presentation"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.151 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1152,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.152] Giao thức TCP làm việc ở tầng nào của mô hình OSI:",
+    "options": [
+      "Tầng ứng dụng",
+      "Tầng giao vận",
+      "Tầng mạng",
+      "Tầng liên kết dữ liệu"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.152 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1153,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.153] Giao thức nào dưới đây không đảm bảo dữ liệu gửi đi có tới máy nhận hoàn chỉnh hay không:",
+    "options": [
+      "TCP",
+      "ASP",
+      "UDP",
+      "ARP"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.153 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1154,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.154] Các giao thức của tầng giao vận (Transport):",
+    "options": [
+      "Kiểm soát việc truyền tin giữa hai tiến trình trên mạng máy tính",
+      "Kiểm soát nội dung thông điệp trao đổi giữa hai tiến trình và hành vi của mỗi bên khi nhận được thông điệp",
+      "Kiểm soát việc truyền tin giữa hai máy tính trên mạng máy tính",
+      "Kiểm soát việc truyền dữ liệu giữa hai máy tính trên cùng một môi trường truyền"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.154 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1155,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.155] Giả sử trường Length của một gói dữ liệu UDP có giá trị 150. Dữ liệu thực sự sẽ có:",
+    "options": [
+      "67 byte",
+      "142 byte",
+      "150 byte",
+      "158 byte"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.155 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1156,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.156] Quan sát một người đang truy cập một trang web, thấy anh ta gõ đường dẫn như sau: http://www.tomang.net:3000. Hãy cho biết Server web mà trang web trên sử dụng TCP port như thế nào:",
+    "options": [
+      "Sử dụng port mặc định",
+      "Không sử dụng port mặc định",
+      "Sử dụng port chuẩn",
+      "Sử dụng port dành riêng cho Web server"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.156 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1157,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.157] UDP socket được xác định bởi:",
+    "options": [
+      "Địa chỉ IP nguồn, địa chỉ IP đích",
+      "Địa chỉ IP nguồn, số port nguồn",
+      "Địa chỉ IP đích, số port đích",
+      "Địa chỉ IP nguồn, địa chỉ IP đích, số port nguồn, số port đích"
+    ],
+    "correct": 0,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.157 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1158,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.158] TCP socket được xác định bởi:",
+    "options": [
+      "Địa chỉ IP nguồn, địa chỉ IP đích",
+      "Địa chỉ IP nguồn, số port nguồn, địa chỉ IP đích",
+      "Địa chỉ IP nguồn, địa chỉ IP đích, số port đích",
+      "Địa chỉ IP nguồn, số port nguồn, địa chỉ IP đích, số port đích"
+    ],
+    "correct": 3,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.158 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1159,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.159] Giao thức truyền tin cậy (rdt-reliable data transfer protocol) cần được sử dụng trên:",
+    "options": [
+      "Các kênh truyền có độ tin cậy cao",
+      "Các kênh truyền không tin cậy",
+      "Cả hai trường hợp trên đều đúng",
+      "Cả hai trường hợp trên đều sai"
+    ],
+    "correct": 1,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.159 (Phần 4: Tầng Giao Vận)."
+  },
+  {
+    "id": 1160,
+    "exam_type": "ngan_hang",
+    "chapter": 4,
+    "chapter_code": "nh_4",
+    "chapter_title": "Phần 4: Tầng Giao Vận",
+    "category": "Tầng Giao Vận",
+    "question": "[Câu 1.160] Độ phức tạp của giao thức truyền tin cậy (rdt-reliable data transfer protocol) phụ thuộc vào:",
+    "options": [
+      "Kiến trúc mạng",
+      "Các thiết bị mạng (router, switch, hub, …)",
+      "Các đặc tính của kênh truyền",
+      "Khoảng cách giữa các hosts"
+    ],
+    "correct": 2,
+    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.160 (Phần 4: Tầng Giao Vận)."
+  }
+]
