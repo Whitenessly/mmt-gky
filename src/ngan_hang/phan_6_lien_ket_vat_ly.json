@@ -14,7 +14,7 @@
       "Transport"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.218 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Trong mô hình OSI, đơn vị dữ liệu giao thức (PDU) ở tầng Liên kết dữ liệu (Data Link) được gọi là Frame (khung dữ liệu). Ở các tầng khác tương ứng: Physical là Bit, Network là Packet (gói tin), và Transport là Segment/Datagram."
   },
   {
     "id": 1219,
@@ -31,7 +31,7 @@
       "Tầng phiên"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.219 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Tầng liên kết dữ liệu (Data Link Layer) chịu trách nhiệm đóng khung (framing), phát hiện/kiểm soát lỗi (như CRC, Parity) và kiểm soát luồng (flow control) giữa hai nút mạng kề nhau trên cùng một liên kết vật lý."
   },
   {
     "id": 1220,
@@ -48,7 +48,7 @@
       "TCP"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.220 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "ARP (Address Resolution Protocol) là giao thức phân giải địa chỉ IP (tầng mạng) sang địa chỉ vật lý MAC (tầng liên kết dữ liệu) tương ứng trong cùng một mạng cục bộ. Ngược lại, RARP chuyển từ MAC sang IP, ICMP dùng để báo lỗi/chẩn đoán mạng, còn TCP là giao thức truyền tải tin cậy."
   },
   {
     "id": 1221,
@@ -65,7 +65,7 @@
       "Host gửi thông điệp \"DHCP request\" --&gt; DHCP server đáp ứng với \"DHCP offer\" --&gt; host broadcasts thông điệp \"DHCP discover\" --&gt; DHCP server gửi \"DHCP ack\""
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.221 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Giao thức DHCP cấp phát địa chỉ IP tự động theo quy trình 4 bước DORA: Client gửi broadcast DHCP Discover để tìm máy chủ → DHCP Server phản hồi DHCP Offer đề xuất IP → Client gửi DHCP Request xác nhận chọn IP → Server gửi DHCP ACK hoàn tất cấp phát."
   },
   {
     "id": 1222,
@@ -82,7 +82,7 @@
       "Lai ghép BUS-STAR"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.222 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Đáp án ngân hàng PTIT đánh dấu phương án C (Vòng - RING). Lưu ý về mặt lý thuyết chuẩn: CSMA/CD là phương pháp truy nhập ngẫu nhiên của mạng Ethernet (IEEE 802.3), vốn hoạt động trên cấu trúc hình BUS (đường trục dùng chung), trong khi mạng hình Vòng (RING) thường sử dụng cơ chế chuyển thẻ bài (Token Ring)."
   },
   {
     "id": 1223,
@@ -99,7 +99,7 @@
       "Collision Sense Multiple Access/ Carrier Detection"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.223 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "CSMA/CD là viết tắt của Carrier Sense Multiple Access with Collision Detection (Đa truy nhập cảm nhận sóng mang có phát hiện xung đột). Các nút mạng sẽ lắng nghe đường truyền trước khi gửi và phát hiện va chạm trong quá trình truyền để dừng lại, chờ thời gian ngẫu nhiên rồi truyền lại."
   },
   {
     "id": 1224,
@@ -116,7 +116,7 @@
       "Tất cả các câu trên đều sai"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.224 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Địa chỉ MAC có độ dài 48 bit (6 byte), trong đó 3 byte đầu (24 bit) là mã OUI (Organizationally Unique Identifier) do tổ chức IEEE cấp phát để định danh nhà sản xuất card mạng (NIC). Ba byte sau do chính nhà sản xuất gán duy nhất cho từng thiết bị."
   },
   {
     "id": 1225,
@@ -133,7 +133,7 @@
       "Hub"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.225 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Router hoạt động ở tầng Mạng (Layer 3), có chức năng kết nối các mạng khác nhau và phân tách miền quảng bá (Broadcast Domain) vì mặc định nó không chuyển tiếp gói tin broadcast sang mạng khác. Ngược lại, Hub, Bridge và Switch (mặc định không chia VLAN) đều chuyển tiếp lưu lượng broadcast ra tất cả các cổng khác."
   },
   {
     "id": 1226,
@@ -150,7 +150,7 @@
       "00-00-12-34-FE-AA"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.226 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Địa chỉ MAC gồm 48 bit, biểu diễn bằng 12 chữ số hệ thập lục phân (0–9, A–F) chia thành 6 cặp byte như 00-00-12-34-FE-AA. Các phương án khác sai vì 192.201.63.251 là địa chỉ IPv4, 0000.1234.FEG chứa ký tự G không hợp lệ và thiếu ký tự, còn 19-22-01-63-25 chỉ có 5 byte."
   },
   {
     "id": 1227,
@@ -167,7 +167,7 @@
       "Tất cả đều sai"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.227 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Trong phân loại giao thức đa truy cập (MAC protocols), CSMA/CD thuộc nhóm truy cập ngẫu nhiên (random access), tương tự ALOHA và CSMA/CA. Các nút truyền bất kỳ lúc nào thấy đường truyền rỗi và xử lý khi có va chạm, khác với phân chia kênh (TDMA/FDMA/CDMA) hay lần lượt (Polling, Token Passing)."
   },
   {
     "id": 1228,
@@ -184,7 +184,7 @@
       "Token BUS"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.228 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "CSMA/CD (Carrier Sense Multiple Access/Collision Detection) thực hiện cảm nhận sóng mang (Carrier Sense) để lắng nghe xem đường truyền có đang rỗi hay không trước khi phát dữ liệu. Lưu ý: Về mặt lý thuyết, CSMA/CA (dùng trong mạng không dây 802.11) cũng có bước lắng nghe đường truyền (CS), nhưng ngân hàng PTIT chọn CSMA/CD làm đáp án chuẩn cho mạng Ethernet có dây."
   },
   {
     "id": 1229,
@@ -201,7 +201,7 @@
       "Token Ring"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.229 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "IEEE 802.3 là bộ chuẩn đặc tả tầng vật lý và tầng con MAC cho mạng cục bộ Ethernet sử dụng cơ chế CSMA/CD. Trong họ chuẩn IEEE 802, 802.2 là tầng con LLC, 802.4 là Token Bus và 802.5 là Token Ring."
   },
   {
     "id": 1230,
@@ -218,7 +218,7 @@
       "00-C0-9F-C3-27-F6"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.230 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Địa chỉ MAC được biểu diễn ở hệ cơ số 16 (hexadecimal), chỉ gồm các ký tự từ 0–9 và A–F. Chuỗi 00-4G-43-26-36-0D chứa ký tự G không thuộc hệ thập lục phân nên không phải là địa chỉ MAC hợp lệ."
   },
   {
     "id": 1231,
@@ -235,7 +235,7 @@
       "Kết nối nhiều máy tính lại với nhau để tạo thành một nhánh LAN (segment)"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.231 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Hub hoạt động ở tầng Vật lý (Layer 1), thực chất là một bộ lặp nhiều cổng (multi-port repeater) có khả năng tái tạo/khuếch đại tín hiệu nhận được rồi phát ra tất cả các cổng còn lại, giúp kéo dài nhánh LAN. Lưu ý: Hub cũng dùng để kết nối nhiều máy tính vào chung một nhánh LAN (phương án D), tuy nhiên đáp án chuẩn trong ngân hàng PTIT chọn phương án A nhấn mạnh vai trò khuếch đại tín hiệu của Active Hub."
   },
   {
     "id": 1232,
@@ -252,7 +252,7 @@
       "Router sẽ gửi tiếp yêu cầu (ARP request) tới subnet của Z và lúc đó Z có thể trả lời A"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.232 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Khi router có bật tính năng Proxy ARP và biết đường đi tới subnet chứa máy Z, router sẽ thay mặt Z phản hồi ARP Reply chứa địa chỉ MAC của chính cổng router đó để nhận gói tin từ A rồi định tuyến chuyển tiếp đến Z. Lưu ý: Nếu router không bật Proxy ARP, gói tin ARP Request (broadcast) sẽ bị chặn tại router và không có phản hồi (trên thực tế, khi gửi gói tin khác subnet, máy A thường chủ động gửi ARP Request hỏi MAC của Default Gateway thay vì hỏi trực tiếp Z)."
   },
   {
     "id": 1233,
@@ -269,7 +269,7 @@
       "Các Router gần nhất nhận được yêu cầu (ARP request) sẽ trả lời A với địa chỉ MAC của B hoặc sẽ gửi tiếp yêu cầu này tới các router khác (forwards the request to another router)"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.233 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Gói tin ARP Request được gửi ở chế độ quảng bá (broadcast, địa chỉ MAC đích FF-FF-FF-FF-FF-FF) nên mọi thiết bị trong cùng mạng LAN đều nhận được. Tuy nhiên, chỉ máy B có địa chỉ IP khớp với IP cần tìm mới gửi lại gói tin ARP Reply (unicast) chứa địa chỉ MAC của chính nó cho máy A."
   },
   {
     "id": 1234,
@@ -286,7 +286,7 @@
       "Tầng giao vận"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.234 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Việc ánh xạ từ địa chỉ logic (IP) sang địa chỉ vật lý (MAC) được thực hiện thông qua giao thức ARP, hoạt động tại ranh giới giữa tầng mạng và tầng liên kết dữ liệu nhằm phục vụ việc đóng gói frame ở tầng Liên kết dữ liệu (Layer 2). Do đó theo phân loại của học phần Mạng Máy Tính, trách nhiệm này thuộc tầng Liên kết dữ liệu."
   },
   {
     "id": 1235,
@@ -303,7 +303,7 @@
       "Câu A và B đều đúng"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.235 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Tầng liên kết dữ liệu có nhiệm vụ cơ bản là đóng gói datagram từ tầng mạng vào các khung (Frame) để truyền qua liên kết vật lý. Lưu ý: Đáp án ngân hàng PTIT chọn D (cả A và B), tuy nhiên theo chuẩn mô hình OSI chặt chẽ, việc mã hóa các bit thành tín hiệu vật lý (phương án B) thuộc trách nhiệm của tầng Vật lý (Physical Layer), còn phương án A mới là dịch vụ đặc trưng của tầng Liên kết dữ liệu."
   },
   {
     "id": 1236,
@@ -320,7 +320,7 @@
       "Không xác định lỗi trong chuỗi nhận được"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.236 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Quy tắc sử dụng bit chẵn lẻ lẻ (odd parity) yêu cầu tổng số bit 1 phải là số lẻ. Chuỗi nhận được 1000101010001 có tổng cộng 5 bit 1 (là số lẻ) nên thỏa mãn kiểm tra parity và không phát hiện thấy lỗi; tuy nhiên, 1 bit kiểm tra chẵn lẻ không thể phát hiện trường hợp xảy ra số chẵn lỗi bit (2, 4,... bit bị đảo), nên không thể khẳng định chắc chắn chuỗi đúng hoàn toàn mà chỉ kết luận là không xác định (không phát hiện) được lỗi."
   },
   {
     "id": 1237,
@@ -337,7 +337,7 @@
       "Vận chuyển"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.237 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Switch (thiết bị chuyển mạch Layer 2 tiêu chuẩn) hoạt động ở tầng Liên kết dữ liệu (Data Link Layer) của mô hình OSI, sử dụng địa chỉ MAC và bảng chuyển mạch (MAC table) để chuyển tiếp frame chính xác tới cổng đích."
   },
   {
     "id": 1238,
@@ -354,7 +354,7 @@
       "TDMA"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.238 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Công nghệ mạng cục bộ Ethernet (chuẩn IEEE 802.3) sử dụng phương pháp đa truy nhập cảm nhận sóng mang có phát hiện xung đột CSMA/CD để điều phối các nút cùng chia sẻ môi trường truyền dẫn."
   },
   {
     "id": 1239,
@@ -371,7 +371,7 @@
       "Sử dụng địa chỉ IP và hoạt động tại tầng Network của mô hình OSI"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.239 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Switch tiêu chuẩn hoạt động tại tầng Liên kết dữ liệu (Data Link Layer - Layer 2) của mô hình OSI. Nó học và tra cứu địa chỉ vật lý (địa chỉ MAC) để quyết định cổng chuyển tiếp cho từng frame dữ liệu."
   },
   {
     "id": 1240,
@@ -388,7 +388,7 @@
       "Cả A và C đúng"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.240 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Khi hai hoặc nhiều thiết bị truyền dữ liệu đồng thời trên cùng một miền xung đột (collision domain), tín hiệu điện chồng lấn lên nhau làm dữ liệu của các frame bị biến dạng và phá hỏng. Khi phát hiện xung đột (CSMA/CD), các thiết bị phát sẽ ngừng truyền, phát tín hiệu Jam và chờ một khoảng thời gian ngẫu nhiên (thuật toán Binary Exponential Backoff) trước khi truyền lại."
   },
   {
     "id": 1241,
@@ -405,7 +405,7 @@
       "Tất cả các câu trên"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.241 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Ethernet là công nghệ LAN tiêu biểu sử dụng cơ chế truy nhập ngẫu nhiên CSMA/CD. Trong khi đó, Token Ring (IEEE 802.5) và FDDI đều sử dụng cơ chế chuyển thẻ bài (Token Passing) theo kiểu truy cập lần lượt để tránh xung đột."
   },
   {
     "id": 1242,
@@ -422,7 +422,7 @@
       "Transceiver"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.242 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Switch phân chia mạng thành các miền xung đột (Collision Domain) riêng biệt trên từng cổng (mỗi cổng của Switch là một miền xung đột độc lập) và hỗ trợ truyền song công (full-duplex), giúp giảm thiểu hoặc loại bỏ hoàn toàn xung đột. Ngược lại, Hub đặt tất cả các cổng vào chung một miền xung đột duy nhất."
   },
   {
     "id": 1243,
@@ -439,7 +439,7 @@
       "Card mạng (NIC)"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.243 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Switch (và Bridge) hoạt động ở tầng 2 có khả năng lọc frame theo địa chỉ MAC và cô lập từng cổng thành một miền xung đột riêng, nhờ đó hạn chế tối đa sự đụng độ gói tin. Repeater và Hub là thiết bị tầng 1 nên chỉ khuếch đại tín hiệu và vẫn gộp chung tất cả vào một miền xung đột."
   },
   {
     "id": 1244,
@@ -456,7 +456,7 @@
       "Tất cả đều sai"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.244 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Chuỗi 00-08-ac-41-5d-9f gồm 6 nhóm, mỗi nhóm 2 chữ số hệ thập lục phân (tương đương 48 bit = 6 byte), đúng định dạng chuẩn của địa chỉ vật lý MAC (Ethernet)."
   },
   {
     "id": 1245,
@@ -473,7 +473,7 @@
       "Subnetwork address"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.245 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Khi nhận một frame, Switch đọc địa chỉ MAC nguồn (Source MAC) để học và cập nhật bảng chuyển mạch, sau đó tra cứu địa chỉ MAC đích (Destination MAC) trong bảng MAC để quyết định chuyển tiếp frame ra cổng (port) tương ứng."
   },
   {
     "id": 1246,
@@ -490,7 +490,7 @@
       "Tạo đường truyền tin cậy"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.246 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Đóng gói datagram từ tầng mạng vào các khung dữ liệu (Framing) bằng cách thêm header và trailer tầng 2 là dịch vụ cốt lõi mà tầng liên kết dữ liệu bắt buộc phải cung cấp. Trong khi đó, định tuyến thuộc tầng mạng, mã hóa bit thành tín hiệu vật lý thuộc tầng vật lý, còn truyền tin cậy chỉ là dịch vụ tùy chọn (không bắt buộc trên mọi giao thức tầng 2 như Ethernet)."
   },
   {
     "id": 1247,
@@ -507,7 +507,7 @@
       "4"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.247 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Mỗi cổng (interface) của router kết nối vào một mạng LAN (subnet) riêng biệt và cần có một địa chỉ IP/MAC độc lập. Do đó, để nối 2 LAN segment khác nhau, máy tính đóng vai trò router cần tối thiểu 2 card mạng (NIC), mỗi card nối với một segment."
   },
   {
     "id": 1248,
@@ -524,7 +524,7 @@
       "Tất cả đều đúng"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.248 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Địa chỉ MAC (Media Access Control) là địa chỉ vật lý dài 48 bit, được nhà sản xuất ghi cố định sẵn vào bộ nhớ ROM trên card mạng (NIC) ngay từ khi xuất xưởng để định danh duy nhất cho thiết bị ở tầng liên kết dữ liệu."
   },
   {
     "id": 1249,
@@ -541,7 +541,7 @@
       "ATM"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.249 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "ATM (Asynchronous Transfer Mode) sử dụng các tế bào (cell) có độ dài cố định là 53 byte nhằm tối ưu hóa tốc độ chuyển mạch bằng phần cứng và giảm độ trễ biến thiên (jitter). Ngược lại, X.25 và Frame Relay sử dụng khung dữ liệu có độ dài thay đổi."
   },
   {
     "id": 1250,
@@ -558,7 +558,7 @@
       "1500 byte"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.250 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Mỗi tế bào (cell) trong công nghệ chuyển mạch ATM có kích thước cố định chính xác là 53 byte, bao gồm 5 byte phần tiêu đề (header) chứa thông tin định tuyến/điều khiển và 48 byte phần tải dữ liệu (payload)."
   },
   {
     "id": 1251,
@@ -575,7 +575,7 @@
       "155 Mbps đến 622 Mbps"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.251 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Trong các triển khai mạng đường trục tiêu chuẩn (trên nền SONET/SDH), công nghệ ATM phổ biến hoạt động ở mức tốc độ từ 155 Mbps (OC-3/STM-1) đến 622 Mbps (OC-12/STM-4), đáp ứng truyền tải đồng thời dữ liệu, thoại và video tốc độ cao."
   },
   {
     "id": 1252,
@@ -592,7 +592,7 @@
       "ARP và RARP"
     ],
     "correct": 0,
-    "explanation": "Chuẩn IEEE 802 chia tầng Liên kết dữ liệu (Data Link Layer) thành 2 tầng con: LLC (Logical Link Control) và MAC (Media Access Control)."
+    "explanation": "Chuẩn IEEE 802 chia tầng Liên kết dữ liệu (Data Link Layer) thành 2 tầng con: LLC (Logical Link Control - IEEE 802.2) giao tiếp với tầng mạng và quản lý liên kết logic, cùng MAC (Media Access Control) phụ trách định địa chỉ vật lý và điều khiển truy nhập môi trường truyền."
   },
   {
     "id": 1253,
@@ -609,7 +609,7 @@
       "100BaseT"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.253 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Fast Ethernet (chuẩn IEEE 802.3u) hoạt động ở tốc độ 100 Mbps và thường được gọi chung là 100Base-T (dạng phổ biến nhất chạy trên cáp xoắn đôi). Lưu ý: 100Base-FX cũng là một biến thể của Fast Ethernet dùng cáp quang, trong khi 10Base-T chỉ đạt 10 Mbps (Ethernet chuẩn)."
   },
   {
     "id": 1254,
@@ -626,7 +626,7 @@
       "10 Gbps"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.254 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Trong quy ước đặt tên chuẩn Ethernet (<tốc độ>Base-<môi trường>), tiền tố 1000 biểu thị tốc độ truyền dữ liệu là 1000 Mbps (tức 1 Gbps - Gigabit Ethernet), còn Base là truyền băng tần cơ sở (baseband). Lưu ý: Với Gigabit Ethernet cáp quang theo chuẩn IEEE 802.3z thường ký hiệu là 1000Base-SX hoặc 1000Base-LX (câu hỏi gọi là 1000Base-FX theo cách gộp chuẩn cáp quang)."
   },
   {
     "id": 1255,
@@ -643,7 +643,7 @@
       "10.000 Mbps"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.255 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Fast Ethernet (chuẩn IEEE 802.3u) nâng tốc độ truyền dữ liệu cơ bản của Ethernet tiêu chuẩn (10 Mbps) lên gấp 10 lần, đạt 100 Mbps. Các mức 1.000 Mbps và 10.000 Mbps lần lượt thuộc Gigabit Ethernet và 10 Gigabit Ethernet."
   },
   {
     "id": 1256,
@@ -660,7 +660,7 @@
       "2/54 Mbps"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.256 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Trong họ chuẩn mạng không dây Wi-Fi IEEE 802.11 cùng hoạt động ở băng tần 2,4 GHz, chuẩn 802.11b đạt tốc độ tối đa 11 Mbps (kỹ thuật DSSS), còn chuẩn 802.11g nâng tốc độ tối đa lên 54 Mbps (nhờ kỹ thuật điều chế OFDM)."
   },
   {
     "id": 1257,
@@ -677,7 +677,7 @@
       "2,5 Ghz"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.257 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Chuẩn mạng không dây IEEE 802.11g hoạt động trên băng tần công nghiệp không cần cấp phép (ISM) 2,4 GHz, giúp tương thích ngược với chuẩn 802.11b. Trong khi đó, chuẩn 802.11a hoạt động ở băng tần 5 GHz."
   },
   {
     "id": 1258,
@@ -694,7 +694,7 @@
       "Chuyên dụng (thuê bao)"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.258 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Đường truyền quay số (Dial-up) sử dụng trực tiếp hạ tầng mạng điện thoại chuyển mạch công cộng (PSTN) vốn được thiết kế cho tín hiệu âm thoại tương tự, trong đó modem thực hiện điều chế/giải điều chế giữa tín hiệu số và tín hiệu tương tự."
   },
   {
     "id": 1259,
@@ -711,7 +711,7 @@
       "Tất cả đều sai"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.259 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Proxy Server hoạt động như một máy chủ trung gian đại diện cho một nhóm máy khách (client) trong mạng nội bộ gửi yêu cầu truy cập dịch vụ (như HTTP/Web) ra bên ngoài Internet và nhận kết quả trả về. Cơ chế này giúp ẩn danh IP thật, lọc truy cập và tăng tốc độ nhờ bộ nhớ đệm (caching)."
   },
   {
     "id": 1260,
@@ -728,7 +728,7 @@
       "Card"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.260 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Trình điều khiển (driver) là một chương trình phần mềm trung gian giúp hệ điều hành giao tiếp, nhận diện và điều khiển hoạt động của các thiết bị phần cứng (như card mạng NIC, máy in, card đồ họa)."
   },
   {
     "id": 1261,
@@ -745,7 +745,7 @@
       "Tất cả phương án trên"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.261 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Đáp án ngân hàng PTIT đánh dấu phương án D (Tất cả phương án trên). Lưu ý về mặt lý thuyết chuẩn: Trong 3 giao thức trên, chỉ có TCP/IP là giao thức có khả năng định tuyến (routable) để hoạt động trên mạng diện rộng WAN, còn NetBEUI và DLC là các giao thức không định tuyến (non-routable), vốn chỉ dùng trong phạm vi mạng cục bộ LAN."
   },
   {
     "id": 1262,
@@ -762,6 +762,6 @@
       "Tất cả"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.262 (Phần 6: Tầng Liên Kết & Vật Lý)."
+    "explanation": "Cả TCP/IP (bộ giao thức chuẩn hiện đại), IPX/SPX (của Novell NetWare trước đây) và NetBEUI (của Microsoft/IBM cho mạng nội bộ nhỏ) đều là các bộ giao thức từng được thiết kế và sử dụng rộng rãi để truyền thông trong mô hình mạng cục bộ LAN."
   }
 ]

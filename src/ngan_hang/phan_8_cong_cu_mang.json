@@ -14,7 +14,7 @@
       "Kiểm tra lỗi mạng"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.273 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+    "explanation": "Lệnh `ipconfig` trên Windows dùng để hiển thị trạng thái cấu hình TCP/IP của các card mạng trên máy tính (như địa chỉ IP, Subnet Mask, Default Gateway; thêm tham số `/all` để xem cả địa chỉ MAC và DNS Server)."
   },
   {
     "id": 1274,
@@ -31,7 +31,7 @@
       "Kiểm tra lỗi mạng"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.274 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+    "explanation": "Lệnh `tracert` (Traceroute trên Windows) dùng để truy vết đường đi của gói tin từ máy nguồn đến đích, liệt kê danh sách các router/nút mạng trung gian (hop) cùng thời gian trễ qua từng chặng."
   },
   {
     "id": 1275,
@@ -48,7 +48,7 @@
       "Liệt kê tất cả các kết nối vào ra máy tính"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.275 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+    "explanation": "Lệnh `netstat` (Network Statistics) dùng để liệt kê tất cả các kết nối TCP/UDP đang hoạt động vào ra máy tính, các cổng đang lắng nghe (LISTENING), cũng như bảng định tuyến và thống kê giao thức."
   },
   {
     "id": 1276,
@@ -65,7 +65,7 @@
       "ip là địa chỉ IP của thiết bị nguồn, host là tên thiết bị đầu cuối, port là cổng nguồn"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.276 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+    "explanation": "Trong cú pháp `telnet ip/host port`, `ip` hoặc `host` là địa chỉ IP hoặc tên miền của thiết bị đầu cuối (máy đích cần truy nhập từ xa), còn `port` là số cổng TCP để giao tiếp với dịch vụ trên thiết bị đích đó (mặc định là cổng 23 nếu không chỉ định)."
   },
   {
     "id": 1277,
@@ -82,7 +82,7 @@
       "Truy nhập từ xa"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.277 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+    "explanation": "Wireshark là công cụ bắt gói tin (packet sniffer) và phân tích giao thức mạng (protocol analyzer), cho phép kiểm tra chi tiết từng trường header và dữ liệu của gói tin lưu thông qua card mạng để chẩn đoán, giải quyết sự cố mạng."
   },
   {
     "id": 1278,
@@ -99,7 +99,7 @@
       "Ipconfig"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.278 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+    "explanation": "Đầu ra hiển thị các dòng `Reply from ...`, kích thước `byte=32`, độ trễ `time=...ms`, `TTL` cùng thống kê số gói Sent/Received/Lost (mặc định gửi 4 gói ICMP Echo Request trên Windows) là kết quả đặc trưng của lệnh `ping`."
   },
   {
     "id": 1279,
@@ -116,7 +116,7 @@
       "Ipconfig"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.279 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+    "explanation": "Bảng liệt kê các cột `Proto`, `Local Address`, `Foreign Address` và `State` (như `LISTENING`, `ESTABLISHED`) là kết quả đặc trưng của lệnh `netstat` (ví dụ `netstat -a`) khi kiểm tra các cổng và kết nối mạng đang mở."
   },
   {
     "id": 1280,
@@ -133,7 +133,7 @@
       "Wireshark"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.280 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+    "explanation": "Cấu trúc phân tích gói tin dạng cây theo từng tầng giao thức (`Frame` -> `Ethernet II` -> `Internet Protocol` -> `User Datagram Protocol` -> `NetBIOS`) là giao diện đặc trưng của khung Packet Details trong công cụ Wireshark."
   },
   {
     "id": 1281,
@@ -150,7 +150,7 @@
       "Netstat"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.281 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+    "explanation": "Kết quả liệt kê lần lượt từng chặng trung gian (hop 1, 2, 3...) kèm 3 giá trị thời gian khứ hồi (RTT) và tên/địa chỉ IP của các router đi qua trên đường đến đích là đầu ra đặc trưng của lệnh `tracert`."
   },
   {
     "id": 1282,
@@ -167,7 +167,7 @@
       "FTP"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.282 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+    "explanation": "Trên hệ điều hành Windows, lệnh `ipconfig` được dùng trong Command Prompt để xem địa chỉ IP, Subnet Mask và Default Gateway hiện đang gán cho các card mạng của máy tính."
   },
   {
     "id": 1283,
@@ -184,7 +184,7 @@
       "Kiểm tra các máy tính có truy cập vào Internet không"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.283 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+    "explanation": "Lệnh `ping` gửi các gói tin ICMP Echo Request tới máy đích và chờ nhận ICMP Echo Reply nhằm kiểm tra khả năng liên thông (kết nối thông suốt ở tầng mạng) giữa các máy tính và đo độ trễ khứ hồi."
   },
   {
     "id": 1284,
@@ -218,7 +218,7 @@
       "Netstat"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.285 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+    "explanation": "Tiện ích `ping` (sử dụng giao thức ICMP trong bộ TCP/IP) là công cụ chuẩn dùng để kiểm tra sự thông suốt của kết nối mạng giữa máy tính cục bộ và một nút mạng đích."
   },
   {
     "id": 1286,
@@ -235,7 +235,7 @@
       "Tất cả đều đúng"
     ],
     "correct": 3,
-    "explanation": "Các mô hình kết nối ADSL phổ biến bao gồm cả PPPoA (Point-to-Point over ATM), PPPoE (RFC 2516) và IP over ATM (RFC 1483R)."
+    "explanation": "Trong thực tế triển khai đường truyền ADSL, các mô hình kết nối phổ biến bao gồm cả ba chuẩn: PPPoA (Point-to-Point over ATM), PPPoE (Point-to-Point over Ethernet — RFC 2516) và IP over ATM (RFC 1483R)."
   },
   {
     "id": 1287,
@@ -303,7 +303,7 @@
       "NIC"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.290 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+    "explanation": "Trong cấu trúc mạng hình sao (Star Topology), mọi máy trạm đều nối tập trung về một thiết bị trung tâm là Switch hoặc Hub. Router dùng để liên kết các mạng khác nhau, Repeater chỉ khuếch đại tín hiệu, còn NIC là card mạng lắp trên từng máy."
   },
   {
     "id": 1291,
@@ -320,7 +320,7 @@
       "IGMP"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.291 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+    "explanation": "Chương trình `traceroute` chuẩn (trên Unix/Linux và trong giáo trình) gửi các gói thăm dò UDP với TTL tăng dần từ 1 tới cổng đích không sử dụng, đồng thời nhận các thông báo lỗi ICMP (`Time Exceeded` từ router trung gian và `Port Unreachable` từ máy đích) để xác định tuyến đường."
   },
   {
     "id": 1292,
@@ -337,7 +337,7 @@
       "Cả A, B, C đều đúng"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.292 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+    "explanation": "Bridge hoạt động ở tầng Liên kết dữ liệu (Tầng 2), giúp kết nối hai phân đoạn mạng LAN và dựa vào bảng địa chỉ MAC để lọc khung tin (chỉ cho phép chuyển tiếp những khung có đích nằm ở nhánh LAN khác), giúp giảm lưu lượng thừa và tách miền xung đột."
   },
   {
     "id": 1293,
@@ -354,7 +354,7 @@
       "A và B đều đúng"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.293 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+    "explanation": "Modem (Modulator–Demodulator) thực hiện điều chế tín hiệu số thành tín hiệu tương tự và giải điều chế ngược lại, giúp truyền dữ liệu đi xa qua các đường truyền viễn thông như đường dây điện thoại hoặc cáp đồng trục."
   },
   {
     "id": 1294,
@@ -371,7 +371,7 @@
       "Mkdir test"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.294 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+    "explanation": "Trong tiện ích dòng lệnh FTP của Windows, tiền tố `!` cho phép chạy một lệnh shell ngay trên máy cục bộ mà không cần thoát phiên FTP; vì vậy `!md test` tạo thư mục trên máy cục bộ (còn `md`/`mkdir` không có `!` sẽ tạo thư mục trên FTP server)."
   },
   {
     "id": 1295,
@@ -388,7 +388,7 @@
       "A và B"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.295 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+    "explanation": "Đáp án trong ngân hàng câu hỏi PTIT chọn D (A và B). Trong đó, cơ chế cốt lõi của Web cache (Conditional GET trong HTTP) là dùng cặp tiêu đề `Last-Modified` và `If-Modified-Since` (B) để kiểm tra đối tượng có thay đổi không (nếu không server trả về `304 Not Modified`); lưu ý mã `401 Authorization Required` (A) thực chất thuộc cơ chế xác thực truy cập HTTP."
   },
   {
     "id": 1296,
@@ -405,6 +405,6 @@
       "Tất cả đều sai"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.296 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+    "explanation": "Card mạng máy tính (NIC) và Hub/Switch là hai thiết bị khác loại, nên cần dùng cáp bấm thẳng (Straight-through) với thứ tự dây ở hai đầu cáp giống hệt nhau (cùng chuẩn T568A hoặc cùng chuẩn T568B). Cáp chéo (B, C) chỉ dùng nối hai thiết bị cùng loại."
   }
 ]

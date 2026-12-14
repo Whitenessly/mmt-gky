@@ -14,7 +14,7 @@
       "Chống nghe trộm thông tin."
     ],
     "correct": 1,
-    "explanation": "Mạng máy tính có đặc điểm là nhiều người dùng cùng khai thác và tài nguyên phân tán về mặt vật lý nên việc bảo vệ tài nguyên thông tin là rất cần thiết và cấp bách."
+    "explanation": "Mạng máy tính có đặc điểm là nhiều người dùng cùng khai thác đồng thời và các tài nguyên phân tán về mặt vật lý, làm tăng nguy cơ truy cập trái phép hoặc rò rỉ dữ liệu, nên việc bảo vệ tài nguyên thông tin là rất cần thiết và cấp bách."
   },
   {
     "id": 1264,
@@ -31,7 +31,7 @@
       "Kho dữ liệu"
     ],
     "correct": 1,
-    "explanation": "An toàn mạng bao hàm việc bảo vệ và đảm bảo an toàn cho toàn bộ tài nguyên của mạng (bao gồm phần cứng, phần mềm và dữ liệu)."
+    "explanation": "An toàn mạng bao hàm việc bảo vệ và đảm bảo an toàn cho toàn bộ tài nguyên của mạng (bao gồm cả phần cứng, phần mềm, dịch vụ và kho dữ liệu), không chỉ giới hạn ở một thành phần đơn lẻ."
   },
   {
     "id": 1265,
@@ -48,7 +48,7 @@
       "Từ chối dịch vụ"
     ],
     "correct": 2,
-    "explanation": "Theo giáo trình Mạng máy tính PTIT, vi phạm an toàn thông tin được hiểu là hành vi làm thay đổi nội dung thông tin và luồng thông tin truyền trên mạng."
+    "explanation": "Theo giáo trình Mạng máy tính PTIT, vi phạm an toàn thông tin được hiểu là hành vi can thiệp làm thay đổi nội dung thông tin (sửa đổi, giả mạo, tiết lộ) và luồng thông tin truyền trên mạng."
   },
   {
     "id": 1266,
@@ -65,7 +65,7 @@
       "Không được quyền truy xuất"
     ],
     "correct": 0,
-    "explanation": "Mật mã (Encryption) là quá trình chuyển đổi thông tin từ bản rõ (plaintext) sang dạng mã hóa (ciphertext) để bảo vệ tính bí mật."
+    "explanation": "Mật mã (Encryption) là quá trình sử dụng thuật toán và khóa để chuyển đổi thông tin từ bản rõ (plaintext) sang dạng mã hóa / bản mã (ciphertext), giúp bảo vệ tính bí mật khi truyền trên môi trường mạng."
   },
   {
     "id": 1267,
@@ -82,7 +82,7 @@
       "Gián điệp"
     ],
     "correct": 0,
-    "explanation": "Firewall (Tường lửa) là hệ thống kiểm soát lưu lượng mạng, ngăn chặn các truy cập/đột nhập bất hợp pháp từ bên ngoài vào hệ thống mạng nội bộ."
+    "explanation": "Firewall (Tường lửa) là hệ thống kiểm soát lưu lượng mạng giữa mạng nội bộ và mạng bên ngoài dựa trên tập luật bảo mật, nhằm ngăn chặn các truy cập và đột nhập bất hợp pháp từ bên ngoài vào hệ thống."
   },
   {
     "id": 1268,
@@ -99,7 +99,7 @@
       "Tất cả đều đúng"
     ],
     "correct": 0,
-    "explanation": "Bộ lọc gói (packet filter) trên firewall có thể lọc cờ TCP (chặn các gói SYN không có ACK từ bên ngoài vào), đảm bảo chỉ các máy tính bên trong mới có thể khởi tạo kết nối TCP ra bên ngoài."
+    "explanation": "Bộ lọc gói tin (packet filter) trên firewall có thể lọc theo cờ TCP trong header (chặn các gói có SYN=1, ACK=0 đi từ ngoài vào), đảm bảo chỉ các máy tính phía trong mới có khả năng khởi tạo kết nối TCP ra bên ngoài mạng."
   },
   {
     "id": 1269,
@@ -116,7 +116,7 @@
       "Các dịch vụ phải có khả năng truy nhập và sẵn sàng với người dùng"
     ],
     "correct": 1,
-    "explanation": "Chứng thực (Authentication) là cơ chế giúp người gửi và người nhận xác minh và nhận ra đúng danh tính của nhau."
+    "explanation": "Chứng thực (Authentication) là cơ chế giúp người gửi và người nhận xác minh và nhận ra đúng danh tính của nhau, ngăn chặn giả mạo (còn A là tính bí mật, C là tính toàn vẹn, D là tính sẵn sàng)."
   },
   {
     "id": 1270,
@@ -133,7 +133,7 @@
       "Các dịch vụ phải có khả năng truy nhập và sẵn sàng với người dùng"
     ],
     "correct": 2,
-    "explanation": "Tính toàn vẹn thông điệp (Message Integrity) đảm bảo rằng dữ liệu/thông điệp không bị sửa đổi trái phép trong quá trình truyền."
+    "explanation": "Sự toàn vẹn thông điệp (Message Integrity) đảm bảo rằng dữ liệu/thông điệp không bị sửa đổi trái phép trong quá trình truyền (thường được kiểm chứng bằng hàm băm mật mã, mã MAC hoặc chữ ký số)."
   },
   {
     "id": 1271,
@@ -150,7 +150,7 @@
       "Tất cả các phương án trên đều sai"
     ],
     "correct": 0,
-    "explanation": "DES (Data Encryption Standard) là thuật toán mã hóa khóa đối xứng (Symmetric Key Encryption), dùng chung một khóa bí mật cho cả mã hóa và giải mã."
+    "explanation": "DES (Data Encryption Standard) là thuật toán mã hóa khối khóa đối xứng (Symmetric Key Encryption), sử dụng chung một khóa bí mật (56 bit hiệu dụng) cho cả quá trình mã hóa và giải mã."
   },
   {
     "id": 1272,
@@ -167,6 +167,6 @@
       "Tất cả các phương án trên đều sai"
     ],
     "correct": 1,
-    "explanation": "RSA là thuật toán mã hóa khóa công khai / bất đối xứng (Public-Key Cryptography) nổi tiếng nhất, sử dụng cặp khóa công khai và khóa bí mật."
+    "explanation": "RSA là thuật toán mã hóa khóa công khai / bất đối xứng (Public-Key Cryptography) phổ biến nhất, sử dụng cặp khóa khác nhau gồm khóa công khai (public key) và khóa bí mật (private key) dựa trên độ khó của bài toán phân tích thừa số nguyên tố lớn."
   }
 ]

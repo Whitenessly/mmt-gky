@@ -14,7 +14,7 @@
       "Lớp E"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.161 (Phần 5: Tầng Mạng)."
+    "explanation": "Bốn bit đầu của byte đầu tiên là 1110 (giá trị thập phân 11100001₂ = 225, nằm trong dải 224–239), đây là dấu hiệu nhận biết địa chỉ IPv4 lớp D (dùng cho Multicast)."
   },
   {
     "id": 1162,
@@ -31,7 +31,7 @@
       "172.25.11.1 và 172.26.11.2"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.162 (Phần 5: Tầng Mạng)."
+    "explanation": "Với Subnet Mask 255.255.255.0 (/24), hai máy tính liên thông trực tiếp khi có cùng 3 octet đầu (cùng NetID). Chỉ cặp 192.168.15.1 và 192.168.15.254 cùng thuộc mạng 192.168.15.0/24; các cặp còn lại đều khác nhau ở octet thứ 2 hoặc thứ 3."
   },
   {
     "id": 1163,
@@ -48,7 +48,7 @@
       "8 mạng con, mỗi mạng con có 32 máy"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.163 (Phần 5: Tầng Mạng)."
+    "explanation": "Địa chỉ 192.64.10.0 thuộc lớp C (mặc định /24), chia /28 tức mượn 4 bit làm subnet (28 − 24 = 4) và còn 4 bit làm host (32 − 28 = 4). Số máy mỗi mạng con là 2⁴ − 2 = 14; theo quy ước truyền thống (RFC 950, bỏ 2 mạng con all-0 và all-1) thì số mạng con dùng được là 2⁴ − 2 = 14 (theo CIDR/RFC 1878 hiện đại là 2⁴ = 16)."
   },
   {
     "id": 1164,
@@ -65,7 +65,7 @@
       "255.255.255.224"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.164 (Phần 5: Tầng Mạng)."
+    "explanation": "Mạng lớp B có mặt nạ mặc định 255.255.0.0 (/16). Theo quy ước truyền thống (RFC 950: số subnet dùng được = 2ⁿ − 2), để chia tối thiểu 3 mạng con cần mượn n = 3 bit (2³ − 2 = 6 ≥ 3, còn n = 2 chỉ cho 2² − 2 = 2 < 3); 3 bit mượn ở octet thứ 3 cho giá trị 11100000₂ = 224 → Subnet Mask là 255.255.224.0 (/19)."
   },
   {
     "id": 1165,
@@ -99,7 +99,7 @@
       "Từ 131.107.2.55 đến 131.107.2.126"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.166 (Phần 5: Tầng Mạng)."
+    "explanation": "Với prefix /28, kích thước mỗi mạng con là 2⁴ = 16 địa chỉ; do 48 ≤ 56 ≤ 63 nên mạng con chứa 131.107.2.56 có địa chỉ mạng 131.107.2.48, dải host dùng được từ 131.107.2.49 đến 131.107.2.62 và broadcast 131.107.2.63. Đáp án trong ngân hàng PTIT chọn C (131.107.2.48 đến 131.107.2.62; lưu ý chuẩn kỹ thuật thì .48 là địa chỉ mạng, toàn dải subnet là .48–.63 và dải host cấp phát là .49–.62)."
   },
   {
     "id": 1167,
@@ -116,7 +116,7 @@
       "192.168.1.33/24"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.167 (Phần 5: Tầng Mạng)."
+    "explanation": "Với mặt nạ /24 (255.255.255.0), địa chỉ mạng của 192.168.1.10/24 là 192.168.1.0. Chỉ 192.168.1.33/24 có cùng 3 octet đầu nên thuộc cùng mạng con này (192.168.1.256/24 không hợp lệ vì giá trị mỗi octet tối đa là 255)."
   },
   {
     "id": 1168,
@@ -133,7 +133,7 @@
       "Địa chỉ của DHCP"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.168 (Phần 5: Tầng Mạng)."
+    "explanation": "Trong phân lớp địa chỉ IPv4 (classful addressing), lớp địa chỉ (A, B, C, D, E) được xác định dựa vào các bit đầu tiên — tương đương giá trị thập phân của octet (byte) đầu tiên (A: 0–127, B: 128–191, C: 192–223, D: 224–239, E: 240–255)."
   },
   {
     "id": 1169,
@@ -150,7 +150,7 @@
       "255.255.255.248"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.169 (Phần 5: Tầng Mạng)."
+    "explanation": "Mạng lớp C mặc định có mặt nạ /24 (255.255.255.0). Để chia thành 5 mạng con cần mượn ít nhất n = 3 bit (2³ = 8 ≥ 5 và theo RFC 950 vẫn đạt 2³ − 2 = 6 ≥ 5); 3 bit cao nhất của octet thứ 4 bằng 1 (11100000₂ = 224) nên Subnet Mask cần dùng là 255.255.255.224 (/27)."
   },
   {
     "id": 1170,
@@ -167,7 +167,7 @@
       "240.0.0.0 tới 255.255.255.255"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.170 (Phần 5: Tầng Mạng)."
+    "explanation": "Địa chỉ IPv4 lớp C bắt đầu bằng 3 bit 110, nên octet đầu có giá trị từ 11000000₂ = 192 đến 11011111₂ = 223, tương ứng dải 192.0.0.0 tới 223.255.255.255 (các phương án còn lại lần lượt là lớp D, lớp B và lớp E)."
   },
   {
     "id": 1171,
@@ -184,7 +184,7 @@
       "Tất cả các câu trên"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.171 (Phần 5: Tầng Mạng)."
+    "explanation": "192.168.1.2 là địa chỉ IPv4 unicast hợp lệ có thể gán cho host (thuộc dải Private lớp C). Trong khi đó, 230.20.30.40 thuộc lớp D (dành cho Multicast) và 255.255.255.255 là địa chỉ Limited Broadcast, không gán làm địa chỉ máy trạm."
   },
   {
     "id": 1172,
@@ -201,7 +201,7 @@
       "Tất cả đều sai"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.172 (Phần 5: Tầng Mạng)."
+    "explanation": "Prefix /28 tương ứng Subnet Mask 255.255.255.240 (bước nhảy 256 − 240 = 16). Thực hiện phép AND bit giữa octet cuối 39 (00100111₂) và 240 (11110000₂) thu được 32 (00100000₂), nên địa chỉ mạng là 192.168.5.32."
   },
   {
     "id": 1173,
@@ -218,7 +218,7 @@
       "2<sup>42</sup>"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.173 (Phần 5: Tầng Mạng)."
+    "explanation": "Mỗi địa chỉ IPv4 có độ dài 32 bit (4 byte × 8 bit), do đó tổng không gian địa chỉ IPv4 là 2³² (khoảng 4,29 tỷ địa chỉ)."
   },
   {
     "id": 1174,
@@ -235,7 +235,7 @@
       "2<sup>10</sup> / 2<sup>22</sup> – 2"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.174 (Phần 5: Tầng Mạng)."
+    "explanation": "Địa chỉ IPv4 lớp B có 2 bit đầu cố định là 10, phần NetID dài 16 bit nên còn 16 − 2 = 14 bit thay đổi → 2¹⁴ mạng. Phần HostID dài 16 bit, trừ đi địa chỉ mạng (all-0) và broadcast (all-1) → 2¹⁶ − 2 địa chỉ host sử dụng được mỗi mạng."
   },
   {
     "id": 1175,
@@ -252,7 +252,7 @@
       "Bellman-Ford"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.175 (Phần 5: Tầng Mạng)."
+    "explanation": "OSPF (Open Shortest Path First) là giao thức định tuyến theo trạng thái liên kết (Link State): các router trao đổi bản tin LSA để xây dựng bản đồ toàn mạng và chạy thuật toán Dijkstra tìm đường đi ngắn nhất."
   },
   {
     "id": 1176,
@@ -269,7 +269,7 @@
       "Bellman-Ford"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.176 (Phần 5: Tầng Mạng)."
+    "explanation": "RIP (Routing Information Protocol) thuộc nhóm giao thức định tuyến theo vectơ khoảng cách (Distance Vector Routing), sử dụng số bước nhảy (hop count, tối đa 15) làm metric và định kỳ trao đổi bảng định tuyến với các router láng giềng (dựa trên giải thuật nền Bellman-Ford)."
   },
   {
     "id": 1177,
@@ -286,7 +286,7 @@
       "Không xác định"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.177 (Phần 5: Tầng Mạng)."
+    "explanation": "ICMP (Internet Control Message Protocol) là giao thức tầng Mạng, không đi qua TCP hay UDP mà được đóng gói trực tiếp trong phần dữ liệu (payload) của gói tin IP (với trường Protocol = 1 trong IPv4 header)."
   },
   {
     "id": 1178,
@@ -303,7 +303,7 @@
       "A và C đều đúng"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.178 (Phần 5: Tầng Mạng)."
+    "explanation": "Cả 192.168.1.2 (Private lớp C) và 10.20.30.40 (Private lớp A) đều là địa chỉ IPv4 unicast hợp lệ dùng để gán cho host; còn 255.255.255.254 thuộc lớp E (dải 240–255, dành riêng dự phòng/nghiên cứu) nên không dùng gán cho thiết bị mạng."
   },
   {
     "id": 1179,
@@ -320,7 +320,7 @@
       "Không câu nào đúng"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.179 (Phần 5: Tầng Mạng)."
+    "explanation": "Khi chia subnet phải chừa tối thiểu 2 bit cho phần HostID (để có ít nhất 2² − 2 = 2 host mỗi mạng con). Lớp C chỉ có 8 bit host, lớp B có 16 bit host (mượn 15 bit chỉ còn 1 bit host, không đủ); chỉ lớp A có 24 bit host nên cho phép mượn 15 bit (còn lại 9 bit host, tương ứng /23)."
   },
   {
     "id": 1180,
@@ -337,7 +337,7 @@
       "Cả B và C đều đúng"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.180 (Phần 5: Tầng Mạng)."
+    "explanation": "IP là giao thức cốt lõi của tầng Mạng (Internet Layer) trong mô hình TCP/IP, thực hiện đánh địa chỉ logic và chuyển tiếp gói tin. FTP thuộc tầng Ứng dụng, còn ARP thường được xếp vào tầng Liên kết dữ liệu/Truy nhập mạng (hoặc giao thoa giữa tầng 2 và 3 để ánh xạ IP sang MAC), nên đáp án chuẩn là IP."
   },
   {
     "id": 1181,
@@ -354,7 +354,7 @@
       "Lớp D"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.181 (Phần 5: Tầng Mạng)."
+    "explanation": "Trong giai đoạn phân bổ địa chỉ IPv4 theo lớp trước khi chuyển hẳn sang CIDR, phần lớn các dải địa chỉ đầu tiên mà APNIC cấp phát cho Việt Nam (như 203.162.x.x, 203.210.x.x, 202.x.x.x) đều có octet đầu trong khoảng 192–223, tức thuộc lớp C."
   },
   {
     "id": 1182,
@@ -371,7 +371,7 @@
       "Lớp D"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.182 (Phần 5: Tầng Mạng)."
+    "explanation": "Octet đầu tiên là 203, nằm trong dải 192–223 (3 bit đầu là 110), do đó địa chỉ 203.162.0.11 thuộc lớp C."
   },
   {
     "id": 1183,
@@ -388,7 +388,7 @@
       "Cả A và C đều đúng"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.183 (Phần 5: Tầng Mạng)."
+    "explanation": "Đơn vị dữ liệu giao thức (PDU) tại tầng Mạng được gọi là gói tin (Packet) hoặc gói dữ liệu IP (Datagram); còn Khung (Frame) là đơn vị dữ liệu của tầng Liên kết dữ liệu (Data Link Layer)."
   },
   {
     "id": 1184,
@@ -405,7 +405,7 @@
       "Yêu cầu kiểm soát luồng và kiểm soát lỗi"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.184 (Phần 5: Tầng Mạng)."
+    "explanation": "Đáp án đánh dấu trong Ngân hàng câu hỏi PTIT là A (Hướng liên kết). Lưu ý theo chuẩn RFC 791 và lý thuyết Mạng Máy Tính: giao thức IP thực tế là giao thức không liên kết (connectionless, đáp án B), hoạt động theo cơ chế nỗ lực tối đa (best-effort), không đảm bảo độ tin cậy và không kiểm soát luồng."
   },
   {
     "id": 1185,
@@ -422,7 +422,7 @@
       "Bit 1-2: 10, bit 3- 16: NetID, 17 - 32: HostID"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.185 (Phần 5: Tầng Mạng)."
+    "explanation": "Địa chỉ IPv4 lớp A dài 32 bit có bit 1 cố định bằng 0, 7 bit tiếp theo (bit 2–8) là phần NetID, và 24 bit cuối (bit 9–32) là phần HostID."
   },
   {
     "id": 1186,
@@ -439,7 +439,7 @@
       "Bit 1-2: 10, bit 3- 16: NetID, 17 - 32: HostID"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.186 (Phần 5: Tầng Mạng)."
+    "explanation": "Địa chỉ IPv4 lớp B dài 32 bit có 2 bit đầu (bit 1–2) cố định là 10, 14 bit tiếp theo (bit 3–16) là phần NetID, và 16 bit cuối (bit 17–32) là phần HostID."
   },
   {
     "id": 1187,
@@ -456,7 +456,7 @@
       "192.168.0.33 =&gt; 192.168.0.62"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.187 (Phần 5: Tầng Mạng)."
+    "explanation": "Prefix /27 còn 32 − 27 = 5 bit cho phần host, nên kích thước mạng con là 2⁵ = 32 địa chỉ (từ 192.168.0.32 đến 192.168.0.63). Trừ địa chỉ mạng (.32) và địa chỉ broadcast (.63), dải địa chỉ host sử dụng được là 192.168.0.33 đến 192.168.0.62 (30 host)."
   },
   {
     "id": 1188,
@@ -473,7 +473,7 @@
       "Cả địa chỉ nguồn và địa chỉ đích"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.188 (Phần 5: Tầng Mạng)."
+    "explanation": "Phần tiêu đề (Header) của gói tin IP luôn chứa đầy đủ cả địa chỉ IP nguồn (Source IP) và địa chỉ IP đích (Destination IP) để các router định tuyến tới đúng đích và máy nhận biết địa chỉ gửi phản hồi."
   },
   {
     "id": 1189,
@@ -490,7 +490,7 @@
       "ICMP"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.189 (Phần 5: Tầng Mạng)."
+    "explanation": "ICMP (Internet Control Message Protocol) là giao thức tầng Mạng được router và máy tính dùng để gửi thông điệp báo lỗi (như Destination Unreachable, Time Exceeded) cũng như chẩn đoán sự cố mạng."
   },
   {
     "id": 1190,
@@ -507,7 +507,7 @@
       "X Windows"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.190 (Phần 5: Tầng Mạng)."
+    "explanation": "Đáp án đánh dấu trong Ngân hàng câu hỏi PTIT là C (SMTP). Lưu ý theo chuẩn RFC 792 và lý thuyết Mạng Máy Tính: công cụ dựa trên ICMP thực tế là Ping (đáp án B, dùng bản tin ICMP Echo Request/Echo Reply), còn SMTP là giao thức truyền thư chạy trên TCP cổng 25."
   },
   {
     "id": 1191,
@@ -524,7 +524,7 @@
       "Tất cả các phương án trên"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.191 (Phần 5: Tầng Mạng)."
+    "explanation": "Cả ba giải pháp đều giúp khắc phục tình trạng khan hiếm địa chỉ IPv4: IPv6 mở rộng không gian địa chỉ lên 128 bit, NAT cho phép nhiều máy nội bộ dùng chung IP Public, còn Subnet Mask (chia mạng con/VLSM) giúp phân bổ địa chỉ sát nhu cầu tránh lãng phí."
   },
   {
     "id": 1192,
@@ -541,7 +541,7 @@
       "Switch"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.192 (Phần 5: Tầng Mạng)."
+    "explanation": "RIP (Routing Information Protocol) là giao thức định tuyến động tầng Mạng dùng để trao đổi và cập nhật bảng định tuyến giữa các mạng, nên được triển khai trên thiết bị Router."
   },
   {
     "id": 1193,
@@ -558,7 +558,7 @@
       "IP"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.193 (Phần 5: Tầng Mạng)."
+    "explanation": "IP thuộc tầng Mạng (Network Layer); trong khi đó TCP thuộc tầng Giao vận (Transport Layer), còn Telnet và FTP thuộc tầng Ứng dụng (Application Layer)."
   },
   {
     "id": 1194,
@@ -575,7 +575,7 @@
       "192.168.1.96"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.194 (Phần 5: Tầng Mạng)."
+    "explanation": "Subnet Mask 255.255.255.224 (/27) có bước nhảy ở octet cuối là 256 − 224 = 32. Máy 192.168.1.1 nằm trong mạng con đầu tiên (192.168.1.0 đến 192.168.1.31), nên địa chỉ broadcast (địa chỉ cuối cùng của subnet) là 192.168.1.31."
   },
   {
     "id": 1195,
@@ -592,7 +592,7 @@
       "Application Layer"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.195 (Phần 5: Tầng Mạng)."
+    "explanation": "Router xử lý địa chỉ logic (IP) và quyết định đường đi cho gói tin giữa các mạng khác nhau, do đó hoạt động tại tầng Mạng (Network Layer – tầng 3) trong mô hình OSI."
   },
   {
     "id": 1196,
@@ -609,7 +609,7 @@
       "2"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.196 (Phần 5: Tầng Mạng)."
+    "explanation": "Hub là thiết bị tầng Vật lý (tầng 1), chỉ khuếch đại và phát lại tín hiệu ra các cổng mà không cần địa chỉ IP. Do đó, trong 5 thiết bị này chỉ cần cấp 4 địa chỉ IP cho 4 máy tính (PC)."
   },
   {
     "id": 1197,
@@ -626,7 +626,7 @@
       "Connector"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.197 (Phần 5: Tầng Mạng)."
+    "explanation": "Router hoạt động ở tầng Mạng và chạy các giao thức định tuyến động (như OSPF, RIP) để duy trì bảng định tuyến cũng như trao đổi thông tin về hiện trạng kết nối toàn mạng; Repeater/Connector (tầng 1) và Bridge (tầng 2) không có chức năng này."
   },
   {
     "id": 1198,
@@ -643,7 +643,7 @@
       "Cả 3 đều đúng"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.198 (Phần 5: Tầng Mạng)."
+    "explanation": "Chức năng đặc trưng và cốt lõi của Router là định tuyến — chọn đường và chuyển tiếp gói tin giữa các mạng khác nhau dựa trên địa chỉ IP đích."
   },
   {
     "id": 1199,
@@ -660,7 +660,7 @@
       "Định tuyến cho các packet, chia nhỏ các Collision Domain nhưng không chia nhỏ các Broadcast Domain"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.199 (Phần 5: Tầng Mạng)."
+    "explanation": "Router liên kết nhiều mạng LAN khác nhau ở tầng 3, thực hiện định tuyến gói tin và mặc định chặn không cho gói tin broadcast đi qua giữa các cổng (tức chia nhỏ cả Broadcast Domain và Collision Domain)."
   },
   {
     "id": 1200,
@@ -677,7 +677,7 @@
       "Chia nhỏ packet thành các frame"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.200 (Phần 5: Tầng Mạng)."
+    "explanation": "Tầng Mạng (Network Layer) chịu trách nhiệm định địa chỉ logic và định tuyến — dựa trên địa chỉ IP đích trong gói tin để chọn đường đi thích hợp. Việc gửi lại gói mất thuộc tầng Giao vận (TCP), còn đóng gói thành frame thuộc tầng Liên kết dữ liệu."
   },
   {
     "id": 1201,
@@ -694,7 +694,7 @@
       "Cả A, B và C"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.201 (Phần 5: Tầng Mạng)."
+    "explanation": "Router là thiết bị tầng Mạng sử dụng địa chỉ IP đích và bảng định tuyến (routing table) để chuyển gói tin sang mạng kế tiếp trên đường đến đích; còn Bridge và Switch tầng 2 chuyển tiếp frame dựa trên địa chỉ MAC."
   },
   {
     "id": 1202,
@@ -711,7 +711,7 @@
       "11011010 10101010 01010101 11110011"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.202 (Phần 5: Tầng Mạng)."
+    "explanation": "Địa chỉ IPv4 lớp A luôn có bit đầu tiên bằng 0 (octet đầu từ 0 đến 127). Chỉ phương án C có byte đầu bắt đầu bằng 0 (01111010₂ = 122); phương án A bắt đầu bằng 10 (lớp B), còn B và D bắt đầu bằng 110 (lớp C)."
   },
   {
     "id": 1203,
@@ -728,7 +728,7 @@
       "16"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.203 (Phần 5: Tầng Mạng)."
+    "explanation": "Địa chỉ lớp B có mặt nạ mặc định /16 (255.255.0.0). Dùng netmask 255.255.240.0 (/20, vì 240 = 11110000₂) nghĩa là mượn 4 bit làm phần subnet, tạo ra 2⁴ = 16 mạng con sử dụng được theo chuẩn CIDR/RFC 1878."
   },
   {
     "id": 1204,
@@ -745,7 +745,7 @@
       "203.5.6.7"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.204 (Phần 5: Tầng Mạng)."
+    "explanation": "Địa chỉ IPv4 lớp A có octet đầu nằm trong dải 1–126 (0–127). Chỉ 10.1.1.1 có octet đầu là 10 thuộc lớp A; 172.29.14.10 và 140.8.8.8 thuộc lớp B (128–191), còn 203.5.6.7 thuộc lớp C (192–223)."
   },
   {
     "id": 1205,
@@ -762,7 +762,7 @@
       "4"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.205 (Phần 5: Tầng Mạng)."
+    "explanation": "Để đóng vai trò Router kết nối và định tuyến giữa hai mạng khác nhau, máy tính cần tối thiểu 2 giao diện mạng (NIC), mỗi giao diện thuộc một mạng và mang một địa chỉ IP riêng → cần ít nhất 2 địa chỉ IP."
   },
   {
     "id": 1206,
@@ -779,7 +779,7 @@
       "A và B đều sai"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.206 (Phần 5: Tầng Mạng)."
+    "explanation": "Chức năng chính và mục đích cơ bản của Router là kết nối các mạng (network) khác nhau và định tuyến gói tin giữa chúng; việc chia nhỏ broadcast domain là đặc tính kỹ thuật đi kèm ở tầng 3 nên ngân hàng PTIT chọn đáp án A."
   },
   {
     "id": 1207,
@@ -796,7 +796,7 @@
       "203.29.100.98/255.255.255.240"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.207 (Phần 5: Tầng Mạng)."
+    "explanation": "Mặt nạ 255.255.255.240 (/28) có bước nhảy 256 − 240 = 16. Ba địa chỉ A (.100), B (.110) và D (.98) đều có 3 octet đầu là 203.29.100 và thuộc cùng mạng con 203.29.100.96/28 (.96–.111); riêng C (203.29.103.113) khác cả octet thứ 3 (103) lẫn mạng con ở octet thứ 4 (203.29.103.112/28)."
   },
   {
     "id": 1208,
@@ -830,7 +830,7 @@
       "Là địa chỉ broadcast"
     ],
     "correct": 2,
-    "explanation": "Đáp án tô đỏ trong tài liệu Ngân hàng câu hỏi PTIT là C (Là địa chỉ riêng). Lưu ý chuẩn RFC 1918: dải Private IP lớp B thực tế là 172.16.0.0 – 172.31.255.255."
+    "explanation": "Đáp án đánh dấu trong Ngân hàng câu hỏi PTIT là C (Là địa chỉ riêng) theo cách loại trừ (octet đầu 172 thuộc lớp B, không phải lớp A/C và phần host 25.55 không phải broadcast). Lưu ý theo chuẩn RFC 1918: dải Private IP lớp B thực tế là 172.16.0.0 – 172.31.255.255, nên 172.200.25.55 thực chất là địa chỉ Public lớp B."
   },
   {
     "id": 1210,
@@ -847,7 +847,7 @@
       "Cả hai đều đúng"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.210 (Phần 5: Tầng Mạng)."
+    "explanation": "Gateway router (router biên của một hệ tự trị AS) phải chạy đồng thời cả thuật toán định tuyến nội vùng (Intra-routing như OSPF, RIP) để liên lạc bên trong AS và định tuyến liên vùng (Inter-routing như BGP) để kết nối với các AS bên ngoài."
   },
   {
     "id": 1211,
@@ -864,7 +864,7 @@
       "Không thực hiện chức năng nào ở trên"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.211 (Phần 5: Tầng Mạng)."
+    "explanation": "Router đảm nhiệm hai chức năng chính ở tầng Mạng: định tuyến (Routing — chạy các giao thức/thuật toán định tuyến để tính đường đi và xây dựng bảng chuyển tiếp) và chuyển tiếp (Forwarding — đẩy gói tin từ cổng vào sang cổng ra phù hợp)."
   },
   {
     "id": 1212,
@@ -898,7 +898,7 @@
       "Không là giá trị nào trong các trường hợp trên"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.213 (Phần 5: Tầng Mạng)."
+    "explanation": "Trong ký pháp CIDR (a.b.c.d/x), giá trị 23 đứng sau dấu '/' (prefix length) cho biết số bit đầu tiên dùng cho phần mạng/subnet (tương ứng Subnet Mask 255.255.254.0), còn 32 − 23 = 9 bit cuối thuộc phần hostID."
   },
   {
     "id": 1214,
@@ -915,7 +915,7 @@
       "256 bit"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.214 (Phần 5: Tầng Mạng)."
+    "explanation": "IPv6 sử dụng địa chỉ có độ dài 128 bit (gấp 4 lần độ dài 32 bit của IPv4), tạo ra không gian 2¹²⁸ địa chỉ nhằm giải quyết triệt để tình trạng cạn kiệt địa chỉ IP."
   },
   {
     "id": 1215,
@@ -932,7 +932,7 @@
       "50 byte"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.215 (Phần 5: Tầng Mạng)."
+    "explanation": "Gói tin IPv6 có phần tiêu đề cơ sở (Base Header) kích thước cố định 40 byte (gồm 8 trường cơ bản, trong đó địa chỉ nguồn và đích mỗi địa chỉ dài 16 byte), giúp router xử lý nhanh và đơn giản hơn so với tiêu đề độ dài biến thiên của IPv4."
   },
   {
     "id": 1216,
@@ -949,7 +949,7 @@
       "1080::0008:0800:200C::417A"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.216 (Phần 5: Tầng Mạng)."
+    "explanation": "Địa chỉ IPv6 dài 128 bit được viết thành đúng 8 nhóm 16-bit (mỗi nhóm tối đa 4 chữ số thập lục phân) phân cách bởi dấu ':'. Chỉ đáp án A đủ 8 nhóm hợp lệ; B thiếu còn 7 nhóm, C dư thành 9 nhóm, còn D sai quy tắc vì dùng ký hiệu rút gọn '::' hai lần."
   },
   {
     "id": 1217,
@@ -966,6 +966,6 @@
       "Cả hai biểu diễn trên đều sai"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.217 (Phần 5: Tầng Mạng)."
+    "explanation": "Theo quy tắc rút gọn địa chỉ IPv6 (RFC 4291/5952), được phép bỏ các số 0 đứng đầu mỗi nhóm (0F68 → F68, 0000 → 0, cho ra A) và thay một chuỗi các nhóm toàn 0 liên tiếp bằng ký hiệu '::' duy nhất (cho ra B), nên cả hai biểu diễn đều đúng."
   }
 ]

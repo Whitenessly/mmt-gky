@@ -14,7 +14,7 @@
       "Cả A và C đều đúng"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.127 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Trong mô hình TCP/IP, tầng vận chuyển (Transport Layer) gồm hai giao thức cốt lõi là TCP (hướng kết nối, tin cậy) và UDP (không kết nối, không tin cậy). Giao thức IP thuộc tầng mạng (Internet Layer), do đó cả A và C đều đúng."
   },
   {
     "id": 1128,
@@ -31,7 +31,7 @@
       "IP"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.128 (Phần 4: Tầng Giao Vận)."
+    "explanation": "TCP (Transmission Control Protocol) cung cấp dịch vụ truyền dữ liệu có độ tin cậy cao nhờ các cơ chế thiết lập kết nối, đánh số thứ tự (Sequence Number), xác nhận (ACK), truyền lại khi mất gói, điều khiển luồng và điều khiển tắc nghẽn. Ngược lại, UDP và IP hoạt động theo kiểu best-effort (không tin cậy), còn ARP chỉ dùng để phân giải địa chỉ IP sang MAC."
   },
   {
     "id": 1129,
@@ -48,7 +48,7 @@
       "Tất cả đều sai"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.129 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Trường Window (Receive Window, 16 bit) trong TCP header cho biết kích thước vùng đệm (bộ nhớ) trống khả dụng hiện tại của bên nhận. Bên nhận thông báo giá trị này để thực hiện điều khiển luồng (Flow Control), tránh việc bên gửi truyền vượt quá khả năng lưu trữ của bên nhận."
   },
   {
     "id": 1130,
@@ -65,7 +65,7 @@
       "FIN=1, SYN=0"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.130 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Ở bước đầu tiên của quá trình bắt tay 3 bước (3-way handshake), client gửi gói tin TCP yêu cầu thiết lập kết nối với cờ SYN=1 và ACK=0. Gói SYN=1, ACK=1 là gói phản hồi ở bước 2 từ server; còn FIN dùng để đóng kết nối và RST dùng để hủy kết nối đột ngột."
   },
   {
     "id": 1131,
@@ -82,7 +82,7 @@
       "Data Link (Tầng 2)"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.131 (Phần 4: Tầng Giao Vận)."
+    "explanation": "TCP và UDP là hai giao thức tiêu biểu hoạt động tại tầng Giao vận (Transport Layer — Tầng 4 trong mô hình OSI), chịu trách nhiệm truyền thông logic đầu cuối giữa các tiến trình (process-to-process)."
   },
   {
     "id": 1132,
@@ -99,7 +99,7 @@
       "Điều khiển luồng tốc độ động"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.132 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Kỹ thuật điều khiển luồng cửa sổ động (Dynamic Sliding Window, như trong TCP) cho phép điều chỉnh linh hoạt kích thước cửa sổ truyền theo dung lượng bộ đệm bên nhận và tình trạng mạng thực tế, giúp khai thác băng thông hiệu quả hơn nhiều so với cửa sổ tĩnh cố định."
   },
   {
     "id": 1133,
@@ -116,7 +116,7 @@
       "IP, ARP"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.133 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Cả TCP và UDP đều hoạt động ở tầng Giao vận (Transport Layer). Các giao thức còn lại ở tầng khác: TELNET và FTP thuộc tầng Ứng dụng; IP thuộc tầng Mạng; ARP/RARP hoạt động giữa tầng Liên kết dữ liệu và tầng Mạng."
   },
   {
     "id": 1134,
@@ -133,7 +133,7 @@
       "Presentation"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.134 (Phần 4: Tầng Giao Vận)."
+    "explanation": "TCP và UDP đều hoạt động ở tầng Giao vận (Transport), đảm nhiệm việc phân kênh/dồn kênh (multiplexing/demultiplexing) dữ liệu cho các tiến trình ứng dụng thông qua số hiệu cổng (port)."
   },
   {
     "id": 1135,
@@ -150,7 +150,7 @@
       "Không đòi hỏi độ tin cậy cao"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.135 (Phần 4: Tầng Giao Vận)."
+    "explanation": "UDP là giao thức truyền tải phi kết nối, không có cơ chế xác nhận (ACK) hay truyền lại gói mất nên phù hợp với các ứng dụng không đòi hỏi độ tin cậy cao ở tầng giao vận (như DNS, SNMP, VoIP, phát trực tuyến — những ứng dụng chấp nhận mất mát nhỏ hoặc tự xử lý ở tầng ứng dụng để đổi lấy tốc độ nhanh và độ trễ thấp)."
   },
   {
     "id": 1136,
@@ -167,7 +167,7 @@
       "ARP"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.136 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Trong mô hình TCP/IP (mô hình DoD 4 tầng), tầng Host-to-Host tương ứng với tầng Giao vận và hoạt động nhờ giao thức TCP (cùng với UDP). Các giao thức IP, ICMP, ARP đều thuộc tầng Mạng (Internet Layer)."
   },
   {
     "id": 1137,
@@ -184,7 +184,7 @@
       "9"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.137 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Header của gói UDP có kích thước cố định 8 byte (gồm 4 trường 16-bit: Source Port, Destination Port, Length và Checksum, chiếm từ byte 1 đến byte 8). Vì vậy, vùng dữ liệu thực sự (payload) bắt đầu từ byte thứ 9."
   },
   {
     "id": 1138,
@@ -201,7 +201,7 @@
       "UDP = TCP – IP"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.138 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Cả TCP và UDP đều hỗ trợ phân kênh/dồn kênh theo số cổng và kiểm tra lỗi bằng checksum ở tầng giao vận, nhưng UDP loại bỏ hoàn toàn các cơ chế đảm bảo độ tin cậy (bắt tay, đánh số thứ tự, ACK, truyền lại, điều khiển luồng và tắc nghẽn) nên có thể mô tả ngắn gọn là UDP = TCP - (tính tin cậy)."
   },
   {
     "id": 1139,
@@ -218,7 +218,7 @@
       "Checksum"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.139 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Kỹ thuật Checksum (mã kiểm tra tổng) được bên gửi tính toán và đính kèm trong header TCP/UDP để bên nhận kiểm tra và phát hiện lỗi bit phát sinh trên đường truyền. Trong khi đó, Sequence Number, Acknowledgement Number và Timer dùng để đảm bảo thứ tự, xác nhận và xử lý mất gói."
   },
   {
     "id": 1140,
@@ -235,7 +235,7 @@
       "Nó hy vọng nhận được dữ liệu bắt đầu bằng byte có số thứ tự 100"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.140 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Trong giao thức TCP, trường Acknowledgement Number luôn cho biết số thứ tự (Sequence Number) của byte dữ liệu tiếp theo mà bên gửi gói ACK đang kỳ vọng nhận được. Do đó, ACK = 100 nghĩa là nó hy vọng nhận được dữ liệu bắt đầu từ byte có số thứ tự 100."
   },
   {
     "id": 1141,
@@ -252,7 +252,7 @@
       "FTP"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.141 (Phần 4: Tầng Giao Vận)."
+    "explanation": "UDP (User Datagram Protocol) là giao thức tầng giao vận chạy phía trên IP theo phương thức không kết nối (connectionless), gửi gói dữ liệu ngay mà không cần quá trình bắt tay thiết lập kết nối như TCP. HTTP và FTP là các giao thức tầng ứng dụng."
   },
   {
     "id": 1142,
@@ -269,7 +269,7 @@
       "Tất cả các phương án trên"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.142 (Phần 4: Tầng Giao Vận)."
+    "explanation": "TCP đảm bảo truyền dữ liệu tin cậy bằng cách dùng Timer và ACK để phát hiện, truyền lại các gói tin bị mất, đồng thời dùng Sequence Number để loại bỏ các gói trùng lặp và sắp xếp lại các gói đến không đúng thứ tự trước khi chuyển lên tầng ứng dụng."
   },
   {
     "id": 1143,
@@ -286,7 +286,7 @@
       "32 bit"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.143 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Header của gói UDP có kích thước cố định 8 byte gồm 4 trường bằng nhau, mỗi trường 16 bit (2 byte): Source Port, Destination Port, Length và Checksum. Do đó, trường Checksum có độ dài 16 bit."
   },
   {
     "id": 1144,
@@ -303,7 +303,7 @@
       "Không xác định"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.144 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Header của gói TCP có độ dài tối thiểu 20 byte nhưng có thể mở rộng đến 60 byte tùy vào trường Options (tùy chọn). Vì chiều dài header không cố định (được chỉ rõ qua trường Header Length / Data Offset trong mỗi gói), nên vị trí byte bắt đầu của dữ liệu thực sự không xác định cố định trước."
   },
   {
     "id": 1145,
@@ -320,7 +320,7 @@
       "501"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.145 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Gói thứ nhất có Sequence Number = 100 và chứa 1000 byte dữ liệu (tức mang các byte đánh số từ 100 đến 1099). Vì Sequence Number luôn là số thứ tự của byte đầu tiên trong phân đoạn đó, nên gói thứ hai sẽ có Sequence Number = 100 + 1000 = 1100."
   },
   {
     "id": 1146,
@@ -337,7 +337,7 @@
       "Header length"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.146 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Trong TCP, bên nhận thông báo dung lượng vùng đệm trống tối đa có thể tiếp nhận thông qua trường cửa sổ nhận — Receive Window (`RcvWindow`, trong đề ghi là `Rcvr Number`) trong TCP header để thực hiện điều khiển luồng (Flow Control)."
   },
   {
     "id": 1147,
@@ -354,7 +354,7 @@
       "201"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.147 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Trong quá trình bắt tay 3 bước của TCP, cờ SYN tiêu tốn 1 số thứ tự logic dù không mang byte dữ liệu nào. Do gói SYN gửi đi có Sequence Number = 100, gói SYN-ACK phản hồi sẽ xác nhận bằng Acknowledgment Number = 100 + 1 = 101."
   },
   {
     "id": 1148,
@@ -371,7 +371,7 @@
       "80%"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.148 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Khi không có trường Options, TCP header dài 20 byte và IPv4 header dài 20 byte. Tổng kích thước IP datagram là 60 (dữ liệu) + 20 (TCP header) + 20 (IP header) = 100 byte, nên phần trăm dữ liệu thực sự là 60 / 100 = 60%."
   },
   {
     "id": 1149,
@@ -388,7 +388,7 @@
       "8080 và 1080"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.149 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Giao thức FTP sử dụng hai kết nối TCP riêng biệt với hai cổng mặc định chuẩn là cổng 21 cho kênh điều khiển (control connection) và cổng 20 cho kênh truyền dữ liệu (data connection)."
   },
   {
     "id": 1150,
@@ -405,7 +405,7 @@
       "Không xác định"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.150 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Đáp án chuẩn trong ngân hàng câu hỏi PTIT chọn A (Byte 1 và 2). Lưu ý theo chuẩn RFC 768 về cấu trúc UDP header (8 byte): Byte 1–2 là Source Port (cổng nguồn), còn Destination Port (cổng đích xác định tiến trình nhận) nằm ở Byte 3–4 (B)."
   },
   {
     "id": 1151,
@@ -422,7 +422,7 @@
       "Presentation"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.151 (Phần 4: Tầng Giao Vận)."
+    "explanation": "TCP và UDP là hai giao thức tiêu chuẩn hoạt động ở tầng Giao vận (Transport Layer) trong cả mô hình OSI và mô hình TCP/IP."
   },
   {
     "id": 1152,
@@ -439,7 +439,7 @@
       "Tầng liên kết dữ liệu"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.152 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Giao thức TCP hoạt động ở tầng Giao vận (Tầng 4 — Transport Layer) của mô hình OSI, cung cấp dịch vụ truyền dữ liệu tin cậy theo luồng byte giữa hai tiến trình đầu cuối."
   },
   {
     "id": 1153,
@@ -456,7 +456,7 @@
       "ARP"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.153 (Phần 4: Tầng Giao Vận)."
+    "explanation": "UDP (User Datagram Protocol) là giao thức truyền tải không tin cậy (best-effort), không thiết lập kết nối, không có xác nhận ACK và không truyền lại gói bị mất hay hỏng, nên không đảm bảo dữ liệu đến máy nhận hoàn chỉnh."
   },
   {
     "id": 1154,
@@ -473,7 +473,7 @@
       "Kiểm soát việc truyền dữ liệu giữa hai máy tính trên cùng một môi trường truyền"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.154 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Các giao thức tầng Giao vận (Transport Layer) kiểm soát việc truyền thông logic giữa hai tiến trình (process-to-process) trên mạng máy tính. Trong khi đó, tầng Ứng dụng quy định nội dung thông điệp (B), tầng Mạng truyền giữa hai máy chủ (host-to-host, C), còn tầng Liên kết dữ liệu truyền trên cùng một môi trường (D)."
   },
   {
     "id": 1155,
@@ -490,7 +490,7 @@
       "158 byte"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.155 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Trường Length trong UDP header chỉ định tổng độ dài của cả gói UDP (gồm 8 byte header cộng với phần dữ liệu). Do đó, kích thước dữ liệu thực sự (payload) là 150 - 8 = 142 byte."
   },
   {
     "id": 1156,
@@ -507,7 +507,7 @@
       "Sử dụng port dành riêng cho Web server"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.156 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Đáp án trong ngân hàng câu hỏi PTIT chọn D (xem cổng 3000 là port được cấu hình riêng cho Web server này). Lưu ý theo lý thuyết chuẩn: cổng mặc định của HTTP là 80, nên khi phải ghi rõ `:3000` trên URL thì server thực chất không sử dụng port mặc định (B)."
   },
   {
     "id": 1157,
@@ -524,7 +524,7 @@
       "Địa chỉ IP nguồn, địa chỉ IP đích, số port nguồn, số port đích"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.157 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Đáp án trong ngân hàng câu hỏi PTIT chọn A. Lưu ý theo lý thuyết chuẩn (Kurose & Ross): để phân kênh gói tin tới đúng tiến trình, một UDP socket thực chất được xác định bởi bộ 2 gồm (Địa chỉ IP đích, số port đích) — tức phương án C."
   },
   {
     "id": 1158,
@@ -541,7 +541,7 @@
       "Địa chỉ IP nguồn, số port nguồn, địa chỉ IP đích, số port đích"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.158 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Khác với UDP, TCP là giao thức hướng kết nối nên mỗi TCP socket được định danh duy nhất bởi bộ 4 (4-tuple) gồm: Địa chỉ IP nguồn, số port nguồn, địa chỉ IP đích và số port đích."
   },
   {
     "id": 1159,
@@ -558,7 +558,7 @@
       "Cả hai trường hợp trên đều sai"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.159 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Giao thức truyền dữ liệu tin cậy (rdt) được thiết kế để cung cấp dịch vụ truyền không lỗi, không mất mát và đúng thứ tự ở tầng trên khi hoạt động trên các kênh truyền không tin cậy bên dưới (như IP có thể làm lỗi bit, mất gói hoặc xáo trộn thứ tự)."
   },
   {
     "id": 1160,
@@ -575,6 +575,6 @@
       "Khoảng cách giữa các hosts"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.160 (Phần 4: Tầng Giao Vận)."
+    "explanation": "Độ phức tạp của giao thức truyền tin cậy (rdt) phụ thuộc trực tiếp vào các đặc tính của kênh truyền bên dưới: ví dụ kênh hoàn hảo chỉ cần rdt1.0, kênh có lỗi bit cần thêm checksum và ACK/NAK (rdt2.x), còn kênh vừa lỗi vừa mất gói cần thêm bộ định thời timeout (rdt3.0) hoặc cơ chế cửa sổ trượt (GBN, SR)."
   }
 ]

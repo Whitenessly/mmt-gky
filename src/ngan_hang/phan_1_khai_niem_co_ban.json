@@ -14,7 +14,7 @@
       "Tập hợp"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.1 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Mạng máy tính được thiết kế và cài đặt theo quan điểm cấu trúc đa tầng (như mô hình OSI 7 tầng hay TCP/IP) để chia nhỏ bài toán truyền thông phức tạp thành các tầng độc lập, dễ chuẩn hóa, cài đặt và nâng cấp. Mỗi tầng cung cấp dịch vụ cho tầng trên và sử dụng dịch vụ của tầng dưới."
   },
   {
     "id": 1002,
@@ -31,7 +31,7 @@
       "Tất cả đều đúng"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.2 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Mạng máy tính mang lại đồng thời các lợi ích: chia sẻ tài nguyên phần cứng/phần mềm và dữ liệu, quản lý tập trung thuận tiện, cũng như tận dụng năng lực xử lý của nhiều máy tính nhàn rỗi để thực hiện tác vụ lớn (tính toán phân tán). Vì vậy chọn \"Tất cả đều đúng\"."
   },
   {
     "id": 1003,
@@ -48,7 +48,7 @@
       "Hz"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.3 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Đơn vị cơ bản đo tốc độ truyền dữ liệu là bps (bit per second — số bit truyền được trong một giây). Bit và Byte là đơn vị đo dung lượng dữ liệu, còn Hz là đơn vị đo tần số tín hiệu."
   },
   {
     "id": 1004,
@@ -65,7 +65,7 @@
       "Lọc dữ liệu"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.4 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Khi dữ liệu di chuyển từ hệ thống gửi sang hệ thống nhận theo kiến trúc phân tầng, nó phải trải qua quá trình đóng gói (encapsulation) — bổ sung tiêu đề (header) và đôi khi phần đuôi (trailer) qua từng tầng để tạo segment, packet, frame trước khi truyền lên đường truyền vật lý."
   },
   {
     "id": 1005,
@@ -82,7 +82,7 @@
       "Bộ định tuyến Mẫu 2"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.5 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Theo đáp án ngân hàng PTIT, chọn \"Bộ định tuyến\" (Router) vì thiết bị này kết nối các mạng khác nhau (có thể khác chuẩn tầng liên kết dữ liệu như Ethernet và WAN/PPP) và chuyển tiếp gói tin ở tầng Mạng. (Lưu ý: theo chuẩn lý thuyết OSI, thiết bị chuyên kết nối các mạng dùng bộ giao thức hoàn toàn khác nhau ở nhiều tầng là Gateway — Cổng giao tiếp.)"
   },
   {
     "id": 1006,
@@ -99,7 +99,7 @@
       "Không có khả năng thay đổi khi đã lắp đặt"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.6 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Nhược điểm chính của topo hình sao (Star) là cần nhiều dây cáp vì mỗi nút mạng phải kéo một đường cáp riêng nối trực tiếp về thiết bị trung tâm (Hub/Switch). Ngược lại, mạng hình sao dễ cài đặt, dễ mở rộng và lỗi cáp ở một nhánh không ảnh hưởng tới các nút mạng khác."
   },
   {
     "id": 1007,
@@ -116,7 +116,7 @@
       "Mỗi nút mạng kết nối với 2 nút mạng còn lại"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.7 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Đặc điểm của mạng dạng Bus là tất cả các nút mạng cùng kết nối vào một đường truyền vật lý chung (cáp trục chính). Các phương án còn lại mô tả lần lượt mạng hình sao Star (A), mạng lưới Mesh (C) và mạng vòng Ring (D)."
   },
   {
     "id": 1008,
@@ -133,7 +133,7 @@
       "Đường truyền logic"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.8 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Trong chuyển mạch kênh (Circuit Switching), trước khi trao đổi dữ liệu, hệ thống thiết lập một đường truyền vật lý (kênh dành riêng với băng thông cố định) giữa hai thực thể và duy trì suốt phiên truyền. Kết nối ảo/đường truyền logic là đặc trưng của chuyển mạch gói hướng liên kết."
   },
   {
     "id": 1009,
@@ -150,7 +150,7 @@
       "Điều khiển lưu lượng và đồng bộ hoá"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.9 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Để liên kết các mạng LAN, MAN, WAN độc lập thành liên mạng (internetwork), cần sử dụng các thiết bị tầng Mạng (Router) có chức năng định tuyến (routing) nhằm tìm đường đi và chuyển tiếp gói tin giữa các mạng khác nhau dựa trên địa chỉ logic."
   },
   {
     "id": 1010,
@@ -167,7 +167,7 @@
       "ST"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.10 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Cáp xoắn đôi UTP Cat5e (8 lõi) sử dụng chuẩn đầu nối RJ-45 (8 chân) trong mạng Ethernet. Đầu nối BNC dùng cho cáp đồng trục, còn ST dùng cho cáp sợi quang."
   },
   {
     "id": 1011,
@@ -184,7 +184,7 @@
       "8"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.11 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Cáp xoắn đôi UTP Cat 5 gồm 4 đôi dây đồng xoắn vào nhau (tổng cộng 8 sợi dây theo chuẩn màu T568A/T568B), giúp giảm nhiễu xuyên âm (crosstalk) và nhiễu điện từ bên ngoài."
   },
   {
     "id": 1012,
@@ -201,7 +201,7 @@
       "Câu A và B đều sai"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.12 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Kiến trúc Client/Server phân cấp rõ vai trò yêu cầu (Client) và đáp ứng (Server): Server luôn hoạt động với IP cố định (thường gom thành cụm server để chia tải), còn Client kết nối không liên tục, có thể dùng IP động và thường không giao tiếp trực tiếp với nhau. Vì cả A và B đều đúng nên chọn C."
   },
   {
     "id": 1013,
@@ -218,7 +218,7 @@
       "Các node trung gian: tiếp nhận, lưu trữ tạm thời và gửi tiếp thông tin"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.13 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Mạng cấu trúc điểm–điểm (Point-to-Point) còn được gọi là mạng lưu và chuyển tiếp (Store-and-Forward), trong đó gói tin đi từ nguồn tới đích qua các nút trung gian lưu tạm rồi chuyển tiếp. (Lưu ý: các ý B và D cũng nêu đặc điểm liên quan của mạng điểm–điểm, nhưng ngân hàng PTIT chọn C làm đặc trưng đại diện.)"
   },
   {
     "id": 1014,
@@ -235,7 +235,7 @@
       "Tốc độ trao đổi thông tin thấp"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.14 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Nhược điểm của mạng điểm–điểm là các đường truyền nối riêng từng cặp nút dễ gây lãng phí khi lưu lượng không đều, khiến hiệu suất sử dụng đường truyền thấp và chiếm dụng nhiều tài nguyên kết nối. Phương án A (đụng độ thấp) là ưu điểm chứ không phải nhược điểm."
   },
   {
     "id": 1015,
@@ -252,7 +252,7 @@
       "Khả năng đụng độ thông tin (collision) thấp"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.15 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Đặc trưng cốt lõi của mạng quảng bá (Broadcast) là tất cả các nút cùng truy nhập và chia sẻ chung một đường truyền vật lý; thông tin do một nút gửi sẽ lan truyền tới mọi nút khác trên đường truyền đó. Các đáp án B, C, D là đặc điểm của mạng điểm–điểm."
   },
   {
     "id": 1016,
@@ -269,7 +269,7 @@
       "Thiết lập liên kết và giải phóng liên kết giữa 2 thực thể"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.16 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Quá trình truyền thông trong mạng chuyển mạch kênh (Circuit Switching) diễn ra theo đúng 3 bước tuần tự: thiết lập liên kết vật lý dành riêng giữa 2 thực thể, truyền dữ liệu trên kênh đó, và giải phóng liên kết khi hoàn tất."
   },
   {
     "id": 1017,
@@ -286,7 +286,7 @@
       "Gói tin lưu chuyển trên các kết nối logic hướng đích và trên một đường có thể có nhiều gói tin cùng lưu chuyển"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.17 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Trong mạng chuyển mạch gói (Packet Switching), dữ liệu được chia thành các gói tin nhỏ truyền theo các kết nối logic hướng đích và nhiều gói tin từ các luồng khác nhau có thể cùng lưu chuyển xen kẽ trên một đường truyền vật lý (ghép kênh thống kê), giúp tối ưu băng thông."
   },
   {
     "id": 1018,
@@ -303,7 +303,7 @@
       "Tăng tốc độ trao đổi thông tin trong mạng"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.18 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Việc chia nhỏ thông điệp thành các gói tin giúp truyền theo cơ chế đường ống (pipelining) đồng thời qua nhiều chặng trung gian và giảm chi phí truyền lại khi có lỗi, từ đó tăng tốc độ trao đổi thông tin hiệu quả trong mạng. (Lưu ý: nếu xét riêng phân mảnh IP tại router, quá trình này lại làm tăng chi phí xử lý và tiêu đề, nhưng ngân hàng PTIT xét lợi ích truyền gói nhỏ theo đáp án D.)"
   },
   {
     "id": 1019,
@@ -320,7 +320,7 @@
       "Độ tin cậy cao, không xác nhận"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.19 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Truyền dữ liệu hướng liên kết (Connection-Oriented, như TCP) thiết lập phiên kết nối trước khi truyền, áp dụng cơ chế báo nhận (ACK), kiểm soát lỗi và kiểm soát luồng nên mang lại độ tin cậy cao và đảm bảo chất lượng dịch vụ."
   },
   {
     "id": 1020,
@@ -337,7 +337,7 @@
       "Các dịch vụ mạng"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.20 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Hình trạng mạng (Topology — như Bus, Star, Ring, Mesh) chính là cấu trúc vật lý mô tả cách bố trí và kết nối giữa các nút mạng với nhau. Giao thức quy định quy tắc truyền thông, còn phương tiện truyền là môi trường vật lý mang tín hiệu."
   },
   {
     "id": 1021,
@@ -354,7 +354,7 @@
       "Mạng của các mạng con kết nối lại với nhau"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.21 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Internet là mạng máy tính toàn cầu kết nối hàng triệu mạng con và thiết bị lại với nhau dựa trên bộ giao thức truyền thông chuẩn thống nhất TCP/IP. Đáp án A nêu đầy đủ cả phạm vi toàn cầu lẫn nền tảng giao thức TCP/IP."
   },
   {
     "id": 1022,
@@ -371,7 +371,7 @@
       "Các thiết bị kết nối mạng"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.22 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Trong topo hình Bus, tất cả các trạm đều gắn vào một cáp trục duy nhất (đường truyền chung) và truy nhập ngẫu nhiên vào đường truyền này (ví dụ theo cơ chế CSMA/CD trong Ethernet cổ điển)."
   },
   {
     "id": 1023,
@@ -388,7 +388,7 @@
       "Chỉ ảnh hướng đến một phần của hệ thống"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.23 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Do mỗi trạm trong mạng LAN hình sao (Star) kết nối bằng một dây cáp độc lập tới thiết bị trung tâm (Hub/Switch), nên khi một trạm hoặc nhánh cáp của nó gặp sự cố thì chỉ ảnh hưởng đến riêng trạm đó, không làm gián đoạn các trạm còn lại (trừ trường hợp hỏng thiết bị trung tâm)."
   },
   {
     "id": 1024,
@@ -405,7 +405,7 @@
       "Các câu trên đều sai"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.24 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Trong mạng hình sao (Star), các trạm được cách ly độc lập qua thiết bị trung tâm, nên khi một trạm ngưng hoạt động, toàn bộ các trạm còn lại vẫn hoạt động bình thường."
   },
   {
     "id": 1025,
@@ -422,7 +422,7 @@
       "Hierarchical (dạng phân cấp)"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.25 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Mạng dạng lưới đầy đủ (Full Mesh) kết nối trực tiếp mọi cặp thiết bị với nhau bằng một đường truyền vật lý riêng (với n nút cần n(n-1)/2 đường nối), mang lại độ dự phòng và khả năng chịu lỗi cao nhất."
   },
   {
     "id": 1026,
@@ -439,7 +439,7 @@
       "Cả 3 loại trên"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.26 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Theo nguyên tắc chuẩn Ethernet truyền thống, để nối trực tiếp 2 thiết bị cùng loại (như 2 PC với nhau) phải dùng cáp UTP chéo (crossover — một đầu T568A, một đầu T568B) để chân phát (TX) của máy này nối sang chân thu (RX) của máy kia. Cáp thẳng dùng nối thiết bị khác loại (PC–Switch), còn cáp cuộn dùng cho cổng console."
   },
   {
     "id": 1027,
@@ -456,7 +456,7 @@
       "178 chuyển sang nhị phân sẽ có giá trị là : 10110010"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.27 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Kiểm tra từng phép đổi sang nhị phân 8 bit: 163 = 128 + 32 + 2 + 1 = 10100011 (đúng); 125 = 64 + 32 + 16 + 8 + 4 + 1 = 01111101 (đúng); 178 = 128 + 32 + 16 + 2 = 10110010 (đúng). Riêng 111 = 64 + 32 + 8 + 4 + 2 + 1 = 01101111 (còn 01110011 bằng 115), nên B không đúng."
   },
   {
     "id": 1028,
@@ -473,7 +473,7 @@
       "LAN"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.28 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "LAN (Local Area Network — mạng cục bộ) là loại mạng có phạm vi địa lý nhỏ, giới hạn trong một phòng, tòa cao ốc, công sở hay khuôn viên trường học. MAN phủ cấp đô thị, WAN phủ diện rộng và GAN phủ toàn cầu."
   },
   {
     "id": 1029,
@@ -490,7 +490,7 @@
       "25 mét"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.29 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Kiến trúc Fast Ethernet 100Base-TX (IEEE 802.3u) truyền ở tốc độ 100 Mbps trên cáp xoắn đôi UTP (Cat5 trở lên) có chiều dài tối đa cho một phân đoạn cáp là 100 mét để đảm bảo giới hạn suy hao tín hiệu và thời gian phát hiện đụng độ."
   },
   {
     "id": 1030,
@@ -507,7 +507,7 @@
       "LAN"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.30 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Xét giữa các loại mạng phân theo phạm vi địa lý, mạng diện rộng WAN truyền dữ liệu qua khoảng cách địa lý rất xa và nhiều chặng/môi trường truyền dẫn khác nhau nên chịu suy hao, nhiễu cao nhất, kéo theo tỷ lệ lỗi đường truyền (BER) cao nhất so với LAN và MAN."
   },
   {
     "id": 1031,
@@ -524,7 +524,7 @@
       "400"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.31 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Theo chuẩn Ethernet (TIA/EIA-568 và IEEE 802.3), chiều dài tối đa cho phép của một đoạn cáp xoắn đôi UTP (Cat5, Cat5e, Cat6) là 100 mét; vượt ngưỡng này tín hiệu bị suy hao mạnh gây mất gói và lỗi truyền."
   },
   {
     "id": 1032,
@@ -541,7 +541,7 @@
       "Kiểm thử dữ liệu"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.32 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Để truyền dữ liệu từ hệ thống máy tính này sang hệ thống máy tính khác qua mạng, dữ liệu bắt buộc phải trải qua quá trình đóng gói dữ liệu (encapsulation) qua các tầng giao thức tại bên gửi (và mở gói tại bên nhận)."
   },
   {
     "id": 1033,
@@ -558,7 +558,7 @@
       "Cáp UTP chéo"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.33 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Theo nguyên tắc kết nối Ethernet cơ bản, hai máy tính là hai thiết bị cùng loại nên cần dùng cáp UTP chéo (crossover) để đảo cặp chân phát (TX) và nhận (RX) giữa hai card mạng khi nối trực tiếp."
   },
   {
     "id": 1034,
@@ -575,7 +575,7 @@
       "Các thiết bị mang tải"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.34 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Các quy tắc chuẩn (về cú pháp, ngữ nghĩa và định thời) điều quản quá trình truyền thông giữa các máy tính và thiết bị mạng được gọi là các giao thức (Protocol)."
   },
   {
     "id": 1035,
@@ -592,7 +592,7 @@
       "Chúng có phần cứng giống nhau"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.35 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Mục tiêu ra đời của mô hình tham chiếu OSI (Open Systems Interconnection) là chuẩn hóa giao tiếp phân tầng để các hệ thống máy tính khác nhau về phần cứng và hệ điều hành vẫn có thể truyền thông với nhau. (Lưu ý: trong thực tế Internet, việc cùng dùng bộ giao thức TCP/IP cũng cho phép hai máy khác loại giao tiếp, nhưng ngân hàng PTIT chọn B theo chuẩn lý thuyết OSI.)"
   },
   {
     "id": 1036,
@@ -609,7 +609,7 @@
       "Tất cả đều đúng"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.36 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Hai máy tính có thể kết nối mạng với nhau bằng cách nối cáp chéo trực tiếp hoặc kết nối gián tiếp thông qua thiết bị tập trung như Hub hay Switch (dùng cáp thẳng). Do đó cả 3 phương án đều đúng."
   },
   {
     "id": 1037,
@@ -626,7 +626,7 @@
       "1111101"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.37 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Đổi 125 sang nhị phân bằng cách phân tích theo lũy thừa của 2: 125 = 64 + 32 + 16 + 8 + 4 + 1 = 0×128 + 1×64 + 1×32 + 1×16 + 1×8 + 1×4 + 0×2 + 1×1 = 01111101 (biểu diễn đủ 8 bit / 1 octet chuẩn trong mạng máy tính; đáp án D chỉ có 7 bit)."
   },
   {
     "id": 1038,
@@ -643,7 +643,7 @@
       "10101010"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.38 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Phân tích 164 theo tổng các lũy thừa của 2: 164 = 128 + 32 + 4 = 2^7 + 2^5 + 2^2, tương ứng chuỗi nhị phân 8 bit là 10100100. Các đáp án còn lại lần lượt bằng 146 (B), 196 (C) và 170 (D)."
   },
   {
     "id": 1039,
@@ -660,7 +660,7 @@
       "Router"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.39 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Hub và Repeater là các thiết bị hoạt động ở tầng Vật lý (tầng 1 mô hình OSI), chỉ làm nhiệm vụ khuếch đại và phát lại tín hiệu/chuỗi bit. Switch hoạt động ở tầng Liên kết dữ liệu (tầng 2), Card mạng ở tầng 1–2, còn Router ở tầng Mạng (tầng 3)."
   },
   {
     "id": 1040,
@@ -677,7 +677,7 @@
       "Không cái gì đúng"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.40 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Trong mạng máy tính, môi trường truyền dẫn thông thường và phổ biến nhất là các loại cáp hữu tuyến như UTP, STP, cáp điện thoại và cáp quang. (Lưu ý: sóng hồng ngoại cũng là một môi trường truyền không dây tầm ngắn nên ý C có thể xét rộng hơn, nhưng ngân hàng PTIT chọn đáp án A theo nghĩa môi trường thông dụng nhất.)"
   },
   {
     "id": 1041,
@@ -694,7 +694,7 @@
       "Tất cả đều đúng"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.41 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Một hệ thống mạng máy tính hoàn chỉnh bao gồm các máy tính và thiết bị kết nối (hub, switch), giao diện mạng và phương tiện truyền dẫn (network adapter, cable), cùng các giao thức truyền thông (protocol). Vì vậy chọn \"Tất cả đều đúng\"."
   },
   {
     "id": 1042,
@@ -711,7 +711,7 @@
       "Các gói tin có độ dài cố định"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.42 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "(Lưu ý: Ngân hàng PTIT đánh dấu đáp án D, nhưng theo chuẩn lý thuyết Mạng Máy Tính thì đáp án chính xác phải là C — \"Các tế bào có độ dài cố định\".) Cụ thể, điểm phân biệt cốt lõi giữa tế bào (cell, ví dụ ATM cell cố định đúng 53 byte) và gói tin (packet) là tế bào có độ dài cố định, còn gói tin có độ dài thay đổi linh hoạt."
   },
   {
     "id": 1043,
@@ -728,7 +728,7 @@
       "A và B đúng"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.43 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Protocol (giao thức) là tập hợp các quy tắc cho phép các máy tính hiểu và giao tiếp được với nhau, đồng thời là thành phần không thể thiếu trong mọi hệ thống mạng. Do đó cả A và B đều đúng."
   },
   {
     "id": 1044,
@@ -745,7 +745,7 @@
       "Repeater"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.44 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Thiết bị đặt tại trung tâm của mạng hình sao (Star) để kết nối tập trung các máy trạm là Switch, Hub hoặc Bridge nhiều cổng. Netcard (card mạng) nằm trên từng máy trạm, Port là cổng vật lý, còn Repeater chỉ khuếch đại nối tiếp giữa hai đoạn cáp."
   },
   {
     "id": 1045,
@@ -762,7 +762,7 @@
       "Có thể sử dụng riêng hoặc phối hợp cả A, B và C"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.45 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Một mạng cục bộ LAN có thể triển khai theo từng kiến trúc cơ bản như Ring (vòng), Bus (đường trục), Star (hình sao) hoặc kết hợp lai ghép (Hybrid như Star-Bus, Star-Ring) tùy quy mô và yêu cầu vận hành."
   },
   {
     "id": 1046,
@@ -779,7 +779,7 @@
       "EC"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.46 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Chia chuỗi nhị phân 8 bit 11101101 thành 2 nhóm 4 bit: nhóm cao 1110 = 8 + 4 + 2 = 14 (ký hiệu E trong hệ cơ số 16) và nhóm thấp 1101 = 8 + 4 + 1 = 13 (ký hiệu D). Ghép lại ta được giá trị thập lục phân là ED."
   },
   {
     "id": 1047,
@@ -796,7 +796,7 @@
       "Các nút mạng sử dụng chung một đường cáp"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.47 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Mạng hình sao (Star) có đặc trưng là tồn tại một nút trung tâm (Hub/Switch) và tất cả các nút mạng khác đều kết nối trực tiếp đến nút trung tâm đó. Đáp án B mô tả mạng Mesh, còn D mô tả mạng Bus."
   },
   {
     "id": 1048,
@@ -813,7 +813,7 @@
       "Cáp quang"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.48 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Cáp xoắn đôi không bọc chống nhiễu UTP (đặc biệt dòng Cat5/Cat5e trở lên) là loại cáp mạng phổ biến nhất nhờ chi phí thấp, dễ thi công lắp đặt và đáp ứng tốt tốc độ mạng LAN (100 Mbps đến Gigabit Ethernet)."
   },
   {
     "id": 1049,
@@ -830,7 +830,7 @@
       "Tất cả các câu trên"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.49 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Các giao thức TCP/IP (chuẩn phổ biến hiện nay), NetBIOS (mạng Windows cục bộ) và IPX (mạng Novell NetWare) đều được sử dụng để truyền thông trong mạng cục bộ LAN. Vì vậy chọn \"Tất cả các câu trên\"."
   },
   {
     "id": 1050,
@@ -847,7 +847,7 @@
       "Cả B và C đều đúng"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.50 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "(Lưu ý: Ngân hàng PTIT đánh dấu đáp án A — Frame Relay, nhưng theo chuẩn lý thuyết Mạng Máy Tính thì đáp án chính xác phải là D — \"Cả B và C đều đúng\".) Cụ thể, cả FDDI (Fiber Distributed Data Interface) và SONET (Synchronous Optical Networking) đều là các chuẩn/giao thức xây dựng riêng cho cáp sợi quang, trong khi Frame Relay là giao thức chuyển mạch gói WAN ở tầng Liên kết dữ liệu không gắn riêng với cáp quang."
   },
   {
     "id": 1051,
@@ -864,7 +864,7 @@
       "FDM và TDM"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.51 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Các chuẩn của Internet do tổ chức IETF (Internet Engineering Task Force) nghiên cứu, xây dựng và phát hành dưới dạng các tài liệu RFC (Request for Comments). TCP/UDP là giao thức tầng giao vận, ACK/NAK là tín hiệu báo nhận, còn FDM/TDM là kỹ thuật ghép kênh."
   },
   {
     "id": 1052,
@@ -881,7 +881,7 @@
       "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.52 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Theo định nghĩa truyền dẫn tín hiệu, dải thông / băng thông (bandwidth, đơn vị Hz) là độ đo phạm vi tần số (hiệu giữa tần số cao nhất và thấp nhất) mà đường truyền có thể đáp ứng. Các phương án A, C, D lần lượt là thông lượng, độ suy hao và độ nhiễu điện từ."
   },
   {
     "id": 1053,
@@ -898,7 +898,7 @@
       "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.53 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Thông lượng (throughput, đơn vị bps) là tốc độ truyền dữ liệu thực tế đạt được trên đường truyền (số bit truyền thành công trên mỗi đơn vị thời gian). Các phương án B, C, D lần lượt định nghĩa dải thông, độ suy hao và nhiễu điện từ."
   },
   {
     "id": 1054,
@@ -915,7 +915,7 @@
       "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.54 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Độ suy hao (attenuation, thường đo bằng dB) là độ đo sự yếu đi của cường độ/biên độ tín hiệu khi lan truyền trên đường truyền theo khoảng cách, quyết định chiều dài tối đa cho phép của từng loại cáp."
   },
   {
     "id": 1055,
@@ -932,7 +932,7 @@
       "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.55 (Phần 1: Các Khái Niệm Cơ Bản)."
+    "explanation": "Độ nhiễu điện từ (EMI — Electromagnetic Interference) là độ đo mức độ ảnh hưởng của tiếng ồn điện từ từ môi trường bên ngoài (dây điện lực, thiết bị điện, sóng vô tuyến...) làm sai lệch tín hiệu trên đường truyền."
   },
   {
     "id": 1056,
@@ -949,7 +949,7 @@
       "Nhiều kênh truyền thông cùng phân chia giải thông của đường truyền"
     ],
     "correct": 0,
-    "explanation": "Truyền dẫn dải cơ sở (Baseband) sử dụng toàn bộ băng thông của đường truyền cho một kênh tín hiệu số duy nhất tại một thời điểm."
+    "explanation": "Truyền dẫn theo dải cơ sở (Baseband) sử dụng toàn bộ băng thông đường truyền cho một kênh truyền thông số duy nhất tại một thời điểm (điển hình như Ethernet), khác với dải rộng chia nhiều kênh tần số song song."
   },
   {
     "id": 1057,
@@ -966,6 +966,6 @@
       "Nhiều kênh truyền thông cùng phân chia giải thông của đường truyền"
     ],
     "correct": 3,
-    "explanation": "Truyền dẫn dải rộng (Broadband) chia băng thông đường truyền thành nhiều kênh tần số để truyền đồng thời nhiều tín hiệu (ghép kênh phân chia tần số FDM)."
+    "explanation": "Truyền dẫn theo dải rộng (Broadband) chia dải thông của đường truyền thành nhiều kênh tần số độc lập (ghép kênh phân chia tần số FDM), cho phép nhiều kênh truyền thông cùng truyền đồng thời trên một đường truyền vật lý."
   }
 ]

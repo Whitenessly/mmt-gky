@@ -14,7 +14,7 @@
       "Presentation, Data Link, Network, Transport, Session, Physical, Application"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.58 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Mô hình tham chiếu OSI gồm 7 tầng theo thứ tự từ tầng 1 (thấp nhất) đến tầng 7 (cao nhất): Physical (Vật lý), Data Link (Liên kết dữ liệu), Network (Mạng), Transport (Giao vận), Session (Phiên), Presentation (Trình diễn) và Application (Ứng dụng). Các phương án khác sai tên tầng (System, Transform) hoặc sai thứ tự."
   },
   {
     "id": 1059,
@@ -31,7 +31,7 @@
       "Transport, Internet, Application, Network Access"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.59 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Mô hình TCP/IP chuẩn gồm 4 tầng, sắp xếp từ cao xuống thấp là: Application (Ứng dụng), Transport (Giao vận), Internet (Mạng) và Network Access (Truy nhập mạng). Trong đó tầng Internet nằm ngay dưới tầng Transport và trên tầng Network Access."
   },
   {
     "id": 1060,
@@ -48,7 +48,7 @@
       "Data, Segment, Packet, Frame, Bit"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.60 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Khi dữ liệu được đóng gói (encapsulation) từ trên xuống trong mô hình TCP/IP, đơn vị dữ liệu (PDU) lần lượt biến đổi qua các tầng: Data/Message (Ứng dụng) → Segment (Giao vận/TCP) → Packet/Datagram (Internet/IP) → Frame (Liên kết dữ liệu) → Bit (Vật lý)."
   },
   {
     "id": 1061,
@@ -65,7 +65,7 @@
       "Ứng dụng, Trình diễn, Giao vận, Phiên, Liên kết, Mạng, Vật lý"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.61 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Thứ tự 7 tầng của mô hình OSI từ trên xuống (tầng 7 đến tầng 1) là: Ứng dụng (Application), Trình diễn (Presentation), Phiên (Session), Giao vận (Transport), Mạng (Network), Liên kết dữ liệu (Data Link) và Vật lý (Physical)."
   },
   {
     "id": 1062,
@@ -82,7 +82,7 @@
       "Các phiên truyền thông giữa các thực thể"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.62 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Tầng Trình diễn (Presentation - tầng 6) chịu trách nhiệm biểu diễn và chuyển đổi định dạng dữ liệu giữa ngôn ngữ/cấu trúc của ứng dụng người dùng với khuôn dạng chung truyền trên mạng, đồng thời hỗ trợ nén và mã hóa dữ liệu."
   },
   {
     "id": 1063,
@@ -99,7 +99,7 @@
       "Phân mảnh và đóng gói dữ liệu"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.63 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Tầng Giao vận (Transport - tầng 4, tiêu biểu là TCP) đảm nhiệm kiểm soát lỗi (error control), kiểm soát luồng (flow control) và truyền dữ liệu tin cậy giữa các tiến trình đầu cuối (process-to-process). Lưu ý: truyền gói tin giữa các máy chủ (host-to-host) thuộc chức năng tầng Mạng."
   },
   {
     "id": 1064,
@@ -116,7 +116,7 @@
       "Đóng gói dữ liệu"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.64 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Tầng Mạng (Network - tầng 3) chịu trách nhiệm đánh địa chỉ logic (địa chỉ IP), định tuyến/chọn đường (routing) và chuyển tiếp gói tin (forwarding) từ mạng nguồn đến mạng đích qua các bộ định tuyến (router)."
   },
   {
     "id": 1065,
@@ -133,7 +133,7 @@
       "Vận chuyển thông tin giữa các máy chủ (End to End)"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.65 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Tầng Liên kết dữ liệu (Data Link - tầng 2) nhận gói tin từ tầng Mạng và đóng gói thành các khung dữ liệu (Frame), bổ sung địa chỉ vật lý (MAC) và thực hiện phát hiện lỗi trên liên kết vật lý giữa hai nút kề nhau."
   },
   {
     "id": 1066,
@@ -150,7 +150,7 @@
       "Phân mảnh và đóng gói dữ liệu"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.66 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Tầng Vật lý (Physical - tầng 1) định nghĩa các đặc tính cơ, điện, quang và thủ tục để truyền/nhận dòng bit thô (0 và 1) dưới dạng tín hiệu qua các môi trường truyền dẫn vật lý (cáp đồng, cáp quang, sóng vô tuyến)."
   },
   {
     "id": 1067,
@@ -167,7 +167,7 @@
       "Vật lý"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.67 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Tín hiệu điện/tương tự truyền trên đường dây điện thoại là biểu diễn vật lý của dòng bit trên môi trường truyền dẫn, do đó thuộc phạm vi xử lý của tầng Vật lý (Physical Layer - tầng 1 trong mô hình OSI)."
   },
   {
     "id": 1068,
@@ -184,7 +184,7 @@
       "Mạng"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.68 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Trong mô hình OSI, tầng Trình diễn (Presentation - tầng 6) quy định định dạng biểu diễn, mã hóa và nén dữ liệu để hai hệ thống đầu cuối hiểu được nhau; vì vậy các định dạng tệp như ảnh JPG, GIF hay mã ký tự ASCII nằm ở tầng này."
   },
   {
     "id": 1069,
@@ -201,7 +201,7 @@
       "3 tầng."
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.69 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Mô hình tham chiếu OSI (Open Systems Interconnection) do ISO chuẩn hóa chia hoạt động truyền thông mạng thành 7 tầng độc lập: Vật lý, Liên kết dữ liệu, Mạng, Giao vận, Phiên, Trình diễn và Ứng dụng."
   },
   {
     "id": 1070,
@@ -218,7 +218,7 @@
       "Vật lý, Liên kết dữ liệu, Mạng, TCP, IP, Phiên và Ứng dụng."
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.70 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Thứ tự 7 tầng của mô hình OSI từ dưới lên (tầng 1 đến tầng 7) là: Vật lý → Liên kết dữ liệu → Mạng → Giao vận → Phiên → Trình diễn → Ứng dụng. TCP và IP là tên giao thức, không phải tên tầng OSI."
   },
   {
     "id": 1071,
@@ -235,7 +235,7 @@
       "Tầng vận chuyển"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.71 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Tầng Ứng dụng (Application - tầng 7) là tầng gần người dùng cuối nhất, cung cấp giao diện và các dịch vụ mạng (như HTTP, FTP, SMTP, DNS) giúp ứng dụng người dùng tương tác trực tiếp với môi trường truyền thông OSI."
   },
   {
     "id": 1072,
@@ -252,7 +252,7 @@
       "Tầng vật lý"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.72 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Theo đáp án ngân hàng câu hỏi PTIT, phương án được chọn là Tầng mạng. (Lưu ý chuẩn lý thuyết OSI: việc thiết lập, duy trì, đồng bộ hóa và hủy bỏ các phiên/giao dịch giữa các thực thể đầu cuối thực chất là chức năng của Tầng phiên - Session Layer, còn Tầng mạng phụ trách đánh địa chỉ IP và chọn đường)."
   },
   {
     "id": 1073,
@@ -269,7 +269,7 @@
       "Tầng phiên"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.73 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Tầng Giao vận (Transport - tầng 4) cung cấp kênh truyền thông logic giữa các tiến trình ứng dụng (process-to-process) chạy trên các thiết bị đầu cuối khác nhau thông qua cơ chế dồn kênh/phân kênh bằng số hiệu cổng (port)."
   },
   {
     "id": 1074,
@@ -286,7 +286,7 @@
       "Tầng trình diễn"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.74 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Theo đáp án ngân hàng câu hỏi PTIT, phương án được chọn là Tầng mạng. (Lưu ý chuẩn lý thuyết OSI: điều khiển các cuộc liên lạc/hội thoại - dialog control là chức năng đặc trưng của Tầng phiên - Session Layer, trong khi Tầng mạng đảm nhiệm định tuyến và chuyển tiếp gói tin)."
   },
   {
     "id": 1075,
@@ -303,7 +303,7 @@
       "Data link"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.75 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Trong mô hình OSI, tầng Network (tầng Mạng - tầng 3) thực hiện hai chức năng cốt lõi là chọn đường (routing - tìm tuyến đường đi qua mạng) và chuyển tiếp (forwarding - đẩy gói tin từ cổng vào sang cổng ra phù hợp trên router)."
   },
   {
     "id": 1076,
@@ -320,7 +320,7 @@
       "Tầng vật lý"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.76 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Tầng Phiên (Session - tầng 5) trong mô hình OSI chịu trách nhiệm mở, duy trì, đồng bộ hóa (checkpoint) và đóng các cuộc hội thoại (phiên làm việc) giữa các ứng dụng trên hai máy tính giao tiếp với nhau."
   },
   {
     "id": 1077,
@@ -337,7 +337,7 @@
       "Tầng N không có tác động gì lên tầng N+1"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.77 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Theo nguyên tắc phân tầng của mô hình OSI, mỗi tầng N cung cấp các dịch vụ cho tầng N+1 ngay phía trên nó thông qua điểm truy nhập dịch vụ (SAP), đồng thời sử dụng dịch vụ do tầng N-1 bên dưới cung cấp."
   },
   {
     "id": 1078,
@@ -354,7 +354,7 @@
       "Liên kết dữ liệu"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.78 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Trong mô hình mạng Internet (TCP/IP), không có tầng Trình diễn hay tầng Phiên tách biệt như OSI; mọi chức năng biểu diễn và mã hóa ký tự (như chuẩn UNICODE, ASCII) đều được tích hợp và xử lý tại tầng Ứng dụng."
   },
   {
     "id": 1079,
@@ -371,7 +371,7 @@
       "Mạng"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.79 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Theo mô hình 7 tầng OSI, tầng Trình diễn (Presentation - tầng 6) chịu trách nhiệm định dạng, mã hóa và nén dữ liệu; do đó định dạng ảnh nén JPG thuộc về tầng Trình diễn."
   },
   {
     "id": 1080,
@@ -388,7 +388,7 @@
       "Packet"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.80 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Ở ba tầng trên cùng của mô hình OSI (Application, Presentation, Session), đơn vị dữ liệu giao thức (PDU) thường được gọi chung là Data (dữ liệu). Packet là PDU của tầng Mạng và Frame là PDU của tầng Liên kết dữ liệu."
   },
   {
     "id": 1081,
@@ -405,7 +405,7 @@
       "Tất cả đều sai"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.81 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Tầng Presentation (tầng Trình diễn - tầng 6) thực hiện ba chức năng chính: chuyển đổi định dạng dữ liệu, mã hóa/giải mã dữ liệu (encryption) và nén/giải nén dữ liệu (compression) trước khi truyền qua mạng."
   },
   {
     "id": 1082,
@@ -422,7 +422,7 @@
       "Transport"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.82 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Trong mô hình OSI, tầng Presentation (tầng 6) chịu trách nhiệm mã hóa dữ liệu (encryption) nhằm bảo mật thông tin khi truyền qua mạng, bên cạnh nhiệm vụ chuyển đổi khuôn dạng và nén dữ liệu."
   },
   {
     "id": 1083,
@@ -439,7 +439,7 @@
       "Transport"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.83 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Tầng Physical (tầng Vật lý - tầng 1) làm việc trực tiếp với môi trường truyền dẫn để chuyển đổi chuỗi bit nhị phân thành các tín hiệu điện (cáp đồng), tín hiệu ánh sáng (cáp quang) hoặc sóng điện từ (không dây)."
   },
   {
     "id": 1084,
@@ -456,7 +456,7 @@
       "3 tầng."
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.84 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Mô hình TCP/IP kinh điển (theo RFC 1122) chia hoạt động truyền thông thành 4 tầng: Network Access (Truy nhập mạng), Internet (Mạng), Transport (Giao vận) và Application (Ứng dụng)."
   },
   {
     "id": 1085,
@@ -473,7 +473,7 @@
       "Truy nhập mạng, Giao vận, Mạng, Ứng dụng"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.85 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Thứ tự 4 tầng trong mô hình TCP/IP đi từ thấp lên cao là: Truy nhập mạng (Network Access) → Mạng (Internet) → Giao vận (Transport) → Ứng dụng (Application)."
   },
   {
     "id": 1086,
@@ -490,7 +490,7 @@
       "Packet"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.86 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Đơn vị dữ liệu giao thức (PDU) tại tầng Liên kết dữ liệu (Data Link - tầng 2) là Frame (khung dữ liệu), gồm phần tiêu đề chứa địa chỉ MAC, phần dữ liệu tải và phần đuôi kiểm tra lỗi (FCS)."
   },
   {
     "id": 1087,
@@ -507,7 +507,7 @@
       "Datagram"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.87 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Trong mô hình TCP/IP, đơn vị dữ liệu tại tầng Internet (tương ứng tầng Mạng với giao thức IP) được gọi là Datagram (IP datagram, hay còn gọi là gói tin - Packet)."
   },
   {
     "id": 1088,
@@ -524,6 +524,6 @@
       "Vận chuyển thông tin giữa các máy chủ (End to End)"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.88 (Phần 2: Mô Hình OSI và TCP/IP)."
+    "explanation": "Tầng Ứng dụng (Application) nằm ở mức cao nhất, có chức năng cung cấp các giao thức dịch vụ mạng (Web, Email, FTP, DNS...) và phương tiện để người dùng cũng như phần mềm ứng dụng truy nhập vào môi trường mạng."
   }
 ]

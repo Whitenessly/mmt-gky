@@ -4802,7 +4802,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tập hợp"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.1 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Mạng máy tính được thiết kế và cài đặt theo quan điểm cấu trúc đa tầng (như mô hình OSI 7 tầng hay TCP/IP) để chia nhỏ bài toán truyền thông phức tạp thành các tầng độc lập, dễ chuẩn hóa, cài đặt và nâng cấp. Mỗi tầng cung cấp dịch vụ cho tầng trên và sử dụng dịch vụ của tầng dưới."
       },
       {
         "id": 1002,
@@ -4819,7 +4819,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả đều đúng"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.2 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Mạng máy tính mang lại đồng thời các lợi ích: chia sẻ tài nguyên phần cứng/phần mềm và dữ liệu, quản lý tập trung thuận tiện, cũng như tận dụng năng lực xử lý của nhiều máy tính nhàn rỗi để thực hiện tác vụ lớn (tính toán phân tán). Vì vậy chọn \"Tất cả đều đúng\"."
       },
       {
         "id": 1003,
@@ -4836,7 +4836,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Hz"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.3 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Đơn vị cơ bản đo tốc độ truyền dữ liệu là bps (bit per second — số bit truyền được trong một giây). Bit và Byte là đơn vị đo dung lượng dữ liệu, còn Hz là đơn vị đo tần số tín hiệu."
       },
       {
         "id": 1004,
@@ -4853,7 +4853,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Lọc dữ liệu"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.4 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Khi dữ liệu di chuyển từ hệ thống gửi sang hệ thống nhận theo kiến trúc phân tầng, nó phải trải qua quá trình đóng gói (encapsulation) — bổ sung tiêu đề (header) và đôi khi phần đuôi (trailer) qua từng tầng để tạo segment, packet, frame trước khi truyền lên đường truyền vật lý."
       },
       {
         "id": 1005,
@@ -4870,7 +4870,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Bộ định tuyến Mẫu 2"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.5 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Theo đáp án ngân hàng PTIT, chọn \"Bộ định tuyến\" (Router) vì thiết bị này kết nối các mạng khác nhau (có thể khác chuẩn tầng liên kết dữ liệu như Ethernet và WAN/PPP) và chuyển tiếp gói tin ở tầng Mạng. (Lưu ý: theo chuẩn lý thuyết OSI, thiết bị chuyên kết nối các mạng dùng bộ giao thức hoàn toàn khác nhau ở nhiều tầng là Gateway — Cổng giao tiếp.)"
       },
       {
         "id": 1006,
@@ -4887,7 +4887,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Không có khả năng thay đổi khi đã lắp đặt"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.6 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Nhược điểm chính của topo hình sao (Star) là cần nhiều dây cáp vì mỗi nút mạng phải kéo một đường cáp riêng nối trực tiếp về thiết bị trung tâm (Hub/Switch). Ngược lại, mạng hình sao dễ cài đặt, dễ mở rộng và lỗi cáp ở một nhánh không ảnh hưởng tới các nút mạng khác."
       },
       {
         "id": 1007,
@@ -4904,7 +4904,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Mỗi nút mạng kết nối với 2 nút mạng còn lại"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.7 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Đặc điểm của mạng dạng Bus là tất cả các nút mạng cùng kết nối vào một đường truyền vật lý chung (cáp trục chính). Các phương án còn lại mô tả lần lượt mạng hình sao Star (A), mạng lưới Mesh (C) và mạng vòng Ring (D)."
       },
       {
         "id": 1008,
@@ -4921,7 +4921,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Đường truyền logic"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.8 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Trong chuyển mạch kênh (Circuit Switching), trước khi trao đổi dữ liệu, hệ thống thiết lập một đường truyền vật lý (kênh dành riêng với băng thông cố định) giữa hai thực thể và duy trì suốt phiên truyền. Kết nối ảo/đường truyền logic là đặc trưng của chuyển mạch gói hướng liên kết."
       },
       {
         "id": 1009,
@@ -4938,7 +4938,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Điều khiển lưu lượng và đồng bộ hoá"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.9 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Để liên kết các mạng LAN, MAN, WAN độc lập thành liên mạng (internetwork), cần sử dụng các thiết bị tầng Mạng (Router) có chức năng định tuyến (routing) nhằm tìm đường đi và chuyển tiếp gói tin giữa các mạng khác nhau dựa trên địa chỉ logic."
       },
       {
         "id": 1010,
@@ -4955,7 +4955,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "ST"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.10 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Cáp xoắn đôi UTP Cat5e (8 lõi) sử dụng chuẩn đầu nối RJ-45 (8 chân) trong mạng Ethernet. Đầu nối BNC dùng cho cáp đồng trục, còn ST dùng cho cáp sợi quang."
       },
       {
         "id": 1011,
@@ -4972,7 +4972,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "8"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.11 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Cáp xoắn đôi UTP Cat 5 gồm 4 đôi dây đồng xoắn vào nhau (tổng cộng 8 sợi dây theo chuẩn màu T568A/T568B), giúp giảm nhiễu xuyên âm (crosstalk) và nhiễu điện từ bên ngoài."
       },
       {
         "id": 1012,
@@ -4989,7 +4989,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Câu A và B đều sai"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.12 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Kiến trúc Client/Server phân cấp rõ vai trò yêu cầu (Client) và đáp ứng (Server): Server luôn hoạt động với IP cố định (thường gom thành cụm server để chia tải), còn Client kết nối không liên tục, có thể dùng IP động và thường không giao tiếp trực tiếp với nhau. Vì cả A và B đều đúng nên chọn C."
       },
       {
         "id": 1013,
@@ -5006,7 +5006,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Các node trung gian: tiếp nhận, lưu trữ tạm thời và gửi tiếp thông tin"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.13 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Mạng cấu trúc điểm–điểm (Point-to-Point) còn được gọi là mạng lưu và chuyển tiếp (Store-and-Forward), trong đó gói tin đi từ nguồn tới đích qua các nút trung gian lưu tạm rồi chuyển tiếp. (Lưu ý: các ý B và D cũng nêu đặc điểm liên quan của mạng điểm–điểm, nhưng ngân hàng PTIT chọn C làm đặc trưng đại diện.)"
       },
       {
         "id": 1014,
@@ -5023,7 +5023,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tốc độ trao đổi thông tin thấp"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.14 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Nhược điểm của mạng điểm–điểm là các đường truyền nối riêng từng cặp nút dễ gây lãng phí khi lưu lượng không đều, khiến hiệu suất sử dụng đường truyền thấp và chiếm dụng nhiều tài nguyên kết nối. Phương án A (đụng độ thấp) là ưu điểm chứ không phải nhược điểm."
       },
       {
         "id": 1015,
@@ -5040,7 +5040,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Khả năng đụng độ thông tin (collision) thấp"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.15 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Đặc trưng cốt lõi của mạng quảng bá (Broadcast) là tất cả các nút cùng truy nhập và chia sẻ chung một đường truyền vật lý; thông tin do một nút gửi sẽ lan truyền tới mọi nút khác trên đường truyền đó. Các đáp án B, C, D là đặc điểm của mạng điểm–điểm."
       },
       {
         "id": 1016,
@@ -5057,7 +5057,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Thiết lập liên kết và giải phóng liên kết giữa 2 thực thể"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.16 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Quá trình truyền thông trong mạng chuyển mạch kênh (Circuit Switching) diễn ra theo đúng 3 bước tuần tự: thiết lập liên kết vật lý dành riêng giữa 2 thực thể, truyền dữ liệu trên kênh đó, và giải phóng liên kết khi hoàn tất."
       },
       {
         "id": 1017,
@@ -5074,7 +5074,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Gói tin lưu chuyển trên các kết nối logic hướng đích và trên một đường có thể có nhiều gói tin cùng lưu chuyển"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.17 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Trong mạng chuyển mạch gói (Packet Switching), dữ liệu được chia thành các gói tin nhỏ truyền theo các kết nối logic hướng đích và nhiều gói tin từ các luồng khác nhau có thể cùng lưu chuyển xen kẽ trên một đường truyền vật lý (ghép kênh thống kê), giúp tối ưu băng thông."
       },
       {
         "id": 1018,
@@ -5091,7 +5091,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tăng tốc độ trao đổi thông tin trong mạng"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.18 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Việc chia nhỏ thông điệp thành các gói tin giúp truyền theo cơ chế đường ống (pipelining) đồng thời qua nhiều chặng trung gian và giảm chi phí truyền lại khi có lỗi, từ đó tăng tốc độ trao đổi thông tin hiệu quả trong mạng. (Lưu ý: nếu xét riêng phân mảnh IP tại router, quá trình này lại làm tăng chi phí xử lý và tiêu đề, nhưng ngân hàng PTIT xét lợi ích truyền gói nhỏ theo đáp án D.)"
       },
       {
         "id": 1019,
@@ -5108,7 +5108,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Độ tin cậy cao, không xác nhận"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.19 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Truyền dữ liệu hướng liên kết (Connection-Oriented, như TCP) thiết lập phiên kết nối trước khi truyền, áp dụng cơ chế báo nhận (ACK), kiểm soát lỗi và kiểm soát luồng nên mang lại độ tin cậy cao và đảm bảo chất lượng dịch vụ."
       },
       {
         "id": 1020,
@@ -5125,7 +5125,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Các dịch vụ mạng"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.20 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Hình trạng mạng (Topology — như Bus, Star, Ring, Mesh) chính là cấu trúc vật lý mô tả cách bố trí và kết nối giữa các nút mạng với nhau. Giao thức quy định quy tắc truyền thông, còn phương tiện truyền là môi trường vật lý mang tín hiệu."
       },
       {
         "id": 1021,
@@ -5142,7 +5142,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Mạng của các mạng con kết nối lại với nhau"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.21 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Internet là mạng máy tính toàn cầu kết nối hàng triệu mạng con và thiết bị lại với nhau dựa trên bộ giao thức truyền thông chuẩn thống nhất TCP/IP. Đáp án A nêu đầy đủ cả phạm vi toàn cầu lẫn nền tảng giao thức TCP/IP."
       },
       {
         "id": 1022,
@@ -5159,7 +5159,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Các thiết bị kết nối mạng"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.22 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Trong topo hình Bus, tất cả các trạm đều gắn vào một cáp trục duy nhất (đường truyền chung) và truy nhập ngẫu nhiên vào đường truyền này (ví dụ theo cơ chế CSMA/CD trong Ethernet cổ điển)."
       },
       {
         "id": 1023,
@@ -5176,7 +5176,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Chỉ ảnh hướng đến một phần của hệ thống"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.23 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Do mỗi trạm trong mạng LAN hình sao (Star) kết nối bằng một dây cáp độc lập tới thiết bị trung tâm (Hub/Switch), nên khi một trạm hoặc nhánh cáp của nó gặp sự cố thì chỉ ảnh hưởng đến riêng trạm đó, không làm gián đoạn các trạm còn lại (trừ trường hợp hỏng thiết bị trung tâm)."
       },
       {
         "id": 1024,
@@ -5193,7 +5193,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Các câu trên đều sai"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.24 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Trong mạng hình sao (Star), các trạm được cách ly độc lập qua thiết bị trung tâm, nên khi một trạm ngưng hoạt động, toàn bộ các trạm còn lại vẫn hoạt động bình thường."
       },
       {
         "id": 1025,
@@ -5210,7 +5210,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Hierarchical (dạng phân cấp)"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.25 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Mạng dạng lưới đầy đủ (Full Mesh) kết nối trực tiếp mọi cặp thiết bị với nhau bằng một đường truyền vật lý riêng (với n nút cần n(n-1)/2 đường nối), mang lại độ dự phòng và khả năng chịu lỗi cao nhất."
       },
       {
         "id": 1026,
@@ -5227,7 +5227,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Cả 3 loại trên"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.26 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Theo nguyên tắc chuẩn Ethernet truyền thống, để nối trực tiếp 2 thiết bị cùng loại (như 2 PC với nhau) phải dùng cáp UTP chéo (crossover — một đầu T568A, một đầu T568B) để chân phát (TX) của máy này nối sang chân thu (RX) của máy kia. Cáp thẳng dùng nối thiết bị khác loại (PC–Switch), còn cáp cuộn dùng cho cổng console."
       },
       {
         "id": 1027,
@@ -5244,7 +5244,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "178 chuyển sang nhị phân sẽ có giá trị là : 10110010"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.27 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Kiểm tra từng phép đổi sang nhị phân 8 bit: 163 = 128 + 32 + 2 + 1 = 10100011 (đúng); 125 = 64 + 32 + 16 + 8 + 4 + 1 = 01111101 (đúng); 178 = 128 + 32 + 16 + 2 = 10110010 (đúng). Riêng 111 = 64 + 32 + 8 + 4 + 2 + 1 = 01101111 (còn 01110011 bằng 115), nên B không đúng."
       },
       {
         "id": 1028,
@@ -5261,7 +5261,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "LAN"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.28 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "LAN (Local Area Network — mạng cục bộ) là loại mạng có phạm vi địa lý nhỏ, giới hạn trong một phòng, tòa cao ốc, công sở hay khuôn viên trường học. MAN phủ cấp đô thị, WAN phủ diện rộng và GAN phủ toàn cầu."
       },
       {
         "id": 1029,
@@ -5278,7 +5278,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "25 mét"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.29 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Kiến trúc Fast Ethernet 100Base-TX (IEEE 802.3u) truyền ở tốc độ 100 Mbps trên cáp xoắn đôi UTP (Cat5 trở lên) có chiều dài tối đa cho một phân đoạn cáp là 100 mét để đảm bảo giới hạn suy hao tín hiệu và thời gian phát hiện đụng độ."
       },
       {
         "id": 1030,
@@ -5295,7 +5295,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "LAN"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.30 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Xét giữa các loại mạng phân theo phạm vi địa lý, mạng diện rộng WAN truyền dữ liệu qua khoảng cách địa lý rất xa và nhiều chặng/môi trường truyền dẫn khác nhau nên chịu suy hao, nhiễu cao nhất, kéo theo tỷ lệ lỗi đường truyền (BER) cao nhất so với LAN và MAN."
       },
       {
         "id": 1031,
@@ -5312,7 +5312,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "400"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.31 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Theo chuẩn Ethernet (TIA/EIA-568 và IEEE 802.3), chiều dài tối đa cho phép của một đoạn cáp xoắn đôi UTP (Cat5, Cat5e, Cat6) là 100 mét; vượt ngưỡng này tín hiệu bị suy hao mạnh gây mất gói và lỗi truyền."
       },
       {
         "id": 1032,
@@ -5329,7 +5329,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Kiểm thử dữ liệu"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.32 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Để truyền dữ liệu từ hệ thống máy tính này sang hệ thống máy tính khác qua mạng, dữ liệu bắt buộc phải trải qua quá trình đóng gói dữ liệu (encapsulation) qua các tầng giao thức tại bên gửi (và mở gói tại bên nhận)."
       },
       {
         "id": 1033,
@@ -5346,7 +5346,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Cáp UTP chéo"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.33 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Theo nguyên tắc kết nối Ethernet cơ bản, hai máy tính là hai thiết bị cùng loại nên cần dùng cáp UTP chéo (crossover) để đảo cặp chân phát (TX) và nhận (RX) giữa hai card mạng khi nối trực tiếp."
       },
       {
         "id": 1034,
@@ -5363,7 +5363,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Các thiết bị mang tải"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.34 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Các quy tắc chuẩn (về cú pháp, ngữ nghĩa và định thời) điều quản quá trình truyền thông giữa các máy tính và thiết bị mạng được gọi là các giao thức (Protocol)."
       },
       {
         "id": 1035,
@@ -5380,7 +5380,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Chúng có phần cứng giống nhau"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.35 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Mục tiêu ra đời của mô hình tham chiếu OSI (Open Systems Interconnection) là chuẩn hóa giao tiếp phân tầng để các hệ thống máy tính khác nhau về phần cứng và hệ điều hành vẫn có thể truyền thông với nhau. (Lưu ý: trong thực tế Internet, việc cùng dùng bộ giao thức TCP/IP cũng cho phép hai máy khác loại giao tiếp, nhưng ngân hàng PTIT chọn B theo chuẩn lý thuyết OSI.)"
       },
       {
         "id": 1036,
@@ -5397,7 +5397,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả đều đúng"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.36 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Hai máy tính có thể kết nối mạng với nhau bằng cách nối cáp chéo trực tiếp hoặc kết nối gián tiếp thông qua thiết bị tập trung như Hub hay Switch (dùng cáp thẳng). Do đó cả 3 phương án đều đúng."
       },
       {
         "id": 1037,
@@ -5414,7 +5414,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "1111101"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.37 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Đổi 125 sang nhị phân bằng cách phân tích theo lũy thừa của 2: 125 = 64 + 32 + 16 + 8 + 4 + 1 = 0×128 + 1×64 + 1×32 + 1×16 + 1×8 + 1×4 + 0×2 + 1×1 = 01111101 (biểu diễn đủ 8 bit / 1 octet chuẩn trong mạng máy tính; đáp án D chỉ có 7 bit)."
       },
       {
         "id": 1038,
@@ -5431,7 +5431,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "10101010"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.38 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Phân tích 164 theo tổng các lũy thừa của 2: 164 = 128 + 32 + 4 = 2^7 + 2^5 + 2^2, tương ứng chuỗi nhị phân 8 bit là 10100100. Các đáp án còn lại lần lượt bằng 146 (B), 196 (C) và 170 (D)."
       },
       {
         "id": 1039,
@@ -5448,7 +5448,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Router"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.39 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Hub và Repeater là các thiết bị hoạt động ở tầng Vật lý (tầng 1 mô hình OSI), chỉ làm nhiệm vụ khuếch đại và phát lại tín hiệu/chuỗi bit. Switch hoạt động ở tầng Liên kết dữ liệu (tầng 2), Card mạng ở tầng 1–2, còn Router ở tầng Mạng (tầng 3)."
       },
       {
         "id": 1040,
@@ -5465,7 +5465,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Không cái gì đúng"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.40 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Trong mạng máy tính, môi trường truyền dẫn thông thường và phổ biến nhất là các loại cáp hữu tuyến như UTP, STP, cáp điện thoại và cáp quang. (Lưu ý: sóng hồng ngoại cũng là một môi trường truyền không dây tầm ngắn nên ý C có thể xét rộng hơn, nhưng ngân hàng PTIT chọn đáp án A theo nghĩa môi trường thông dụng nhất.)"
       },
       {
         "id": 1041,
@@ -5482,7 +5482,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả đều đúng"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.41 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Một hệ thống mạng máy tính hoàn chỉnh bao gồm các máy tính và thiết bị kết nối (hub, switch), giao diện mạng và phương tiện truyền dẫn (network adapter, cable), cùng các giao thức truyền thông (protocol). Vì vậy chọn \"Tất cả đều đúng\"."
       },
       {
         "id": 1042,
@@ -5499,7 +5499,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Các gói tin có độ dài cố định"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.42 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "(Lưu ý: Ngân hàng PTIT đánh dấu đáp án D, nhưng theo chuẩn lý thuyết Mạng Máy Tính thì đáp án chính xác phải là C — \"Các tế bào có độ dài cố định\".) Cụ thể, điểm phân biệt cốt lõi giữa tế bào (cell, ví dụ ATM cell cố định đúng 53 byte) và gói tin (packet) là tế bào có độ dài cố định, còn gói tin có độ dài thay đổi linh hoạt."
       },
       {
         "id": 1043,
@@ -5516,7 +5516,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "A và B đúng"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.43 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Protocol (giao thức) là tập hợp các quy tắc cho phép các máy tính hiểu và giao tiếp được với nhau, đồng thời là thành phần không thể thiếu trong mọi hệ thống mạng. Do đó cả A và B đều đúng."
       },
       {
         "id": 1044,
@@ -5533,7 +5533,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Repeater"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.44 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Thiết bị đặt tại trung tâm của mạng hình sao (Star) để kết nối tập trung các máy trạm là Switch, Hub hoặc Bridge nhiều cổng. Netcard (card mạng) nằm trên từng máy trạm, Port là cổng vật lý, còn Repeater chỉ khuếch đại nối tiếp giữa hai đoạn cáp."
       },
       {
         "id": 1045,
@@ -5550,7 +5550,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Có thể sử dụng riêng hoặc phối hợp cả A, B và C"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.45 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Một mạng cục bộ LAN có thể triển khai theo từng kiến trúc cơ bản như Ring (vòng), Bus (đường trục), Star (hình sao) hoặc kết hợp lai ghép (Hybrid như Star-Bus, Star-Ring) tùy quy mô và yêu cầu vận hành."
       },
       {
         "id": 1046,
@@ -5567,7 +5567,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "EC"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.46 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Chia chuỗi nhị phân 8 bit 11101101 thành 2 nhóm 4 bit: nhóm cao 1110 = 8 + 4 + 2 = 14 (ký hiệu E trong hệ cơ số 16) và nhóm thấp 1101 = 8 + 4 + 1 = 13 (ký hiệu D). Ghép lại ta được giá trị thập lục phân là ED."
       },
       {
         "id": 1047,
@@ -5584,7 +5584,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Các nút mạng sử dụng chung một đường cáp"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.47 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Mạng hình sao (Star) có đặc trưng là tồn tại một nút trung tâm (Hub/Switch) và tất cả các nút mạng khác đều kết nối trực tiếp đến nút trung tâm đó. Đáp án B mô tả mạng Mesh, còn D mô tả mạng Bus."
       },
       {
         "id": 1048,
@@ -5601,7 +5601,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Cáp quang"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.48 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Cáp xoắn đôi không bọc chống nhiễu UTP (đặc biệt dòng Cat5/Cat5e trở lên) là loại cáp mạng phổ biến nhất nhờ chi phí thấp, dễ thi công lắp đặt và đáp ứng tốt tốc độ mạng LAN (100 Mbps đến Gigabit Ethernet)."
       },
       {
         "id": 1049,
@@ -5618,7 +5618,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả các câu trên"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.49 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Các giao thức TCP/IP (chuẩn phổ biến hiện nay), NetBIOS (mạng Windows cục bộ) và IPX (mạng Novell NetWare) đều được sử dụng để truyền thông trong mạng cục bộ LAN. Vì vậy chọn \"Tất cả các câu trên\"."
       },
       {
         "id": 1050,
@@ -5635,7 +5635,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Cả B và C đều đúng"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.50 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "(Lưu ý: Ngân hàng PTIT đánh dấu đáp án A — Frame Relay, nhưng theo chuẩn lý thuyết Mạng Máy Tính thì đáp án chính xác phải là D — \"Cả B và C đều đúng\".) Cụ thể, cả FDDI (Fiber Distributed Data Interface) và SONET (Synchronous Optical Networking) đều là các chuẩn/giao thức xây dựng riêng cho cáp sợi quang, trong khi Frame Relay là giao thức chuyển mạch gói WAN ở tầng Liên kết dữ liệu không gắn riêng với cáp quang."
       },
       {
         "id": 1051,
@@ -5652,7 +5652,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "FDM và TDM"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.51 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Các chuẩn của Internet do tổ chức IETF (Internet Engineering Task Force) nghiên cứu, xây dựng và phát hành dưới dạng các tài liệu RFC (Request for Comments). TCP/UDP là giao thức tầng giao vận, ACK/NAK là tín hiệu báo nhận, còn FDM/TDM là kỹ thuật ghép kênh."
       },
       {
         "id": 1052,
@@ -5669,7 +5669,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.52 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Theo định nghĩa truyền dẫn tín hiệu, dải thông / băng thông (bandwidth, đơn vị Hz) là độ đo phạm vi tần số (hiệu giữa tần số cao nhất và thấp nhất) mà đường truyền có thể đáp ứng. Các phương án A, C, D lần lượt là thông lượng, độ suy hao và độ nhiễu điện từ."
       },
       {
         "id": 1053,
@@ -5686,7 +5686,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.53 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Thông lượng (throughput, đơn vị bps) là tốc độ truyền dữ liệu thực tế đạt được trên đường truyền (số bit truyền thành công trên mỗi đơn vị thời gian). Các phương án B, C, D lần lượt định nghĩa dải thông, độ suy hao và nhiễu điện từ."
       },
       {
         "id": 1054,
@@ -5703,7 +5703,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.54 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Độ suy hao (attenuation, thường đo bằng dB) là độ đo sự yếu đi của cường độ/biên độ tín hiệu khi lan truyền trên đường truyền theo khoảng cách, quyết định chiều dài tối đa cho phép của từng loại cáp."
       },
       {
         "id": 1055,
@@ -5720,7 +5720,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Độ đo sự ảnh hưởng của tiếng ồn điện từ bên ngoài đến tín hiệu đường truyền"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.55 (Phần 1: Các Khái Niệm Cơ Bản)."
+        "explanation": "Độ nhiễu điện từ (EMI — Electromagnetic Interference) là độ đo mức độ ảnh hưởng của tiếng ồn điện từ từ môi trường bên ngoài (dây điện lực, thiết bị điện, sóng vô tuyến...) làm sai lệch tín hiệu trên đường truyền."
       },
       {
         "id": 1056,
@@ -5737,7 +5737,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Nhiều kênh truyền thông cùng phân chia giải thông của đường truyền"
         ],
         "correct": 0,
-        "explanation": "Truyền dẫn dải cơ sở (Baseband) sử dụng toàn bộ băng thông của đường truyền cho một kênh tín hiệu số duy nhất tại một thời điểm."
+        "explanation": "Truyền dẫn theo dải cơ sở (Baseband) sử dụng toàn bộ băng thông đường truyền cho một kênh truyền thông số duy nhất tại một thời điểm (điển hình như Ethernet), khác với dải rộng chia nhiều kênh tần số song song."
       },
       {
         "id": 1057,
@@ -5754,7 +5754,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Nhiều kênh truyền thông cùng phân chia giải thông của đường truyền"
         ],
         "correct": 3,
-        "explanation": "Truyền dẫn dải rộng (Broadband) chia băng thông đường truyền thành nhiều kênh tần số để truyền đồng thời nhiều tín hiệu (ghép kênh phân chia tần số FDM)."
+        "explanation": "Truyền dẫn theo dải rộng (Broadband) chia dải thông của đường truyền thành nhiều kênh tần số độc lập (ghép kênh phân chia tần số FDM), cho phép nhiều kênh truyền thông cùng truyền đồng thời trên một đường truyền vật lý."
       }
     ],
     "phan_2_osi_tcpip": [
@@ -5773,7 +5773,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Presentation, Data Link, Network, Transport, Session, Physical, Application"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.58 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Mô hình tham chiếu OSI gồm 7 tầng theo thứ tự từ tầng 1 (thấp nhất) đến tầng 7 (cao nhất): Physical (Vật lý), Data Link (Liên kết dữ liệu), Network (Mạng), Transport (Giao vận), Session (Phiên), Presentation (Trình diễn) và Application (Ứng dụng). Các phương án khác sai tên tầng (System, Transform) hoặc sai thứ tự."
       },
       {
         "id": 1059,
@@ -5790,7 +5790,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Transport, Internet, Application, Network Access"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.59 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Mô hình TCP/IP chuẩn gồm 4 tầng, sắp xếp từ cao xuống thấp là: Application (Ứng dụng), Transport (Giao vận), Internet (Mạng) và Network Access (Truy nhập mạng). Trong đó tầng Internet nằm ngay dưới tầng Transport và trên tầng Network Access."
       },
       {
         "id": 1060,
@@ -5807,7 +5807,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Data, Segment, Packet, Frame, Bit"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.60 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Khi dữ liệu được đóng gói (encapsulation) từ trên xuống trong mô hình TCP/IP, đơn vị dữ liệu (PDU) lần lượt biến đổi qua các tầng: Data/Message (Ứng dụng) → Segment (Giao vận/TCP) → Packet/Datagram (Internet/IP) → Frame (Liên kết dữ liệu) → Bit (Vật lý)."
       },
       {
         "id": 1061,
@@ -5824,7 +5824,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Ứng dụng, Trình diễn, Giao vận, Phiên, Liên kết, Mạng, Vật lý"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.61 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Thứ tự 7 tầng của mô hình OSI từ trên xuống (tầng 7 đến tầng 1) là: Ứng dụng (Application), Trình diễn (Presentation), Phiên (Session), Giao vận (Transport), Mạng (Network), Liên kết dữ liệu (Data Link) và Vật lý (Physical)."
       },
       {
         "id": 1062,
@@ -5841,7 +5841,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Các phiên truyền thông giữa các thực thể"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.62 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Tầng Trình diễn (Presentation - tầng 6) chịu trách nhiệm biểu diễn và chuyển đổi định dạng dữ liệu giữa ngôn ngữ/cấu trúc của ứng dụng người dùng với khuôn dạng chung truyền trên mạng, đồng thời hỗ trợ nén và mã hóa dữ liệu."
       },
       {
         "id": 1063,
@@ -5858,7 +5858,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Phân mảnh và đóng gói dữ liệu"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.63 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Tầng Giao vận (Transport - tầng 4, tiêu biểu là TCP) đảm nhiệm kiểm soát lỗi (error control), kiểm soát luồng (flow control) và truyền dữ liệu tin cậy giữa các tiến trình đầu cuối (process-to-process). Lưu ý: truyền gói tin giữa các máy chủ (host-to-host) thuộc chức năng tầng Mạng."
       },
       {
         "id": 1064,
@@ -5875,7 +5875,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Đóng gói dữ liệu"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.64 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Tầng Mạng (Network - tầng 3) chịu trách nhiệm đánh địa chỉ logic (địa chỉ IP), định tuyến/chọn đường (routing) và chuyển tiếp gói tin (forwarding) từ mạng nguồn đến mạng đích qua các bộ định tuyến (router)."
       },
       {
         "id": 1065,
@@ -5892,7 +5892,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Vận chuyển thông tin giữa các máy chủ (End to End)"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.65 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Tầng Liên kết dữ liệu (Data Link - tầng 2) nhận gói tin từ tầng Mạng và đóng gói thành các khung dữ liệu (Frame), bổ sung địa chỉ vật lý (MAC) và thực hiện phát hiện lỗi trên liên kết vật lý giữa hai nút kề nhau."
       },
       {
         "id": 1066,
@@ -5909,7 +5909,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Phân mảnh và đóng gói dữ liệu"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.66 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Tầng Vật lý (Physical - tầng 1) định nghĩa các đặc tính cơ, điện, quang và thủ tục để truyền/nhận dòng bit thô (0 và 1) dưới dạng tín hiệu qua các môi trường truyền dẫn vật lý (cáp đồng, cáp quang, sóng vô tuyến)."
       },
       {
         "id": 1067,
@@ -5926,7 +5926,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Vật lý"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.67 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Tín hiệu điện/tương tự truyền trên đường dây điện thoại là biểu diễn vật lý của dòng bit trên môi trường truyền dẫn, do đó thuộc phạm vi xử lý của tầng Vật lý (Physical Layer - tầng 1 trong mô hình OSI)."
       },
       {
         "id": 1068,
@@ -5943,7 +5943,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Mạng"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.68 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Trong mô hình OSI, tầng Trình diễn (Presentation - tầng 6) quy định định dạng biểu diễn, mã hóa và nén dữ liệu để hai hệ thống đầu cuối hiểu được nhau; vì vậy các định dạng tệp như ảnh JPG, GIF hay mã ký tự ASCII nằm ở tầng này."
       },
       {
         "id": 1069,
@@ -5960,7 +5960,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "3 tầng."
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.69 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Mô hình tham chiếu OSI (Open Systems Interconnection) do ISO chuẩn hóa chia hoạt động truyền thông mạng thành 7 tầng độc lập: Vật lý, Liên kết dữ liệu, Mạng, Giao vận, Phiên, Trình diễn và Ứng dụng."
       },
       {
         "id": 1070,
@@ -5977,7 +5977,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Vật lý, Liên kết dữ liệu, Mạng, TCP, IP, Phiên và Ứng dụng."
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.70 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Thứ tự 7 tầng của mô hình OSI từ dưới lên (tầng 1 đến tầng 7) là: Vật lý → Liên kết dữ liệu → Mạng → Giao vận → Phiên → Trình diễn → Ứng dụng. TCP và IP là tên giao thức, không phải tên tầng OSI."
       },
       {
         "id": 1071,
@@ -5994,7 +5994,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tầng vận chuyển"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.71 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Tầng Ứng dụng (Application - tầng 7) là tầng gần người dùng cuối nhất, cung cấp giao diện và các dịch vụ mạng (như HTTP, FTP, SMTP, DNS) giúp ứng dụng người dùng tương tác trực tiếp với môi trường truyền thông OSI."
       },
       {
         "id": 1072,
@@ -6011,7 +6011,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tầng vật lý"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.72 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Theo đáp án ngân hàng câu hỏi PTIT, phương án được chọn là Tầng mạng. (Lưu ý chuẩn lý thuyết OSI: việc thiết lập, duy trì, đồng bộ hóa và hủy bỏ các phiên/giao dịch giữa các thực thể đầu cuối thực chất là chức năng của Tầng phiên - Session Layer, còn Tầng mạng phụ trách đánh địa chỉ IP và chọn đường)."
       },
       {
         "id": 1073,
@@ -6028,7 +6028,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tầng phiên"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.73 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Tầng Giao vận (Transport - tầng 4) cung cấp kênh truyền thông logic giữa các tiến trình ứng dụng (process-to-process) chạy trên các thiết bị đầu cuối khác nhau thông qua cơ chế dồn kênh/phân kênh bằng số hiệu cổng (port)."
       },
       {
         "id": 1074,
@@ -6045,7 +6045,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tầng trình diễn"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.74 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Theo đáp án ngân hàng câu hỏi PTIT, phương án được chọn là Tầng mạng. (Lưu ý chuẩn lý thuyết OSI: điều khiển các cuộc liên lạc/hội thoại - dialog control là chức năng đặc trưng của Tầng phiên - Session Layer, trong khi Tầng mạng đảm nhiệm định tuyến và chuyển tiếp gói tin)."
       },
       {
         "id": 1075,
@@ -6062,7 +6062,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Data link"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.75 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Trong mô hình OSI, tầng Network (tầng Mạng - tầng 3) thực hiện hai chức năng cốt lõi là chọn đường (routing - tìm tuyến đường đi qua mạng) và chuyển tiếp (forwarding - đẩy gói tin từ cổng vào sang cổng ra phù hợp trên router)."
       },
       {
         "id": 1076,
@@ -6079,7 +6079,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tầng vật lý"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.76 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Tầng Phiên (Session - tầng 5) trong mô hình OSI chịu trách nhiệm mở, duy trì, đồng bộ hóa (checkpoint) và đóng các cuộc hội thoại (phiên làm việc) giữa các ứng dụng trên hai máy tính giao tiếp với nhau."
       },
       {
         "id": 1077,
@@ -6096,7 +6096,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tầng N không có tác động gì lên tầng N+1"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.77 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Theo nguyên tắc phân tầng của mô hình OSI, mỗi tầng N cung cấp các dịch vụ cho tầng N+1 ngay phía trên nó thông qua điểm truy nhập dịch vụ (SAP), đồng thời sử dụng dịch vụ do tầng N-1 bên dưới cung cấp."
       },
       {
         "id": 1078,
@@ -6113,7 +6113,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Liên kết dữ liệu"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.78 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Trong mô hình mạng Internet (TCP/IP), không có tầng Trình diễn hay tầng Phiên tách biệt như OSI; mọi chức năng biểu diễn và mã hóa ký tự (như chuẩn UNICODE, ASCII) đều được tích hợp và xử lý tại tầng Ứng dụng."
       },
       {
         "id": 1079,
@@ -6130,7 +6130,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Mạng"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.79 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Theo mô hình 7 tầng OSI, tầng Trình diễn (Presentation - tầng 6) chịu trách nhiệm định dạng, mã hóa và nén dữ liệu; do đó định dạng ảnh nén JPG thuộc về tầng Trình diễn."
       },
       {
         "id": 1080,
@@ -6147,7 +6147,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Packet"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.80 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Ở ba tầng trên cùng của mô hình OSI (Application, Presentation, Session), đơn vị dữ liệu giao thức (PDU) thường được gọi chung là Data (dữ liệu). Packet là PDU của tầng Mạng và Frame là PDU của tầng Liên kết dữ liệu."
       },
       {
         "id": 1081,
@@ -6164,7 +6164,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả đều sai"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.81 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Tầng Presentation (tầng Trình diễn - tầng 6) thực hiện ba chức năng chính: chuyển đổi định dạng dữ liệu, mã hóa/giải mã dữ liệu (encryption) và nén/giải nén dữ liệu (compression) trước khi truyền qua mạng."
       },
       {
         "id": 1082,
@@ -6181,7 +6181,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Transport"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.82 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Trong mô hình OSI, tầng Presentation (tầng 6) chịu trách nhiệm mã hóa dữ liệu (encryption) nhằm bảo mật thông tin khi truyền qua mạng, bên cạnh nhiệm vụ chuyển đổi khuôn dạng và nén dữ liệu."
       },
       {
         "id": 1083,
@@ -6198,7 +6198,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Transport"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.83 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Tầng Physical (tầng Vật lý - tầng 1) làm việc trực tiếp với môi trường truyền dẫn để chuyển đổi chuỗi bit nhị phân thành các tín hiệu điện (cáp đồng), tín hiệu ánh sáng (cáp quang) hoặc sóng điện từ (không dây)."
       },
       {
         "id": 1084,
@@ -6215,7 +6215,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "3 tầng."
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.84 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Mô hình TCP/IP kinh điển (theo RFC 1122) chia hoạt động truyền thông thành 4 tầng: Network Access (Truy nhập mạng), Internet (Mạng), Transport (Giao vận) và Application (Ứng dụng)."
       },
       {
         "id": 1085,
@@ -6232,7 +6232,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Truy nhập mạng, Giao vận, Mạng, Ứng dụng"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.85 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Thứ tự 4 tầng trong mô hình TCP/IP đi từ thấp lên cao là: Truy nhập mạng (Network Access) → Mạng (Internet) → Giao vận (Transport) → Ứng dụng (Application)."
       },
       {
         "id": 1086,
@@ -6249,7 +6249,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Packet"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.86 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Đơn vị dữ liệu giao thức (PDU) tại tầng Liên kết dữ liệu (Data Link - tầng 2) là Frame (khung dữ liệu), gồm phần tiêu đề chứa địa chỉ MAC, phần dữ liệu tải và phần đuôi kiểm tra lỗi (FCS)."
       },
       {
         "id": 1087,
@@ -6266,7 +6266,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Datagram"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.87 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Trong mô hình TCP/IP, đơn vị dữ liệu tại tầng Internet (tương ứng tầng Mạng với giao thức IP) được gọi là Datagram (IP datagram, hay còn gọi là gói tin - Packet)."
       },
       {
         "id": 1088,
@@ -6283,7 +6283,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Vận chuyển thông tin giữa các máy chủ (End to End)"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.88 (Phần 2: Mô Hình OSI và TCP/IP)."
+        "explanation": "Tầng Ứng dụng (Application) nằm ở mức cao nhất, có chức năng cung cấp các giao thức dịch vụ mạng (Web, Email, FTP, DNS...) và phương tiện để người dùng cũng như phần mềm ứng dụng truy nhập vào môi trường mạng."
       }
     ],
     "phan_3_tang_ung_dung": [
@@ -6302,7 +6302,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Protocol Transfer Folder"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.89 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "FTP là viết tắt của File Transfer Protocol (Giao thức truyền tệp), hoạt động ở tầng Ứng dụng trên nền TCP (cổng 21 cho kênh điều khiển và cổng 20 cho kênh dữ liệu) để truyền tệp giữa máy khách và máy chủ."
       },
       {
         "id": 1090,
@@ -6319,7 +6319,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "HyperText Treat Protocol"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.90 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "HTTP là viết tắt của HyperText Transfer Protocol (Giao thức truyền tải siêu văn bản), là giao thức cốt lõi của tầng Ứng dụng dùng để trao đổi dữ liệu trang Web giữa trình duyệt (client) và Web server."
       },
       {
         "id": 1091,
@@ -6336,7 +6336,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "110"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.91 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Giao thức POP3 (Post Office Protocol version 3) dùng để tải thư điện tử từ Mail Server về máy khách, sử dụng cổng chuẩn TCP 110. (Cổng 53 là DNS, cổng 23 là Telnet, cổng 25 là SMTP)."
       },
       {
         "id": 1092,
@@ -6353,7 +6353,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả đều sai"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.92 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "DNS (Domain Name System) là hệ thống phân giải tên miền phân cấp của tầng Ứng dụng, có chức năng chính là ánh xạ tên miền dễ nhớ sang địa chỉ IP (phân giải xuôi) và từ địa chỉ IP sang tên miền (phân giải ngược)."
       },
       {
         "id": 1093,
@@ -6370,7 +6370,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả câu trả lời trên"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.93 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Nếu xây dựng DNS theo mô hình tập trung vào một máy chủ duy nhất sẽ gây ra các nhược điểm nghiêm trọng: điểm lỗi đơn lẻ (hỏng là tê liệt toàn hệ thống), tắc nghẽn do lượng truy vấn khổng lồ, độ trễ cao và chi phí bảo trì rất lớn. Do đó DNS thực tế được thiết kế theo kiến trúc phân tán, phân cấp."
       },
       {
         "id": 1094,
@@ -6387,7 +6387,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "110"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.94 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Giao thức truyền thư điện tử SMTP (Simple Mail Transfer Protocol) sử dụng cổng mặc định là TCP 25. (Cổng 23 thuộc Telnet, cổng 21 thuộc kênh điều khiển FTP và cổng 110 thuộc POP3)."
       },
       {
         "id": 1095,
@@ -6404,7 +6404,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "110"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.95 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Hệ thống phân giải tên miền DNS sử dụng cổng chuẩn 53 (chủ yếu qua UDP 53 cho các truy vấn thông thường và TCP 53 khi đồng bộ vùng dữ liệu hoặc bản tin lớn hơn giới hạn UDP)."
       },
       {
         "id": 1096,
@@ -6421,7 +6421,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "DNS:UDP Port 53"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.96 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Cặp 'FTP:UDP Port 22' là sai vì FTP hoạt động trên nền TCP ở cổng 21 (điều khiển) và cổng 20 (dữ liệu), còn cổng TCP 22 là của giao thức SSH/SFTP. Ba cặp còn lại (SMTP: TCP 25, HTTP: TCP 80, DNS: UDP 53) đều chính xác."
       },
       {
         "id": 1097,
@@ -6438,7 +6438,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả các câu trên đều đúng"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.97 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "DNS hoạt động chủ yếu trên nền giao thức UDP (cổng 53) để giảm độ trễ và chi phí thiết lập kết nối cho các truy vấn ngắn. Telnet sử dụng TCP (cổng 23), còn ARP là giao thức phân giải IP sang MAC hoạt động trực tiếp trên tầng Liên kết dữ liệu."
       },
       {
         "id": 1098,
@@ -6455,7 +6455,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Giao diện Web"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.98 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "HTML (HyperText Markup Language) là ngôn ngữ đánh dấu chuẩn dùng để soạn thảo, định nghĩa cấu trúc và nội dung cho các trang thông tin Web (văn bản, hình ảnh, siêu liên kết), chứ không phải giao thức truyền tải như HTTP."
       },
       {
         "id": 1099,
@@ -6472,7 +6472,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Proxy"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.99 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Mail Server là máy chủ chuyên dụng cung cấp dịch vụ gửi, nhận và lưu trữ thư điện tử (qua các giao thức SMTP, POP3, IMAP). Web Server phục vụ trang Web, FTP Server phục vụ truyền tệp và Proxy đóng vai trò máy chủ trung gian."
       },
       {
         "id": 1100,
@@ -6489,7 +6489,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Frame (Khung dữ liệu)"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.100 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Đơn vị dữ liệu giao thức (PDU) của tầng Ứng dụng (Application) là Message (Thông điệp). Segment/Datagram là của tầng Giao vận, Packet của tầng Mạng và Frame của tầng Liên kết dữ liệu."
       },
       {
         "id": 1101,
@@ -6506,7 +6506,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Giao diện Web."
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.101 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "HTTP là giao thức tầng Ứng dụng (chạy trên nền TCP) quy định khuôn dạng thông điệp yêu cầu và phản hồi giúp các máy tính giao tiếp qua Web và truy xuất các tài nguyên siêu văn bản liên kết với nhau."
       },
       {
         "id": 1102,
@@ -6523,7 +6523,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tầng liên kết dữ liệu"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.102 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Các giao thức ứng dụng (như HTTP, FTP, SMTP, POP3, IMAP, DNS) nằm và hoạt động trực tiếp trên tầng Ứng dụng (Application Layer) trong cả mô hình OSI lẫn mô hình TCP/IP."
       },
       {
         "id": 1103,
@@ -6540,7 +6540,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Cung cấp dữ liệu từ server sử dụng giao thức chuyển file (File Transport Protocol)"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.103 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "HTTP là giao thức kéo (pull protocol) ở tầng Ứng dụng, cung cấp cơ chế gửi yêu cầu (Request) và nhận phản hồi (Response) để lấy dữ liệu/đối tượng Web từ server chuyển về client. Việc hiển thị giao diện trang Web là nhiệm vụ của trình duyệt."
       },
       {
         "id": 1104,
@@ -6557,7 +6557,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "404"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.104 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Việc gửi thư điện tử (email) trên Internet sử dụng giao thức SMTP, hoạt động bằng cách thiết lập kết nối TCP tới cổng chuẩn 25 trên máy chủ thư đích. (Cổng 80 là HTTP, cổng 110 là POP3 nhận thư, 404 là mã lỗi HTTP)."
       },
       {
         "id": 1105,
@@ -6574,7 +6574,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Cả A và B đều sai"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.105 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Trong bản ghi DNS loại CNAME có dạng (Name, Value, CNAME), trường Name là tên bí danh/tên rút gọn (alias) và trường Value là tên chính tắc (canonical name). Do đó với (cnn.com, r1.infor.cnn.com, CNAME), cnn.com là tên rút gọn của r1.infor.cnn.com."
       },
       {
         "id": 1106,
@@ -6591,7 +6591,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "SNMP"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.106 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "FTP (File Transfer Protocol) là giao thức tầng Ứng dụng chuyên biệt dùng để truyền tải tệp hai chiều giữa client và server. HTTP dùng cho Web, SMTP dùng gửi thư điện tử và SNMP dùng quản trị mạng."
       },
       {
         "id": 1107,
@@ -6608,7 +6608,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả đều sai"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.107 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Trong bản ghi DNS loại NS (Name Server) có dạng (Name, Value, NS), trường Name đại diện cho một tên miền (domain) chứ không phải một máy chủ đơn lẻ, nhằm chỉ định máy chủ DNS có thẩm quyền quản lý miền đó. (Lưu ý thêm: theo chuẩn DNS thực tế, trường Value của bản ghi NS là tên miền của DNS server, rồi ánh xạ tiếp sang IP bằng bản ghi A)."
       },
       {
         "id": 1108,
@@ -6625,7 +6625,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Router ra ngoài của ISP FPT bị lỗi"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.108 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Vì sự cố xảy ra đồng loạt với tất cả thuê bao FPT nhưng không xảy ra ở các ISP khác (nên google.com vẫn bình thường và không phải do virus lẻ tẻ từng máy), nguyên nhân lớn nhất là DNS server của FPT bị lỗi cấu hình hoặc nhiễm độc DNS, phân giải tên miền google.com sang địa chỉ IP sai."
       },
       {
         "id": 1109,
@@ -6642,7 +6642,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "HTML interpreter (trình thông dịch HTML)"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.109 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Các Web client là phần mềm phía người dùng gửi yêu cầu HTTP và hiển thị trang Web, được gọi chung là trình duyệt Web (Browsers, ghi là 'Browers' trong đề). Netscape Navigator và Mosaic chỉ là tên của các trình duyệt cụ thể."
       },
       {
         "id": 1110,
@@ -6659,7 +6659,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Cổng 80"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.110 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Web server phục vụ giao thức HTTP mặc định lắng nghe kết nối trên cổng chuẩn TCP 80 (và cổng 443 với HTTPS). Cổng 25 dành cho SMTP, còn 404 là mã trạng thái HTTP chứ không phải số hiệu cổng."
       },
       {
         "id": 1111,
@@ -6676,7 +6676,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Netscape"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.111 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "HTML (HyperText Markup Language) là ngôn ngữ định dạng chuẩn dùng để thiết kế cấu trúc, định dạng hiển thị và siêu liên kết của trang Web. HTTP là giao thức truyền tải, còn Mosaic và Netscape là trình duyệt Web."
       },
       {
         "id": 1112,
@@ -6693,7 +6693,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "A và B"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.112 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Trong giao thức HTTP (phiên bản 1.x), phiên bản giao thức (ví dụ HTTP/1.1) luôn xuất hiện ở dòng đầu của mọi thông điệp yêu cầu và phản hồi, đồng thời tất cả các trường tiêu đề (header) đều ở dạng văn bản ASCII (text). Phát biểu C sai vì phần thân dữ liệu (body) có thể truyền dữ liệu nhị phân như ảnh, âm thanh, video."
       },
       {
         "id": 1113,
@@ -6710,7 +6710,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "20 \"Not Implemented\""
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.113 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Trong HTTP, mã trạng thái 200 đi kèm cụm từ 'OK' báo hiệu yêu cầu thành công. Các phương án khác ghép sai mã: 'Moved Permanently' là mã 301 (201 là Created), 'Not Modified' là 304 (404 là Not Found) và 'Not Implemented' là mã 501."
       },
       {
         "id": 1114,
@@ -6727,7 +6727,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả đều đúng"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.114 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Giao thức POP3 hoạt động theo 3 pha: xác thực tài khoản (Authorization với lệnh USER, PASS), giao dịch đọc/tải thư (RETR) và đánh dấu xóa thư (DELE), sau đó cập nhật xóa thư khi kết thúc phiên (QUIT); do đó cả ba chức năng trên đều được POP3 hỗ trợ."
       },
       {
         "id": 1115,
@@ -6744,7 +6744,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "TCP"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.115 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "HTTP là giao thức điển hình thuộc tầng Application (tầng Ứng dụng) dùng cho dịch vụ Web. IP thuộc tầng Mạng (Internet), TCP thuộc tầng Giao vận (Transport), còn NFS trong phân tầng OSI thường được xếp ở tầng Phiên."
       },
       {
         "id": 1116,
@@ -6761,7 +6761,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Photoshop"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.116 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "WWW (World Wide Web) hoạt động theo kiến trúc Client/Server, trong đó trình duyệt (Web client) gửi yêu cầu HTTP và máy chủ Web (Web server) phản hồi tài nguyên. WinWord, Excel và Photoshop là các phần mềm ứng dụng cục bộ đơn lẻ."
       },
       {
         "id": 1117,
@@ -6778,7 +6778,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Yêu cầu của Client không hợp lệ"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.117 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Mã trạng thái HTTP 404 ('Not Found') cho biết Web server không tìm thấy tài nguyên/đối tượng mà Web client yêu cầu. (Trường hợp yêu cầu không hợp lệ hoặc server không hiểu cú pháp tương ứng với mã 400 Bad Request)."
       },
       {
         "id": 1118,
@@ -6795,7 +6795,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "POP"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.118 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "SMTP (Simple Mail Transfer Protocol) là giao thức đẩy (push protocol) chuẩn dùng để chuyển thư điện tử giữa các Mail server (và từ máy khách gửi thư lên Mail server), trong khi POP/IMAP dùng để máy khách lấy thư về."
       },
       {
         "id": 1119,
@@ -6812,7 +6812,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "KaZaA"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.119 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Email và Web là hai ứng dụng mạng điển hình sử dụng kiến trúc Client/Server với các máy chủ luôn hoạt động để phục vụ yêu cầu từ máy khách. BitTorrent, Skype (kiến trúc kinh điển) và KaZaA sử dụng mô hình ngang hàng (P2P)."
       },
       {
         "id": 1120,
@@ -6829,7 +6829,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Skype"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.120 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Trong giáo trình Mạng máy tính (Kurose & Ross), Skype (ứng dụng gọi điện VoIP) là ví dụ tiêu biểu của mô hình P2P (ngang hàng lai), nơi các nút mạng trao đổi trực tiếp dữ liệu với nhau; còn Telnet, Email và Web theo mô hình Client/Server."
       },
       {
         "id": 1121,
@@ -6846,7 +6846,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Telnet, DNS, Email"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.121 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Web (HTTP), truyền tệp (FTP) và Email (SMTP/POP3/IMAP) đều đòi hỏi truyền dữ liệu tin cậy, không mất mát gói tin nên sử dụng giao thức TCP ở tầng Giao vận. DNS, điện thoại Internet và streaming media thường dùng UDP."
       },
       {
         "id": 1122,
@@ -6863,7 +6863,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Telnet, DNS, Email"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.122 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Các ứng dụng đa phương tiện thời gian thực như hội thảo từ xa, điện thoại Internet (VoIP) và streaming media nhạy cảm với độ trễ nhưng chấp nhận mất mát nhỏ một số gói tin, nên thường sử dụng giao thức UDP (nhanh, không thiết lập kết nối)."
       },
       {
         "id": 1123,
@@ -6880,7 +6880,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Địa chỉ IP nguồn, số hiệu cổng nguồn, địa chỉ IP đích, số hiệu cổng đích"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.123 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Để định danh duy nhất một tiến trình ứng dụng đang chạy trên Internet, cần kết hợp địa chỉ IP (xác định máy chủ/host) và số hiệu cổng - port number (xác định tiến trình cụ thể trên host đó)."
       },
       {
         "id": 1124,
@@ -6897,7 +6897,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "www.someschool.edu/someDept/pic.gif"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.124 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Một URL (Uniform Resource Locator) chuẩn gồm hai thành phần cơ bản: tên miền máy chủ (hostname) và đường dẫn đến đối tượng (pathname), như 'www.someschool.edu/someDept/pic.gif'. Các phương án khác chỉ là tên miền, địa chỉ IP hoặc đường dẫn tương đối."
       },
       {
         "id": 1125,
@@ -6914,7 +6914,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Thời gian truyền file"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.125 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "RTT (Round-Trip Time - thời gian khứ hồi) được định nghĩa là khoảng thời gian cần thiết để một gói tin nhỏ đi từ máy khách (client) đến máy chủ (server) rồi quay trở lại máy khách."
       },
       {
         "id": 1126,
@@ -6931,7 +6931,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "(name, type, ttl, value)"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.126 (Phần 3: Tầng Ứng Dụng)."
+        "explanation": "Trong cơ sở dữ liệu phân tán của DNS, mỗi bản ghi tài nguyên (Resource Record - RR) được lưu dưới dạng bộ 4 giá trị (name, value, type, ttl), trong đó type (A, NS, CNAME, MX) quyết định ý nghĩa của name và value, còn ttl là thời gian lưu cache."
       }
     ],
     "phan_4_tang_giao_van": [
@@ -6950,7 +6950,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Cả A và C đều đúng"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.127 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Trong mô hình TCP/IP, tầng vận chuyển (Transport Layer) gồm hai giao thức cốt lõi là TCP (hướng kết nối, tin cậy) và UDP (không kết nối, không tin cậy). Giao thức IP thuộc tầng mạng (Internet Layer), do đó cả A và C đều đúng."
       },
       {
         "id": 1128,
@@ -6967,7 +6967,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "IP"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.128 (Phần 4: Tầng Giao Vận)."
+        "explanation": "TCP (Transmission Control Protocol) cung cấp dịch vụ truyền dữ liệu có độ tin cậy cao nhờ các cơ chế thiết lập kết nối, đánh số thứ tự (Sequence Number), xác nhận (ACK), truyền lại khi mất gói, điều khiển luồng và điều khiển tắc nghẽn. Ngược lại, UDP và IP hoạt động theo kiểu best-effort (không tin cậy), còn ARP chỉ dùng để phân giải địa chỉ IP sang MAC."
       },
       {
         "id": 1129,
@@ -6984,7 +6984,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả đều sai"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.129 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Trường Window (Receive Window, 16 bit) trong TCP header cho biết kích thước vùng đệm (bộ nhớ) trống khả dụng hiện tại của bên nhận. Bên nhận thông báo giá trị này để thực hiện điều khiển luồng (Flow Control), tránh việc bên gửi truyền vượt quá khả năng lưu trữ của bên nhận."
       },
       {
         "id": 1130,
@@ -7001,7 +7001,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "FIN=1, SYN=0"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.130 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Ở bước đầu tiên của quá trình bắt tay 3 bước (3-way handshake), client gửi gói tin TCP yêu cầu thiết lập kết nối với cờ SYN=1 và ACK=0. Gói SYN=1, ACK=1 là gói phản hồi ở bước 2 từ server; còn FIN dùng để đóng kết nối và RST dùng để hủy kết nối đột ngột."
       },
       {
         "id": 1131,
@@ -7018,7 +7018,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Data Link (Tầng 2)"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.131 (Phần 4: Tầng Giao Vận)."
+        "explanation": "TCP và UDP là hai giao thức tiêu biểu hoạt động tại tầng Giao vận (Transport Layer — Tầng 4 trong mô hình OSI), chịu trách nhiệm truyền thông logic đầu cuối giữa các tiến trình (process-to-process)."
       },
       {
         "id": 1132,
@@ -7035,7 +7035,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Điều khiển luồng tốc độ động"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.132 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Kỹ thuật điều khiển luồng cửa sổ động (Dynamic Sliding Window, như trong TCP) cho phép điều chỉnh linh hoạt kích thước cửa sổ truyền theo dung lượng bộ đệm bên nhận và tình trạng mạng thực tế, giúp khai thác băng thông hiệu quả hơn nhiều so với cửa sổ tĩnh cố định."
       },
       {
         "id": 1133,
@@ -7052,7 +7052,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "IP, ARP"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.133 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Cả TCP và UDP đều hoạt động ở tầng Giao vận (Transport Layer). Các giao thức còn lại ở tầng khác: TELNET và FTP thuộc tầng Ứng dụng; IP thuộc tầng Mạng; ARP/RARP hoạt động giữa tầng Liên kết dữ liệu và tầng Mạng."
       },
       {
         "id": 1134,
@@ -7069,7 +7069,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Presentation"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.134 (Phần 4: Tầng Giao Vận)."
+        "explanation": "TCP và UDP đều hoạt động ở tầng Giao vận (Transport), đảm nhiệm việc phân kênh/dồn kênh (multiplexing/demultiplexing) dữ liệu cho các tiến trình ứng dụng thông qua số hiệu cổng (port)."
       },
       {
         "id": 1135,
@@ -7086,7 +7086,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Không đòi hỏi độ tin cậy cao"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.135 (Phần 4: Tầng Giao Vận)."
+        "explanation": "UDP là giao thức truyền tải phi kết nối, không có cơ chế xác nhận (ACK) hay truyền lại gói mất nên phù hợp với các ứng dụng không đòi hỏi độ tin cậy cao ở tầng giao vận (như DNS, SNMP, VoIP, phát trực tuyến — những ứng dụng chấp nhận mất mát nhỏ hoặc tự xử lý ở tầng ứng dụng để đổi lấy tốc độ nhanh và độ trễ thấp)."
       },
       {
         "id": 1136,
@@ -7103,7 +7103,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "ARP"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.136 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Trong mô hình TCP/IP (mô hình DoD 4 tầng), tầng Host-to-Host tương ứng với tầng Giao vận và hoạt động nhờ giao thức TCP (cùng với UDP). Các giao thức IP, ICMP, ARP đều thuộc tầng Mạng (Internet Layer)."
       },
       {
         "id": 1137,
@@ -7120,7 +7120,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "9"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.137 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Header của gói UDP có kích thước cố định 8 byte (gồm 4 trường 16-bit: Source Port, Destination Port, Length và Checksum, chiếm từ byte 1 đến byte 8). Vì vậy, vùng dữ liệu thực sự (payload) bắt đầu từ byte thứ 9."
       },
       {
         "id": 1138,
@@ -7137,7 +7137,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "UDP = TCP – IP"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.138 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Cả TCP và UDP đều hỗ trợ phân kênh/dồn kênh theo số cổng và kiểm tra lỗi bằng checksum ở tầng giao vận, nhưng UDP loại bỏ hoàn toàn các cơ chế đảm bảo độ tin cậy (bắt tay, đánh số thứ tự, ACK, truyền lại, điều khiển luồng và tắc nghẽn) nên có thể mô tả ngắn gọn là UDP = TCP - (tính tin cậy)."
       },
       {
         "id": 1139,
@@ -7154,7 +7154,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Checksum"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.139 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Kỹ thuật Checksum (mã kiểm tra tổng) được bên gửi tính toán và đính kèm trong header TCP/UDP để bên nhận kiểm tra và phát hiện lỗi bit phát sinh trên đường truyền. Trong khi đó, Sequence Number, Acknowledgement Number và Timer dùng để đảm bảo thứ tự, xác nhận và xử lý mất gói."
       },
       {
         "id": 1140,
@@ -7171,7 +7171,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Nó hy vọng nhận được dữ liệu bắt đầu bằng byte có số thứ tự 100"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.140 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Trong giao thức TCP, trường Acknowledgement Number luôn cho biết số thứ tự (Sequence Number) của byte dữ liệu tiếp theo mà bên gửi gói ACK đang kỳ vọng nhận được. Do đó, ACK = 100 nghĩa là nó hy vọng nhận được dữ liệu bắt đầu từ byte có số thứ tự 100."
       },
       {
         "id": 1141,
@@ -7188,7 +7188,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "FTP"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.141 (Phần 4: Tầng Giao Vận)."
+        "explanation": "UDP (User Datagram Protocol) là giao thức tầng giao vận chạy phía trên IP theo phương thức không kết nối (connectionless), gửi gói dữ liệu ngay mà không cần quá trình bắt tay thiết lập kết nối như TCP. HTTP và FTP là các giao thức tầng ứng dụng."
       },
       {
         "id": 1142,
@@ -7205,7 +7205,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả các phương án trên"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.142 (Phần 4: Tầng Giao Vận)."
+        "explanation": "TCP đảm bảo truyền dữ liệu tin cậy bằng cách dùng Timer và ACK để phát hiện, truyền lại các gói tin bị mất, đồng thời dùng Sequence Number để loại bỏ các gói trùng lặp và sắp xếp lại các gói đến không đúng thứ tự trước khi chuyển lên tầng ứng dụng."
       },
       {
         "id": 1143,
@@ -7222,7 +7222,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "32 bit"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.143 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Header của gói UDP có kích thước cố định 8 byte gồm 4 trường bằng nhau, mỗi trường 16 bit (2 byte): Source Port, Destination Port, Length và Checksum. Do đó, trường Checksum có độ dài 16 bit."
       },
       {
         "id": 1144,
@@ -7239,7 +7239,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Không xác định"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.144 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Header của gói TCP có độ dài tối thiểu 20 byte nhưng có thể mở rộng đến 60 byte tùy vào trường Options (tùy chọn). Vì chiều dài header không cố định (được chỉ rõ qua trường Header Length / Data Offset trong mỗi gói), nên vị trí byte bắt đầu của dữ liệu thực sự không xác định cố định trước."
       },
       {
         "id": 1145,
@@ -7256,7 +7256,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "501"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.145 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Gói thứ nhất có Sequence Number = 100 và chứa 1000 byte dữ liệu (tức mang các byte đánh số từ 100 đến 1099). Vì Sequence Number luôn là số thứ tự của byte đầu tiên trong phân đoạn đó, nên gói thứ hai sẽ có Sequence Number = 100 + 1000 = 1100."
       },
       {
         "id": 1146,
@@ -7273,7 +7273,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Header length"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.146 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Trong TCP, bên nhận thông báo dung lượng vùng đệm trống tối đa có thể tiếp nhận thông qua trường cửa sổ nhận — Receive Window (`RcvWindow`, trong đề ghi là `Rcvr Number`) trong TCP header để thực hiện điều khiển luồng (Flow Control)."
       },
       {
         "id": 1147,
@@ -7290,7 +7290,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "201"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.147 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Trong quá trình bắt tay 3 bước của TCP, cờ SYN tiêu tốn 1 số thứ tự logic dù không mang byte dữ liệu nào. Do gói SYN gửi đi có Sequence Number = 100, gói SYN-ACK phản hồi sẽ xác nhận bằng Acknowledgment Number = 100 + 1 = 101."
       },
       {
         "id": 1148,
@@ -7307,7 +7307,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "80%"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.148 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Khi không có trường Options, TCP header dài 20 byte và IPv4 header dài 20 byte. Tổng kích thước IP datagram là 60 (dữ liệu) + 20 (TCP header) + 20 (IP header) = 100 byte, nên phần trăm dữ liệu thực sự là 60 / 100 = 60%."
       },
       {
         "id": 1149,
@@ -7324,7 +7324,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "8080 và 1080"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.149 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Giao thức FTP sử dụng hai kết nối TCP riêng biệt với hai cổng mặc định chuẩn là cổng 21 cho kênh điều khiển (control connection) và cổng 20 cho kênh truyền dữ liệu (data connection)."
       },
       {
         "id": 1150,
@@ -7341,7 +7341,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Không xác định"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.150 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Đáp án chuẩn trong ngân hàng câu hỏi PTIT chọn A (Byte 1 và 2). Lưu ý theo chuẩn RFC 768 về cấu trúc UDP header (8 byte): Byte 1–2 là Source Port (cổng nguồn), còn Destination Port (cổng đích xác định tiến trình nhận) nằm ở Byte 3–4 (B)."
       },
       {
         "id": 1151,
@@ -7358,7 +7358,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Presentation"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.151 (Phần 4: Tầng Giao Vận)."
+        "explanation": "TCP và UDP là hai giao thức tiêu chuẩn hoạt động ở tầng Giao vận (Transport Layer) trong cả mô hình OSI và mô hình TCP/IP."
       },
       {
         "id": 1152,
@@ -7375,7 +7375,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tầng liên kết dữ liệu"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.152 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Giao thức TCP hoạt động ở tầng Giao vận (Tầng 4 — Transport Layer) của mô hình OSI, cung cấp dịch vụ truyền dữ liệu tin cậy theo luồng byte giữa hai tiến trình đầu cuối."
       },
       {
         "id": 1153,
@@ -7392,7 +7392,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "ARP"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.153 (Phần 4: Tầng Giao Vận)."
+        "explanation": "UDP (User Datagram Protocol) là giao thức truyền tải không tin cậy (best-effort), không thiết lập kết nối, không có xác nhận ACK và không truyền lại gói bị mất hay hỏng, nên không đảm bảo dữ liệu đến máy nhận hoàn chỉnh."
       },
       {
         "id": 1154,
@@ -7409,7 +7409,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Kiểm soát việc truyền dữ liệu giữa hai máy tính trên cùng một môi trường truyền"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.154 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Các giao thức tầng Giao vận (Transport Layer) kiểm soát việc truyền thông logic giữa hai tiến trình (process-to-process) trên mạng máy tính. Trong khi đó, tầng Ứng dụng quy định nội dung thông điệp (B), tầng Mạng truyền giữa hai máy chủ (host-to-host, C), còn tầng Liên kết dữ liệu truyền trên cùng một môi trường (D)."
       },
       {
         "id": 1155,
@@ -7426,7 +7426,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "158 byte"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.155 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Trường Length trong UDP header chỉ định tổng độ dài của cả gói UDP (gồm 8 byte header cộng với phần dữ liệu). Do đó, kích thước dữ liệu thực sự (payload) là 150 - 8 = 142 byte."
       },
       {
         "id": 1156,
@@ -7443,7 +7443,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Sử dụng port dành riêng cho Web server"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.156 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Đáp án trong ngân hàng câu hỏi PTIT chọn D (xem cổng 3000 là port được cấu hình riêng cho Web server này). Lưu ý theo lý thuyết chuẩn: cổng mặc định của HTTP là 80, nên khi phải ghi rõ `:3000` trên URL thì server thực chất không sử dụng port mặc định (B)."
       },
       {
         "id": 1157,
@@ -7460,7 +7460,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Địa chỉ IP nguồn, địa chỉ IP đích, số port nguồn, số port đích"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.157 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Đáp án trong ngân hàng câu hỏi PTIT chọn A. Lưu ý theo lý thuyết chuẩn (Kurose & Ross): để phân kênh gói tin tới đúng tiến trình, một UDP socket thực chất được xác định bởi bộ 2 gồm (Địa chỉ IP đích, số port đích) — tức phương án C."
       },
       {
         "id": 1158,
@@ -7477,7 +7477,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Địa chỉ IP nguồn, số port nguồn, địa chỉ IP đích, số port đích"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.158 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Khác với UDP, TCP là giao thức hướng kết nối nên mỗi TCP socket được định danh duy nhất bởi bộ 4 (4-tuple) gồm: Địa chỉ IP nguồn, số port nguồn, địa chỉ IP đích và số port đích."
       },
       {
         "id": 1159,
@@ -7494,7 +7494,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Cả hai trường hợp trên đều sai"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.159 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Giao thức truyền dữ liệu tin cậy (rdt) được thiết kế để cung cấp dịch vụ truyền không lỗi, không mất mát và đúng thứ tự ở tầng trên khi hoạt động trên các kênh truyền không tin cậy bên dưới (như IP có thể làm lỗi bit, mất gói hoặc xáo trộn thứ tự)."
       },
       {
         "id": 1160,
@@ -7511,7 +7511,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Khoảng cách giữa các hosts"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.160 (Phần 4: Tầng Giao Vận)."
+        "explanation": "Độ phức tạp của giao thức truyền tin cậy (rdt) phụ thuộc trực tiếp vào các đặc tính của kênh truyền bên dưới: ví dụ kênh hoàn hảo chỉ cần rdt1.0, kênh có lỗi bit cần thêm checksum và ACK/NAK (rdt2.x), còn kênh vừa lỗi vừa mất gói cần thêm bộ định thời timeout (rdt3.0) hoặc cơ chế cửa sổ trượt (GBN, SR)."
       }
     ],
     "phan_5_tang_mang": [
@@ -7530,7 +7530,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Lớp E"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.161 (Phần 5: Tầng Mạng)."
+        "explanation": "Bốn bit đầu của byte đầu tiên là 1110 (giá trị thập phân 11100001₂ = 225, nằm trong dải 224–239), đây là dấu hiệu nhận biết địa chỉ IPv4 lớp D (dùng cho Multicast)."
       },
       {
         "id": 1162,
@@ -7547,7 +7547,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "172.25.11.1 và 172.26.11.2"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.162 (Phần 5: Tầng Mạng)."
+        "explanation": "Với Subnet Mask 255.255.255.0 (/24), hai máy tính liên thông trực tiếp khi có cùng 3 octet đầu (cùng NetID). Chỉ cặp 192.168.15.1 và 192.168.15.254 cùng thuộc mạng 192.168.15.0/24; các cặp còn lại đều khác nhau ở octet thứ 2 hoặc thứ 3."
       },
       {
         "id": 1163,
@@ -7564,7 +7564,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "8 mạng con, mỗi mạng con có 32 máy"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.163 (Phần 5: Tầng Mạng)."
+        "explanation": "Địa chỉ 192.64.10.0 thuộc lớp C (mặc định /24), chia /28 tức mượn 4 bit làm subnet (28 − 24 = 4) và còn 4 bit làm host (32 − 28 = 4). Số máy mỗi mạng con là 2⁴ − 2 = 14; theo quy ước truyền thống (RFC 950, bỏ 2 mạng con all-0 và all-1) thì số mạng con dùng được là 2⁴ − 2 = 14 (theo CIDR/RFC 1878 hiện đại là 2⁴ = 16)."
       },
       {
         "id": 1164,
@@ -7581,7 +7581,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "255.255.255.224"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.164 (Phần 5: Tầng Mạng)."
+        "explanation": "Mạng lớp B có mặt nạ mặc định 255.255.0.0 (/16). Theo quy ước truyền thống (RFC 950: số subnet dùng được = 2ⁿ − 2), để chia tối thiểu 3 mạng con cần mượn n = 3 bit (2³ − 2 = 6 ≥ 3, còn n = 2 chỉ cho 2² − 2 = 2 < 3); 3 bit mượn ở octet thứ 3 cho giá trị 11100000₂ = 224 → Subnet Mask là 255.255.224.0 (/19)."
       },
       {
         "id": 1165,
@@ -7615,7 +7615,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Từ 131.107.2.55 đến 131.107.2.126"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.166 (Phần 5: Tầng Mạng)."
+        "explanation": "Với prefix /28, kích thước mỗi mạng con là 2⁴ = 16 địa chỉ; do 48 ≤ 56 ≤ 63 nên mạng con chứa 131.107.2.56 có địa chỉ mạng 131.107.2.48, dải host dùng được từ 131.107.2.49 đến 131.107.2.62 và broadcast 131.107.2.63. Đáp án trong ngân hàng PTIT chọn C (131.107.2.48 đến 131.107.2.62; lưu ý chuẩn kỹ thuật thì .48 là địa chỉ mạng, toàn dải subnet là .48–.63 và dải host cấp phát là .49–.62)."
       },
       {
         "id": 1167,
@@ -7632,7 +7632,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "192.168.1.33/24"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.167 (Phần 5: Tầng Mạng)."
+        "explanation": "Với mặt nạ /24 (255.255.255.0), địa chỉ mạng của 192.168.1.10/24 là 192.168.1.0. Chỉ 192.168.1.33/24 có cùng 3 octet đầu nên thuộc cùng mạng con này (192.168.1.256/24 không hợp lệ vì giá trị mỗi octet tối đa là 255)."
       },
       {
         "id": 1168,
@@ -7649,7 +7649,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Địa chỉ của DHCP"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.168 (Phần 5: Tầng Mạng)."
+        "explanation": "Trong phân lớp địa chỉ IPv4 (classful addressing), lớp địa chỉ (A, B, C, D, E) được xác định dựa vào các bit đầu tiên — tương đương giá trị thập phân của octet (byte) đầu tiên (A: 0–127, B: 128–191, C: 192–223, D: 224–239, E: 240–255)."
       },
       {
         "id": 1169,
@@ -7666,7 +7666,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "255.255.255.248"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.169 (Phần 5: Tầng Mạng)."
+        "explanation": "Mạng lớp C mặc định có mặt nạ /24 (255.255.255.0). Để chia thành 5 mạng con cần mượn ít nhất n = 3 bit (2³ = 8 ≥ 5 và theo RFC 950 vẫn đạt 2³ − 2 = 6 ≥ 5); 3 bit cao nhất của octet thứ 4 bằng 1 (11100000₂ = 224) nên Subnet Mask cần dùng là 255.255.255.224 (/27)."
       },
       {
         "id": 1170,
@@ -7683,7 +7683,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "240.0.0.0 tới 255.255.255.255"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.170 (Phần 5: Tầng Mạng)."
+        "explanation": "Địa chỉ IPv4 lớp C bắt đầu bằng 3 bit 110, nên octet đầu có giá trị từ 11000000₂ = 192 đến 11011111₂ = 223, tương ứng dải 192.0.0.0 tới 223.255.255.255 (các phương án còn lại lần lượt là lớp D, lớp B và lớp E)."
       },
       {
         "id": 1171,
@@ -7700,7 +7700,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả các câu trên"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.171 (Phần 5: Tầng Mạng)."
+        "explanation": "192.168.1.2 là địa chỉ IPv4 unicast hợp lệ có thể gán cho host (thuộc dải Private lớp C). Trong khi đó, 230.20.30.40 thuộc lớp D (dành cho Multicast) và 255.255.255.255 là địa chỉ Limited Broadcast, không gán làm địa chỉ máy trạm."
       },
       {
         "id": 1172,
@@ -7717,7 +7717,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả đều sai"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.172 (Phần 5: Tầng Mạng)."
+        "explanation": "Prefix /28 tương ứng Subnet Mask 255.255.255.240 (bước nhảy 256 − 240 = 16). Thực hiện phép AND bit giữa octet cuối 39 (00100111₂) và 240 (11110000₂) thu được 32 (00100000₂), nên địa chỉ mạng là 192.168.5.32."
       },
       {
         "id": 1173,
@@ -7734,7 +7734,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "2<sup>42</sup>"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.173 (Phần 5: Tầng Mạng)."
+        "explanation": "Mỗi địa chỉ IPv4 có độ dài 32 bit (4 byte × 8 bit), do đó tổng không gian địa chỉ IPv4 là 2³² (khoảng 4,29 tỷ địa chỉ)."
       },
       {
         "id": 1174,
@@ -7751,7 +7751,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "2<sup>10</sup> / 2<sup>22</sup> – 2"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.174 (Phần 5: Tầng Mạng)."
+        "explanation": "Địa chỉ IPv4 lớp B có 2 bit đầu cố định là 10, phần NetID dài 16 bit nên còn 16 − 2 = 14 bit thay đổi → 2¹⁴ mạng. Phần HostID dài 16 bit, trừ đi địa chỉ mạng (all-0) và broadcast (all-1) → 2¹⁶ − 2 địa chỉ host sử dụng được mỗi mạng."
       },
       {
         "id": 1175,
@@ -7768,7 +7768,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Bellman-Ford"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.175 (Phần 5: Tầng Mạng)."
+        "explanation": "OSPF (Open Shortest Path First) là giao thức định tuyến theo trạng thái liên kết (Link State): các router trao đổi bản tin LSA để xây dựng bản đồ toàn mạng và chạy thuật toán Dijkstra tìm đường đi ngắn nhất."
       },
       {
         "id": 1176,
@@ -7785,7 +7785,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Bellman-Ford"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.176 (Phần 5: Tầng Mạng)."
+        "explanation": "RIP (Routing Information Protocol) thuộc nhóm giao thức định tuyến theo vectơ khoảng cách (Distance Vector Routing), sử dụng số bước nhảy (hop count, tối đa 15) làm metric và định kỳ trao đổi bảng định tuyến với các router láng giềng (dựa trên giải thuật nền Bellman-Ford)."
       },
       {
         "id": 1177,
@@ -7802,7 +7802,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Không xác định"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.177 (Phần 5: Tầng Mạng)."
+        "explanation": "ICMP (Internet Control Message Protocol) là giao thức tầng Mạng, không đi qua TCP hay UDP mà được đóng gói trực tiếp trong phần dữ liệu (payload) của gói tin IP (với trường Protocol = 1 trong IPv4 header)."
       },
       {
         "id": 1178,
@@ -7819,7 +7819,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "A và C đều đúng"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.178 (Phần 5: Tầng Mạng)."
+        "explanation": "Cả 192.168.1.2 (Private lớp C) và 10.20.30.40 (Private lớp A) đều là địa chỉ IPv4 unicast hợp lệ dùng để gán cho host; còn 255.255.255.254 thuộc lớp E (dải 240–255, dành riêng dự phòng/nghiên cứu) nên không dùng gán cho thiết bị mạng."
       },
       {
         "id": 1179,
@@ -7836,7 +7836,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Không câu nào đúng"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.179 (Phần 5: Tầng Mạng)."
+        "explanation": "Khi chia subnet phải chừa tối thiểu 2 bit cho phần HostID (để có ít nhất 2² − 2 = 2 host mỗi mạng con). Lớp C chỉ có 8 bit host, lớp B có 16 bit host (mượn 15 bit chỉ còn 1 bit host, không đủ); chỉ lớp A có 24 bit host nên cho phép mượn 15 bit (còn lại 9 bit host, tương ứng /23)."
       },
       {
         "id": 1180,
@@ -7853,7 +7853,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Cả B và C đều đúng"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.180 (Phần 5: Tầng Mạng)."
+        "explanation": "IP là giao thức cốt lõi của tầng Mạng (Internet Layer) trong mô hình TCP/IP, thực hiện đánh địa chỉ logic và chuyển tiếp gói tin. FTP thuộc tầng Ứng dụng, còn ARP thường được xếp vào tầng Liên kết dữ liệu/Truy nhập mạng (hoặc giao thoa giữa tầng 2 và 3 để ánh xạ IP sang MAC), nên đáp án chuẩn là IP."
       },
       {
         "id": 1181,
@@ -7870,7 +7870,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Lớp D"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.181 (Phần 5: Tầng Mạng)."
+        "explanation": "Trong giai đoạn phân bổ địa chỉ IPv4 theo lớp trước khi chuyển hẳn sang CIDR, phần lớn các dải địa chỉ đầu tiên mà APNIC cấp phát cho Việt Nam (như 203.162.x.x, 203.210.x.x, 202.x.x.x) đều có octet đầu trong khoảng 192–223, tức thuộc lớp C."
       },
       {
         "id": 1182,
@@ -7887,7 +7887,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Lớp D"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.182 (Phần 5: Tầng Mạng)."
+        "explanation": "Octet đầu tiên là 203, nằm trong dải 192–223 (3 bit đầu là 110), do đó địa chỉ 203.162.0.11 thuộc lớp C."
       },
       {
         "id": 1183,
@@ -7904,7 +7904,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Cả A và C đều đúng"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.183 (Phần 5: Tầng Mạng)."
+        "explanation": "Đơn vị dữ liệu giao thức (PDU) tại tầng Mạng được gọi là gói tin (Packet) hoặc gói dữ liệu IP (Datagram); còn Khung (Frame) là đơn vị dữ liệu của tầng Liên kết dữ liệu (Data Link Layer)."
       },
       {
         "id": 1184,
@@ -7921,7 +7921,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Yêu cầu kiểm soát luồng và kiểm soát lỗi"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.184 (Phần 5: Tầng Mạng)."
+        "explanation": "Đáp án đánh dấu trong Ngân hàng câu hỏi PTIT là A (Hướng liên kết). Lưu ý theo chuẩn RFC 791 và lý thuyết Mạng Máy Tính: giao thức IP thực tế là giao thức không liên kết (connectionless, đáp án B), hoạt động theo cơ chế nỗ lực tối đa (best-effort), không đảm bảo độ tin cậy và không kiểm soát luồng."
       },
       {
         "id": 1185,
@@ -7938,7 +7938,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Bit 1-2: 10, bit 3- 16: NetID, 17 - 32: HostID"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.185 (Phần 5: Tầng Mạng)."
+        "explanation": "Địa chỉ IPv4 lớp A dài 32 bit có bit 1 cố định bằng 0, 7 bit tiếp theo (bit 2–8) là phần NetID, và 24 bit cuối (bit 9–32) là phần HostID."
       },
       {
         "id": 1186,
@@ -7955,7 +7955,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Bit 1-2: 10, bit 3- 16: NetID, 17 - 32: HostID"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.186 (Phần 5: Tầng Mạng)."
+        "explanation": "Địa chỉ IPv4 lớp B dài 32 bit có 2 bit đầu (bit 1–2) cố định là 10, 14 bit tiếp theo (bit 3–16) là phần NetID, và 16 bit cuối (bit 17–32) là phần HostID."
       },
       {
         "id": 1187,
@@ -7972,7 +7972,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "192.168.0.33 =&gt; 192.168.0.62"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.187 (Phần 5: Tầng Mạng)."
+        "explanation": "Prefix /27 còn 32 − 27 = 5 bit cho phần host, nên kích thước mạng con là 2⁵ = 32 địa chỉ (từ 192.168.0.32 đến 192.168.0.63). Trừ địa chỉ mạng (.32) và địa chỉ broadcast (.63), dải địa chỉ host sử dụng được là 192.168.0.33 đến 192.168.0.62 (30 host)."
       },
       {
         "id": 1188,
@@ -7989,7 +7989,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Cả địa chỉ nguồn và địa chỉ đích"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.188 (Phần 5: Tầng Mạng)."
+        "explanation": "Phần tiêu đề (Header) của gói tin IP luôn chứa đầy đủ cả địa chỉ IP nguồn (Source IP) và địa chỉ IP đích (Destination IP) để các router định tuyến tới đúng đích và máy nhận biết địa chỉ gửi phản hồi."
       },
       {
         "id": 1189,
@@ -8006,7 +8006,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "ICMP"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.189 (Phần 5: Tầng Mạng)."
+        "explanation": "ICMP (Internet Control Message Protocol) là giao thức tầng Mạng được router và máy tính dùng để gửi thông điệp báo lỗi (như Destination Unreachable, Time Exceeded) cũng như chẩn đoán sự cố mạng."
       },
       {
         "id": 1190,
@@ -8023,7 +8023,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "X Windows"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.190 (Phần 5: Tầng Mạng)."
+        "explanation": "Đáp án đánh dấu trong Ngân hàng câu hỏi PTIT là C (SMTP). Lưu ý theo chuẩn RFC 792 và lý thuyết Mạng Máy Tính: công cụ dựa trên ICMP thực tế là Ping (đáp án B, dùng bản tin ICMP Echo Request/Echo Reply), còn SMTP là giao thức truyền thư chạy trên TCP cổng 25."
       },
       {
         "id": 1191,
@@ -8040,7 +8040,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả các phương án trên"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.191 (Phần 5: Tầng Mạng)."
+        "explanation": "Cả ba giải pháp đều giúp khắc phục tình trạng khan hiếm địa chỉ IPv4: IPv6 mở rộng không gian địa chỉ lên 128 bit, NAT cho phép nhiều máy nội bộ dùng chung IP Public, còn Subnet Mask (chia mạng con/VLSM) giúp phân bổ địa chỉ sát nhu cầu tránh lãng phí."
       },
       {
         "id": 1192,
@@ -8057,7 +8057,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Switch"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.192 (Phần 5: Tầng Mạng)."
+        "explanation": "RIP (Routing Information Protocol) là giao thức định tuyến động tầng Mạng dùng để trao đổi và cập nhật bảng định tuyến giữa các mạng, nên được triển khai trên thiết bị Router."
       },
       {
         "id": 1193,
@@ -8074,7 +8074,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "IP"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.193 (Phần 5: Tầng Mạng)."
+        "explanation": "IP thuộc tầng Mạng (Network Layer); trong khi đó TCP thuộc tầng Giao vận (Transport Layer), còn Telnet và FTP thuộc tầng Ứng dụng (Application Layer)."
       },
       {
         "id": 1194,
@@ -8091,7 +8091,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "192.168.1.96"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.194 (Phần 5: Tầng Mạng)."
+        "explanation": "Subnet Mask 255.255.255.224 (/27) có bước nhảy ở octet cuối là 256 − 224 = 32. Máy 192.168.1.1 nằm trong mạng con đầu tiên (192.168.1.0 đến 192.168.1.31), nên địa chỉ broadcast (địa chỉ cuối cùng của subnet) là 192.168.1.31."
       },
       {
         "id": 1195,
@@ -8108,7 +8108,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Application Layer"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.195 (Phần 5: Tầng Mạng)."
+        "explanation": "Router xử lý địa chỉ logic (IP) và quyết định đường đi cho gói tin giữa các mạng khác nhau, do đó hoạt động tại tầng Mạng (Network Layer – tầng 3) trong mô hình OSI."
       },
       {
         "id": 1196,
@@ -8125,7 +8125,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "2"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.196 (Phần 5: Tầng Mạng)."
+        "explanation": "Hub là thiết bị tầng Vật lý (tầng 1), chỉ khuếch đại và phát lại tín hiệu ra các cổng mà không cần địa chỉ IP. Do đó, trong 5 thiết bị này chỉ cần cấp 4 địa chỉ IP cho 4 máy tính (PC)."
       },
       {
         "id": 1197,
@@ -8142,7 +8142,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Connector"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.197 (Phần 5: Tầng Mạng)."
+        "explanation": "Router hoạt động ở tầng Mạng và chạy các giao thức định tuyến động (như OSPF, RIP) để duy trì bảng định tuyến cũng như trao đổi thông tin về hiện trạng kết nối toàn mạng; Repeater/Connector (tầng 1) và Bridge (tầng 2) không có chức năng này."
       },
       {
         "id": 1198,
@@ -8159,7 +8159,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Cả 3 đều đúng"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.198 (Phần 5: Tầng Mạng)."
+        "explanation": "Chức năng đặc trưng và cốt lõi của Router là định tuyến — chọn đường và chuyển tiếp gói tin giữa các mạng khác nhau dựa trên địa chỉ IP đích."
       },
       {
         "id": 1199,
@@ -8176,7 +8176,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Định tuyến cho các packet, chia nhỏ các Collision Domain nhưng không chia nhỏ các Broadcast Domain"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.199 (Phần 5: Tầng Mạng)."
+        "explanation": "Router liên kết nhiều mạng LAN khác nhau ở tầng 3, thực hiện định tuyến gói tin và mặc định chặn không cho gói tin broadcast đi qua giữa các cổng (tức chia nhỏ cả Broadcast Domain và Collision Domain)."
       },
       {
         "id": 1200,
@@ -8193,7 +8193,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Chia nhỏ packet thành các frame"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.200 (Phần 5: Tầng Mạng)."
+        "explanation": "Tầng Mạng (Network Layer) chịu trách nhiệm định địa chỉ logic và định tuyến — dựa trên địa chỉ IP đích trong gói tin để chọn đường đi thích hợp. Việc gửi lại gói mất thuộc tầng Giao vận (TCP), còn đóng gói thành frame thuộc tầng Liên kết dữ liệu."
       },
       {
         "id": 1201,
@@ -8210,7 +8210,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Cả A, B và C"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.201 (Phần 5: Tầng Mạng)."
+        "explanation": "Router là thiết bị tầng Mạng sử dụng địa chỉ IP đích và bảng định tuyến (routing table) để chuyển gói tin sang mạng kế tiếp trên đường đến đích; còn Bridge và Switch tầng 2 chuyển tiếp frame dựa trên địa chỉ MAC."
       },
       {
         "id": 1202,
@@ -8227,7 +8227,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "11011010 10101010 01010101 11110011"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.202 (Phần 5: Tầng Mạng)."
+        "explanation": "Địa chỉ IPv4 lớp A luôn có bit đầu tiên bằng 0 (octet đầu từ 0 đến 127). Chỉ phương án C có byte đầu bắt đầu bằng 0 (01111010₂ = 122); phương án A bắt đầu bằng 10 (lớp B), còn B và D bắt đầu bằng 110 (lớp C)."
       },
       {
         "id": 1203,
@@ -8244,7 +8244,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "16"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.203 (Phần 5: Tầng Mạng)."
+        "explanation": "Địa chỉ lớp B có mặt nạ mặc định /16 (255.255.0.0). Dùng netmask 255.255.240.0 (/20, vì 240 = 11110000₂) nghĩa là mượn 4 bit làm phần subnet, tạo ra 2⁴ = 16 mạng con sử dụng được theo chuẩn CIDR/RFC 1878."
       },
       {
         "id": 1204,
@@ -8261,7 +8261,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "203.5.6.7"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.204 (Phần 5: Tầng Mạng)."
+        "explanation": "Địa chỉ IPv4 lớp A có octet đầu nằm trong dải 1–126 (0–127). Chỉ 10.1.1.1 có octet đầu là 10 thuộc lớp A; 172.29.14.10 và 140.8.8.8 thuộc lớp B (128–191), còn 203.5.6.7 thuộc lớp C (192–223)."
       },
       {
         "id": 1205,
@@ -8278,7 +8278,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "4"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.205 (Phần 5: Tầng Mạng)."
+        "explanation": "Để đóng vai trò Router kết nối và định tuyến giữa hai mạng khác nhau, máy tính cần tối thiểu 2 giao diện mạng (NIC), mỗi giao diện thuộc một mạng và mang một địa chỉ IP riêng → cần ít nhất 2 địa chỉ IP."
       },
       {
         "id": 1206,
@@ -8295,7 +8295,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "A và B đều sai"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.206 (Phần 5: Tầng Mạng)."
+        "explanation": "Chức năng chính và mục đích cơ bản của Router là kết nối các mạng (network) khác nhau và định tuyến gói tin giữa chúng; việc chia nhỏ broadcast domain là đặc tính kỹ thuật đi kèm ở tầng 3 nên ngân hàng PTIT chọn đáp án A."
       },
       {
         "id": 1207,
@@ -8312,7 +8312,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "203.29.100.98/255.255.255.240"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.207 (Phần 5: Tầng Mạng)."
+        "explanation": "Mặt nạ 255.255.255.240 (/28) có bước nhảy 256 − 240 = 16. Ba địa chỉ A (.100), B (.110) và D (.98) đều có 3 octet đầu là 203.29.100 và thuộc cùng mạng con 203.29.100.96/28 (.96–.111); riêng C (203.29.103.113) khác cả octet thứ 3 (103) lẫn mạng con ở octet thứ 4 (203.29.103.112/28)."
       },
       {
         "id": 1208,
@@ -8346,7 +8346,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Là địa chỉ broadcast"
         ],
         "correct": 2,
-        "explanation": "Đáp án tô đỏ trong tài liệu Ngân hàng câu hỏi PTIT là C (Là địa chỉ riêng). Lưu ý chuẩn RFC 1918: dải Private IP lớp B thực tế là 172.16.0.0 – 172.31.255.255."
+        "explanation": "Đáp án đánh dấu trong Ngân hàng câu hỏi PTIT là C (Là địa chỉ riêng) theo cách loại trừ (octet đầu 172 thuộc lớp B, không phải lớp A/C và phần host 25.55 không phải broadcast). Lưu ý theo chuẩn RFC 1918: dải Private IP lớp B thực tế là 172.16.0.0 – 172.31.255.255, nên 172.200.25.55 thực chất là địa chỉ Public lớp B."
       },
       {
         "id": 1210,
@@ -8363,7 +8363,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Cả hai đều đúng"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.210 (Phần 5: Tầng Mạng)."
+        "explanation": "Gateway router (router biên của một hệ tự trị AS) phải chạy đồng thời cả thuật toán định tuyến nội vùng (Intra-routing như OSPF, RIP) để liên lạc bên trong AS và định tuyến liên vùng (Inter-routing như BGP) để kết nối với các AS bên ngoài."
       },
       {
         "id": 1211,
@@ -8380,7 +8380,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Không thực hiện chức năng nào ở trên"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.211 (Phần 5: Tầng Mạng)."
+        "explanation": "Router đảm nhiệm hai chức năng chính ở tầng Mạng: định tuyến (Routing — chạy các giao thức/thuật toán định tuyến để tính đường đi và xây dựng bảng chuyển tiếp) và chuyển tiếp (Forwarding — đẩy gói tin từ cổng vào sang cổng ra phù hợp)."
       },
       {
         "id": 1212,
@@ -8414,7 +8414,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Không là giá trị nào trong các trường hợp trên"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.213 (Phần 5: Tầng Mạng)."
+        "explanation": "Trong ký pháp CIDR (a.b.c.d/x), giá trị 23 đứng sau dấu '/' (prefix length) cho biết số bit đầu tiên dùng cho phần mạng/subnet (tương ứng Subnet Mask 255.255.254.0), còn 32 − 23 = 9 bit cuối thuộc phần hostID."
       },
       {
         "id": 1214,
@@ -8431,7 +8431,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "256 bit"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.214 (Phần 5: Tầng Mạng)."
+        "explanation": "IPv6 sử dụng địa chỉ có độ dài 128 bit (gấp 4 lần độ dài 32 bit của IPv4), tạo ra không gian 2¹²⁸ địa chỉ nhằm giải quyết triệt để tình trạng cạn kiệt địa chỉ IP."
       },
       {
         "id": 1215,
@@ -8448,7 +8448,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "50 byte"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.215 (Phần 5: Tầng Mạng)."
+        "explanation": "Gói tin IPv6 có phần tiêu đề cơ sở (Base Header) kích thước cố định 40 byte (gồm 8 trường cơ bản, trong đó địa chỉ nguồn và đích mỗi địa chỉ dài 16 byte), giúp router xử lý nhanh và đơn giản hơn so với tiêu đề độ dài biến thiên của IPv4."
       },
       {
         "id": 1216,
@@ -8465,7 +8465,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "1080::0008:0800:200C::417A"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.216 (Phần 5: Tầng Mạng)."
+        "explanation": "Địa chỉ IPv6 dài 128 bit được viết thành đúng 8 nhóm 16-bit (mỗi nhóm tối đa 4 chữ số thập lục phân) phân cách bởi dấu ':'. Chỉ đáp án A đủ 8 nhóm hợp lệ; B thiếu còn 7 nhóm, C dư thành 9 nhóm, còn D sai quy tắc vì dùng ký hiệu rút gọn '::' hai lần."
       },
       {
         "id": 1217,
@@ -8482,7 +8482,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Cả hai biểu diễn trên đều sai"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.217 (Phần 5: Tầng Mạng)."
+        "explanation": "Theo quy tắc rút gọn địa chỉ IPv6 (RFC 4291/5952), được phép bỏ các số 0 đứng đầu mỗi nhóm (0F68 → F68, 0000 → 0, cho ra A) và thay một chuỗi các nhóm toàn 0 liên tiếp bằng ký hiệu '::' duy nhất (cho ra B), nên cả hai biểu diễn đều đúng."
       }
     ],
     "phan_6_lien_ket_vat_ly": [
@@ -8501,7 +8501,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Transport"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.218 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Trong mô hình OSI, đơn vị dữ liệu giao thức (PDU) ở tầng Liên kết dữ liệu (Data Link) được gọi là Frame (khung dữ liệu). Ở các tầng khác tương ứng: Physical là Bit, Network là Packet (gói tin), và Transport là Segment/Datagram."
       },
       {
         "id": 1219,
@@ -8518,7 +8518,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tầng phiên"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.219 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Tầng liên kết dữ liệu (Data Link Layer) chịu trách nhiệm đóng khung (framing), phát hiện/kiểm soát lỗi (như CRC, Parity) và kiểm soát luồng (flow control) giữa hai nút mạng kề nhau trên cùng một liên kết vật lý."
       },
       {
         "id": 1220,
@@ -8535,7 +8535,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "TCP"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.220 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "ARP (Address Resolution Protocol) là giao thức phân giải địa chỉ IP (tầng mạng) sang địa chỉ vật lý MAC (tầng liên kết dữ liệu) tương ứng trong cùng một mạng cục bộ. Ngược lại, RARP chuyển từ MAC sang IP, ICMP dùng để báo lỗi/chẩn đoán mạng, còn TCP là giao thức truyền tải tin cậy."
       },
       {
         "id": 1221,
@@ -8552,7 +8552,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Host gửi thông điệp \"DHCP request\" --&gt; DHCP server đáp ứng với \"DHCP offer\" --&gt; host broadcasts thông điệp \"DHCP discover\" --&gt; DHCP server gửi \"DHCP ack\""
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.221 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Giao thức DHCP cấp phát địa chỉ IP tự động theo quy trình 4 bước DORA: Client gửi broadcast DHCP Discover để tìm máy chủ → DHCP Server phản hồi DHCP Offer đề xuất IP → Client gửi DHCP Request xác nhận chọn IP → Server gửi DHCP ACK hoàn tất cấp phát."
       },
       {
         "id": 1222,
@@ -8569,7 +8569,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Lai ghép BUS-STAR"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.222 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Đáp án ngân hàng PTIT đánh dấu phương án C (Vòng - RING). Lưu ý về mặt lý thuyết chuẩn: CSMA/CD là phương pháp truy nhập ngẫu nhiên của mạng Ethernet (IEEE 802.3), vốn hoạt động trên cấu trúc hình BUS (đường trục dùng chung), trong khi mạng hình Vòng (RING) thường sử dụng cơ chế chuyển thẻ bài (Token Ring)."
       },
       {
         "id": 1223,
@@ -8586,7 +8586,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Collision Sense Multiple Access/ Carrier Detection"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.223 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "CSMA/CD là viết tắt của Carrier Sense Multiple Access with Collision Detection (Đa truy nhập cảm nhận sóng mang có phát hiện xung đột). Các nút mạng sẽ lắng nghe đường truyền trước khi gửi và phát hiện va chạm trong quá trình truyền để dừng lại, chờ thời gian ngẫu nhiên rồi truyền lại."
       },
       {
         "id": 1224,
@@ -8603,7 +8603,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả các câu trên đều sai"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.224 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Địa chỉ MAC có độ dài 48 bit (6 byte), trong đó 3 byte đầu (24 bit) là mã OUI (Organizationally Unique Identifier) do tổ chức IEEE cấp phát để định danh nhà sản xuất card mạng (NIC). Ba byte sau do chính nhà sản xuất gán duy nhất cho từng thiết bị."
       },
       {
         "id": 1225,
@@ -8620,7 +8620,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Hub"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.225 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Router hoạt động ở tầng Mạng (Layer 3), có chức năng kết nối các mạng khác nhau và phân tách miền quảng bá (Broadcast Domain) vì mặc định nó không chuyển tiếp gói tin broadcast sang mạng khác. Ngược lại, Hub, Bridge và Switch (mặc định không chia VLAN) đều chuyển tiếp lưu lượng broadcast ra tất cả các cổng khác."
       },
       {
         "id": 1226,
@@ -8637,7 +8637,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "00-00-12-34-FE-AA"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.226 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Địa chỉ MAC gồm 48 bit, biểu diễn bằng 12 chữ số hệ thập lục phân (0–9, A–F) chia thành 6 cặp byte như 00-00-12-34-FE-AA. Các phương án khác sai vì 192.201.63.251 là địa chỉ IPv4, 0000.1234.FEG chứa ký tự G không hợp lệ và thiếu ký tự, còn 19-22-01-63-25 chỉ có 5 byte."
       },
       {
         "id": 1227,
@@ -8654,7 +8654,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả đều sai"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.227 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Trong phân loại giao thức đa truy cập (MAC protocols), CSMA/CD thuộc nhóm truy cập ngẫu nhiên (random access), tương tự ALOHA và CSMA/CA. Các nút truyền bất kỳ lúc nào thấy đường truyền rỗi và xử lý khi có va chạm, khác với phân chia kênh (TDMA/FDMA/CDMA) hay lần lượt (Polling, Token Passing)."
       },
       {
         "id": 1228,
@@ -8671,7 +8671,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Token BUS"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.228 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "CSMA/CD (Carrier Sense Multiple Access/Collision Detection) thực hiện cảm nhận sóng mang (Carrier Sense) để lắng nghe xem đường truyền có đang rỗi hay không trước khi phát dữ liệu. Lưu ý: Về mặt lý thuyết, CSMA/CA (dùng trong mạng không dây 802.11) cũng có bước lắng nghe đường truyền (CS), nhưng ngân hàng PTIT chọn CSMA/CD làm đáp án chuẩn cho mạng Ethernet có dây."
       },
       {
         "id": 1229,
@@ -8688,7 +8688,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Token Ring"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.229 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "IEEE 802.3 là bộ chuẩn đặc tả tầng vật lý và tầng con MAC cho mạng cục bộ Ethernet sử dụng cơ chế CSMA/CD. Trong họ chuẩn IEEE 802, 802.2 là tầng con LLC, 802.4 là Token Bus và 802.5 là Token Ring."
       },
       {
         "id": 1230,
@@ -8705,7 +8705,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "00-C0-9F-C3-27-F6"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.230 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Địa chỉ MAC được biểu diễn ở hệ cơ số 16 (hexadecimal), chỉ gồm các ký tự từ 0–9 và A–F. Chuỗi 00-4G-43-26-36-0D chứa ký tự G không thuộc hệ thập lục phân nên không phải là địa chỉ MAC hợp lệ."
       },
       {
         "id": 1231,
@@ -8722,7 +8722,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Kết nối nhiều máy tính lại với nhau để tạo thành một nhánh LAN (segment)"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.231 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Hub hoạt động ở tầng Vật lý (Layer 1), thực chất là một bộ lặp nhiều cổng (multi-port repeater) có khả năng tái tạo/khuếch đại tín hiệu nhận được rồi phát ra tất cả các cổng còn lại, giúp kéo dài nhánh LAN. Lưu ý: Hub cũng dùng để kết nối nhiều máy tính vào chung một nhánh LAN (phương án D), tuy nhiên đáp án chuẩn trong ngân hàng PTIT chọn phương án A nhấn mạnh vai trò khuếch đại tín hiệu của Active Hub."
       },
       {
         "id": 1232,
@@ -8739,7 +8739,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Router sẽ gửi tiếp yêu cầu (ARP request) tới subnet của Z và lúc đó Z có thể trả lời A"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.232 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Khi router có bật tính năng Proxy ARP và biết đường đi tới subnet chứa máy Z, router sẽ thay mặt Z phản hồi ARP Reply chứa địa chỉ MAC của chính cổng router đó để nhận gói tin từ A rồi định tuyến chuyển tiếp đến Z. Lưu ý: Nếu router không bật Proxy ARP, gói tin ARP Request (broadcast) sẽ bị chặn tại router và không có phản hồi (trên thực tế, khi gửi gói tin khác subnet, máy A thường chủ động gửi ARP Request hỏi MAC của Default Gateway thay vì hỏi trực tiếp Z)."
       },
       {
         "id": 1233,
@@ -8756,7 +8756,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Các Router gần nhất nhận được yêu cầu (ARP request) sẽ trả lời A với địa chỉ MAC của B hoặc sẽ gửi tiếp yêu cầu này tới các router khác (forwards the request to another router)"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.233 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Gói tin ARP Request được gửi ở chế độ quảng bá (broadcast, địa chỉ MAC đích FF-FF-FF-FF-FF-FF) nên mọi thiết bị trong cùng mạng LAN đều nhận được. Tuy nhiên, chỉ máy B có địa chỉ IP khớp với IP cần tìm mới gửi lại gói tin ARP Reply (unicast) chứa địa chỉ MAC của chính nó cho máy A."
       },
       {
         "id": 1234,
@@ -8773,7 +8773,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tầng giao vận"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.234 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Việc ánh xạ từ địa chỉ logic (IP) sang địa chỉ vật lý (MAC) được thực hiện thông qua giao thức ARP, hoạt động tại ranh giới giữa tầng mạng và tầng liên kết dữ liệu nhằm phục vụ việc đóng gói frame ở tầng Liên kết dữ liệu (Layer 2). Do đó theo phân loại của học phần Mạng Máy Tính, trách nhiệm này thuộc tầng Liên kết dữ liệu."
       },
       {
         "id": 1235,
@@ -8790,7 +8790,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Câu A và B đều đúng"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.235 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Tầng liên kết dữ liệu có nhiệm vụ cơ bản là đóng gói datagram từ tầng mạng vào các khung (Frame) để truyền qua liên kết vật lý. Lưu ý: Đáp án ngân hàng PTIT chọn D (cả A và B), tuy nhiên theo chuẩn mô hình OSI chặt chẽ, việc mã hóa các bit thành tín hiệu vật lý (phương án B) thuộc trách nhiệm của tầng Vật lý (Physical Layer), còn phương án A mới là dịch vụ đặc trưng của tầng Liên kết dữ liệu."
       },
       {
         "id": 1236,
@@ -8807,7 +8807,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Không xác định lỗi trong chuỗi nhận được"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.236 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Quy tắc sử dụng bit chẵn lẻ lẻ (odd parity) yêu cầu tổng số bit 1 phải là số lẻ. Chuỗi nhận được 1000101010001 có tổng cộng 5 bit 1 (là số lẻ) nên thỏa mãn kiểm tra parity và không phát hiện thấy lỗi; tuy nhiên, 1 bit kiểm tra chẵn lẻ không thể phát hiện trường hợp xảy ra số chẵn lỗi bit (2, 4,... bit bị đảo), nên không thể khẳng định chắc chắn chuỗi đúng hoàn toàn mà chỉ kết luận là không xác định (không phát hiện) được lỗi."
       },
       {
         "id": 1237,
@@ -8824,7 +8824,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Vận chuyển"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.237 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Switch (thiết bị chuyển mạch Layer 2 tiêu chuẩn) hoạt động ở tầng Liên kết dữ liệu (Data Link Layer) của mô hình OSI, sử dụng địa chỉ MAC và bảng chuyển mạch (MAC table) để chuyển tiếp frame chính xác tới cổng đích."
       },
       {
         "id": 1238,
@@ -8841,7 +8841,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "TDMA"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.238 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Công nghệ mạng cục bộ Ethernet (chuẩn IEEE 802.3) sử dụng phương pháp đa truy nhập cảm nhận sóng mang có phát hiện xung đột CSMA/CD để điều phối các nút cùng chia sẻ môi trường truyền dẫn."
       },
       {
         "id": 1239,
@@ -8858,7 +8858,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Sử dụng địa chỉ IP và hoạt động tại tầng Network của mô hình OSI"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.239 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Switch tiêu chuẩn hoạt động tại tầng Liên kết dữ liệu (Data Link Layer - Layer 2) của mô hình OSI. Nó học và tra cứu địa chỉ vật lý (địa chỉ MAC) để quyết định cổng chuyển tiếp cho từng frame dữ liệu."
       },
       {
         "id": 1240,
@@ -8875,7 +8875,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Cả A và C đúng"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.240 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Khi hai hoặc nhiều thiết bị truyền dữ liệu đồng thời trên cùng một miền xung đột (collision domain), tín hiệu điện chồng lấn lên nhau làm dữ liệu của các frame bị biến dạng và phá hỏng. Khi phát hiện xung đột (CSMA/CD), các thiết bị phát sẽ ngừng truyền, phát tín hiệu Jam và chờ một khoảng thời gian ngẫu nhiên (thuật toán Binary Exponential Backoff) trước khi truyền lại."
       },
       {
         "id": 1241,
@@ -8892,7 +8892,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả các câu trên"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.241 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Ethernet là công nghệ LAN tiêu biểu sử dụng cơ chế truy nhập ngẫu nhiên CSMA/CD. Trong khi đó, Token Ring (IEEE 802.5) và FDDI đều sử dụng cơ chế chuyển thẻ bài (Token Passing) theo kiểu truy cập lần lượt để tránh xung đột."
       },
       {
         "id": 1242,
@@ -8909,7 +8909,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Transceiver"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.242 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Switch phân chia mạng thành các miền xung đột (Collision Domain) riêng biệt trên từng cổng (mỗi cổng của Switch là một miền xung đột độc lập) và hỗ trợ truyền song công (full-duplex), giúp giảm thiểu hoặc loại bỏ hoàn toàn xung đột. Ngược lại, Hub đặt tất cả các cổng vào chung một miền xung đột duy nhất."
       },
       {
         "id": 1243,
@@ -8926,7 +8926,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Card mạng (NIC)"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.243 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Switch (và Bridge) hoạt động ở tầng 2 có khả năng lọc frame theo địa chỉ MAC và cô lập từng cổng thành một miền xung đột riêng, nhờ đó hạn chế tối đa sự đụng độ gói tin. Repeater và Hub là thiết bị tầng 1 nên chỉ khuếch đại tín hiệu và vẫn gộp chung tất cả vào một miền xung đột."
       },
       {
         "id": 1244,
@@ -8943,7 +8943,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả đều sai"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.244 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Chuỗi 00-08-ac-41-5d-9f gồm 6 nhóm, mỗi nhóm 2 chữ số hệ thập lục phân (tương đương 48 bit = 6 byte), đúng định dạng chuẩn của địa chỉ vật lý MAC (Ethernet)."
       },
       {
         "id": 1245,
@@ -8960,7 +8960,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Subnetwork address"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.245 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Khi nhận một frame, Switch đọc địa chỉ MAC nguồn (Source MAC) để học và cập nhật bảng chuyển mạch, sau đó tra cứu địa chỉ MAC đích (Destination MAC) trong bảng MAC để quyết định chuyển tiếp frame ra cổng (port) tương ứng."
       },
       {
         "id": 1246,
@@ -8977,7 +8977,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tạo đường truyền tin cậy"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.246 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Đóng gói datagram từ tầng mạng vào các khung dữ liệu (Framing) bằng cách thêm header và trailer tầng 2 là dịch vụ cốt lõi mà tầng liên kết dữ liệu bắt buộc phải cung cấp. Trong khi đó, định tuyến thuộc tầng mạng, mã hóa bit thành tín hiệu vật lý thuộc tầng vật lý, còn truyền tin cậy chỉ là dịch vụ tùy chọn (không bắt buộc trên mọi giao thức tầng 2 như Ethernet)."
       },
       {
         "id": 1247,
@@ -8994,7 +8994,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "4"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.247 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Mỗi cổng (interface) của router kết nối vào một mạng LAN (subnet) riêng biệt và cần có một địa chỉ IP/MAC độc lập. Do đó, để nối 2 LAN segment khác nhau, máy tính đóng vai trò router cần tối thiểu 2 card mạng (NIC), mỗi card nối với một segment."
       },
       {
         "id": 1248,
@@ -9011,7 +9011,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả đều đúng"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.248 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Địa chỉ MAC (Media Access Control) là địa chỉ vật lý dài 48 bit, được nhà sản xuất ghi cố định sẵn vào bộ nhớ ROM trên card mạng (NIC) ngay từ khi xuất xưởng để định danh duy nhất cho thiết bị ở tầng liên kết dữ liệu."
       },
       {
         "id": 1249,
@@ -9028,7 +9028,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "ATM"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.249 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "ATM (Asynchronous Transfer Mode) sử dụng các tế bào (cell) có độ dài cố định là 53 byte nhằm tối ưu hóa tốc độ chuyển mạch bằng phần cứng và giảm độ trễ biến thiên (jitter). Ngược lại, X.25 và Frame Relay sử dụng khung dữ liệu có độ dài thay đổi."
       },
       {
         "id": 1250,
@@ -9045,7 +9045,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "1500 byte"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.250 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Mỗi tế bào (cell) trong công nghệ chuyển mạch ATM có kích thước cố định chính xác là 53 byte, bao gồm 5 byte phần tiêu đề (header) chứa thông tin định tuyến/điều khiển và 48 byte phần tải dữ liệu (payload)."
       },
       {
         "id": 1251,
@@ -9062,7 +9062,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "155 Mbps đến 622 Mbps"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.251 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Trong các triển khai mạng đường trục tiêu chuẩn (trên nền SONET/SDH), công nghệ ATM phổ biến hoạt động ở mức tốc độ từ 155 Mbps (OC-3/STM-1) đến 622 Mbps (OC-12/STM-4), đáp ứng truyền tải đồng thời dữ liệu, thoại và video tốc độ cao."
       },
       {
         "id": 1252,
@@ -9079,7 +9079,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "ARP và RARP"
         ],
         "correct": 0,
-        "explanation": "Chuẩn IEEE 802 chia tầng Liên kết dữ liệu (Data Link Layer) thành 2 tầng con: LLC (Logical Link Control) và MAC (Media Access Control)."
+        "explanation": "Chuẩn IEEE 802 chia tầng Liên kết dữ liệu (Data Link Layer) thành 2 tầng con: LLC (Logical Link Control - IEEE 802.2) giao tiếp với tầng mạng và quản lý liên kết logic, cùng MAC (Media Access Control) phụ trách định địa chỉ vật lý và điều khiển truy nhập môi trường truyền."
       },
       {
         "id": 1253,
@@ -9096,7 +9096,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "100BaseT"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.253 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Fast Ethernet (chuẩn IEEE 802.3u) hoạt động ở tốc độ 100 Mbps và thường được gọi chung là 100Base-T (dạng phổ biến nhất chạy trên cáp xoắn đôi). Lưu ý: 100Base-FX cũng là một biến thể của Fast Ethernet dùng cáp quang, trong khi 10Base-T chỉ đạt 10 Mbps (Ethernet chuẩn)."
       },
       {
         "id": 1254,
@@ -9113,7 +9113,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "10 Gbps"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.254 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Trong quy ước đặt tên chuẩn Ethernet (<tốc độ>Base-<môi trường>), tiền tố 1000 biểu thị tốc độ truyền dữ liệu là 1000 Mbps (tức 1 Gbps - Gigabit Ethernet), còn Base là truyền băng tần cơ sở (baseband). Lưu ý: Với Gigabit Ethernet cáp quang theo chuẩn IEEE 802.3z thường ký hiệu là 1000Base-SX hoặc 1000Base-LX (câu hỏi gọi là 1000Base-FX theo cách gộp chuẩn cáp quang)."
       },
       {
         "id": 1255,
@@ -9130,7 +9130,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "10.000 Mbps"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.255 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Fast Ethernet (chuẩn IEEE 802.3u) nâng tốc độ truyền dữ liệu cơ bản của Ethernet tiêu chuẩn (10 Mbps) lên gấp 10 lần, đạt 100 Mbps. Các mức 1.000 Mbps và 10.000 Mbps lần lượt thuộc Gigabit Ethernet và 10 Gigabit Ethernet."
       },
       {
         "id": 1256,
@@ -9147,7 +9147,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "2/54 Mbps"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.256 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Trong họ chuẩn mạng không dây Wi-Fi IEEE 802.11 cùng hoạt động ở băng tần 2,4 GHz, chuẩn 802.11b đạt tốc độ tối đa 11 Mbps (kỹ thuật DSSS), còn chuẩn 802.11g nâng tốc độ tối đa lên 54 Mbps (nhờ kỹ thuật điều chế OFDM)."
       },
       {
         "id": 1257,
@@ -9164,7 +9164,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "2,5 Ghz"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.257 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Chuẩn mạng không dây IEEE 802.11g hoạt động trên băng tần công nghiệp không cần cấp phép (ISM) 2,4 GHz, giúp tương thích ngược với chuẩn 802.11b. Trong khi đó, chuẩn 802.11a hoạt động ở băng tần 5 GHz."
       },
       {
         "id": 1258,
@@ -9181,7 +9181,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Chuyên dụng (thuê bao)"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.258 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Đường truyền quay số (Dial-up) sử dụng trực tiếp hạ tầng mạng điện thoại chuyển mạch công cộng (PSTN) vốn được thiết kế cho tín hiệu âm thoại tương tự, trong đó modem thực hiện điều chế/giải điều chế giữa tín hiệu số và tín hiệu tương tự."
       },
       {
         "id": 1259,
@@ -9198,7 +9198,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả đều sai"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.259 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Proxy Server hoạt động như một máy chủ trung gian đại diện cho một nhóm máy khách (client) trong mạng nội bộ gửi yêu cầu truy cập dịch vụ (như HTTP/Web) ra bên ngoài Internet và nhận kết quả trả về. Cơ chế này giúp ẩn danh IP thật, lọc truy cập và tăng tốc độ nhờ bộ nhớ đệm (caching)."
       },
       {
         "id": 1260,
@@ -9215,7 +9215,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Card"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.260 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Trình điều khiển (driver) là một chương trình phần mềm trung gian giúp hệ điều hành giao tiếp, nhận diện và điều khiển hoạt động của các thiết bị phần cứng (như card mạng NIC, máy in, card đồ họa)."
       },
       {
         "id": 1261,
@@ -9232,7 +9232,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả phương án trên"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.261 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Đáp án ngân hàng PTIT đánh dấu phương án D (Tất cả phương án trên). Lưu ý về mặt lý thuyết chuẩn: Trong 3 giao thức trên, chỉ có TCP/IP là giao thức có khả năng định tuyến (routable) để hoạt động trên mạng diện rộng WAN, còn NetBEUI và DLC là các giao thức không định tuyến (non-routable), vốn chỉ dùng trong phạm vi mạng cục bộ LAN."
       },
       {
         "id": 1262,
@@ -9249,7 +9249,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.262 (Phần 6: Tầng Liên Kết & Vật Lý)."
+        "explanation": "Cả TCP/IP (bộ giao thức chuẩn hiện đại), IPX/SPX (của Novell NetWare trước đây) và NetBEUI (của Microsoft/IBM cho mạng nội bộ nhỏ) đều là các bộ giao thức từng được thiết kế và sử dụng rộng rãi để truyền thông trong mô hình mạng cục bộ LAN."
       }
     ],
     "phan_7_an_toan_bao_mat": [
@@ -9268,7 +9268,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Chống nghe trộm thông tin."
         ],
         "correct": 1,
-        "explanation": "Mạng máy tính có đặc điểm là nhiều người dùng cùng khai thác và tài nguyên phân tán về mặt vật lý nên việc bảo vệ tài nguyên thông tin là rất cần thiết và cấp bách."
+        "explanation": "Mạng máy tính có đặc điểm là nhiều người dùng cùng khai thác đồng thời và các tài nguyên phân tán về mặt vật lý, làm tăng nguy cơ truy cập trái phép hoặc rò rỉ dữ liệu, nên việc bảo vệ tài nguyên thông tin là rất cần thiết và cấp bách."
       },
       {
         "id": 1264,
@@ -9285,7 +9285,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Kho dữ liệu"
         ],
         "correct": 1,
-        "explanation": "An toàn mạng bao hàm việc bảo vệ và đảm bảo an toàn cho toàn bộ tài nguyên của mạng (bao gồm phần cứng, phần mềm và dữ liệu)."
+        "explanation": "An toàn mạng bao hàm việc bảo vệ và đảm bảo an toàn cho toàn bộ tài nguyên của mạng (bao gồm cả phần cứng, phần mềm, dịch vụ và kho dữ liệu), không chỉ giới hạn ở một thành phần đơn lẻ."
       },
       {
         "id": 1265,
@@ -9302,7 +9302,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Từ chối dịch vụ"
         ],
         "correct": 2,
-        "explanation": "Theo giáo trình Mạng máy tính PTIT, vi phạm an toàn thông tin được hiểu là hành vi làm thay đổi nội dung thông tin và luồng thông tin truyền trên mạng."
+        "explanation": "Theo giáo trình Mạng máy tính PTIT, vi phạm an toàn thông tin được hiểu là hành vi can thiệp làm thay đổi nội dung thông tin (sửa đổi, giả mạo, tiết lộ) và luồng thông tin truyền trên mạng."
       },
       {
         "id": 1266,
@@ -9319,7 +9319,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Không được quyền truy xuất"
         ],
         "correct": 0,
-        "explanation": "Mật mã (Encryption) là quá trình chuyển đổi thông tin từ bản rõ (plaintext) sang dạng mã hóa (ciphertext) để bảo vệ tính bí mật."
+        "explanation": "Mật mã (Encryption) là quá trình sử dụng thuật toán và khóa để chuyển đổi thông tin từ bản rõ (plaintext) sang dạng mã hóa / bản mã (ciphertext), giúp bảo vệ tính bí mật khi truyền trên môi trường mạng."
       },
       {
         "id": 1267,
@@ -9336,7 +9336,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Gián điệp"
         ],
         "correct": 0,
-        "explanation": "Firewall (Tường lửa) là hệ thống kiểm soát lưu lượng mạng, ngăn chặn các truy cập/đột nhập bất hợp pháp từ bên ngoài vào hệ thống mạng nội bộ."
+        "explanation": "Firewall (Tường lửa) là hệ thống kiểm soát lưu lượng mạng giữa mạng nội bộ và mạng bên ngoài dựa trên tập luật bảo mật, nhằm ngăn chặn các truy cập và đột nhập bất hợp pháp từ bên ngoài vào hệ thống."
       },
       {
         "id": 1268,
@@ -9353,7 +9353,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả đều đúng"
         ],
         "correct": 0,
-        "explanation": "Bộ lọc gói (packet filter) trên firewall có thể lọc cờ TCP (chặn các gói SYN không có ACK từ bên ngoài vào), đảm bảo chỉ các máy tính bên trong mới có thể khởi tạo kết nối TCP ra bên ngoài."
+        "explanation": "Bộ lọc gói tin (packet filter) trên firewall có thể lọc theo cờ TCP trong header (chặn các gói có SYN=1, ACK=0 đi từ ngoài vào), đảm bảo chỉ các máy tính phía trong mới có khả năng khởi tạo kết nối TCP ra bên ngoài mạng."
       },
       {
         "id": 1269,
@@ -9370,7 +9370,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Các dịch vụ phải có khả năng truy nhập và sẵn sàng với người dùng"
         ],
         "correct": 1,
-        "explanation": "Chứng thực (Authentication) là cơ chế giúp người gửi và người nhận xác minh và nhận ra đúng danh tính của nhau."
+        "explanation": "Chứng thực (Authentication) là cơ chế giúp người gửi và người nhận xác minh và nhận ra đúng danh tính của nhau, ngăn chặn giả mạo (còn A là tính bí mật, C là tính toàn vẹn, D là tính sẵn sàng)."
       },
       {
         "id": 1270,
@@ -9387,7 +9387,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Các dịch vụ phải có khả năng truy nhập và sẵn sàng với người dùng"
         ],
         "correct": 2,
-        "explanation": "Tính toàn vẹn thông điệp (Message Integrity) đảm bảo rằng dữ liệu/thông điệp không bị sửa đổi trái phép trong quá trình truyền."
+        "explanation": "Sự toàn vẹn thông điệp (Message Integrity) đảm bảo rằng dữ liệu/thông điệp không bị sửa đổi trái phép trong quá trình truyền (thường được kiểm chứng bằng hàm băm mật mã, mã MAC hoặc chữ ký số)."
       },
       {
         "id": 1271,
@@ -9404,7 +9404,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả các phương án trên đều sai"
         ],
         "correct": 0,
-        "explanation": "DES (Data Encryption Standard) là thuật toán mã hóa khóa đối xứng (Symmetric Key Encryption), dùng chung một khóa bí mật cho cả mã hóa và giải mã."
+        "explanation": "DES (Data Encryption Standard) là thuật toán mã hóa khối khóa đối xứng (Symmetric Key Encryption), sử dụng chung một khóa bí mật (56 bit hiệu dụng) cho cả quá trình mã hóa và giải mã."
       },
       {
         "id": 1272,
@@ -9421,7 +9421,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả các phương án trên đều sai"
         ],
         "correct": 1,
-        "explanation": "RSA là thuật toán mã hóa khóa công khai / bất đối xứng (Public-Key Cryptography) nổi tiếng nhất, sử dụng cặp khóa công khai và khóa bí mật."
+        "explanation": "RSA là thuật toán mã hóa khóa công khai / bất đối xứng (Public-Key Cryptography) phổ biến nhất, sử dụng cặp khóa khác nhau gồm khóa công khai (public key) và khóa bí mật (private key) dựa trên độ khó của bài toán phân tích thừa số nguyên tố lớn."
       }
     ],
     "phan_8_cong_cu_mang": [
@@ -9440,7 +9440,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Kiểm tra lỗi mạng"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.273 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+        "explanation": "Lệnh `ipconfig` trên Windows dùng để hiển thị trạng thái cấu hình TCP/IP của các card mạng trên máy tính (như địa chỉ IP, Subnet Mask, Default Gateway; thêm tham số `/all` để xem cả địa chỉ MAC và DNS Server)."
       },
       {
         "id": 1274,
@@ -9457,7 +9457,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Kiểm tra lỗi mạng"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.274 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+        "explanation": "Lệnh `tracert` (Traceroute trên Windows) dùng để truy vết đường đi của gói tin từ máy nguồn đến đích, liệt kê danh sách các router/nút mạng trung gian (hop) cùng thời gian trễ qua từng chặng."
       },
       {
         "id": 1275,
@@ -9474,7 +9474,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Liệt kê tất cả các kết nối vào ra máy tính"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.275 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+        "explanation": "Lệnh `netstat` (Network Statistics) dùng để liệt kê tất cả các kết nối TCP/UDP đang hoạt động vào ra máy tính, các cổng đang lắng nghe (LISTENING), cũng như bảng định tuyến và thống kê giao thức."
       },
       {
         "id": 1276,
@@ -9491,7 +9491,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "ip là địa chỉ IP của thiết bị nguồn, host là tên thiết bị đầu cuối, port là cổng nguồn"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.276 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+        "explanation": "Trong cú pháp `telnet ip/host port`, `ip` hoặc `host` là địa chỉ IP hoặc tên miền của thiết bị đầu cuối (máy đích cần truy nhập từ xa), còn `port` là số cổng TCP để giao tiếp với dịch vụ trên thiết bị đích đó (mặc định là cổng 23 nếu không chỉ định)."
       },
       {
         "id": 1277,
@@ -9508,7 +9508,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Truy nhập từ xa"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.277 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+        "explanation": "Wireshark là công cụ bắt gói tin (packet sniffer) và phân tích giao thức mạng (protocol analyzer), cho phép kiểm tra chi tiết từng trường header và dữ liệu của gói tin lưu thông qua card mạng để chẩn đoán, giải quyết sự cố mạng."
       },
       {
         "id": 1278,
@@ -9525,7 +9525,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Ipconfig"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.278 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+        "explanation": "Đầu ra hiển thị các dòng `Reply from ...`, kích thước `byte=32`, độ trễ `time=...ms`, `TTL` cùng thống kê số gói Sent/Received/Lost (mặc định gửi 4 gói ICMP Echo Request trên Windows) là kết quả đặc trưng của lệnh `ping`."
       },
       {
         "id": 1279,
@@ -9542,7 +9542,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Ipconfig"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.279 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+        "explanation": "Bảng liệt kê các cột `Proto`, `Local Address`, `Foreign Address` và `State` (như `LISTENING`, `ESTABLISHED`) là kết quả đặc trưng của lệnh `netstat` (ví dụ `netstat -a`) khi kiểm tra các cổng và kết nối mạng đang mở."
       },
       {
         "id": 1280,
@@ -9559,7 +9559,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Wireshark"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.280 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+        "explanation": "Cấu trúc phân tích gói tin dạng cây theo từng tầng giao thức (`Frame` -> `Ethernet II` -> `Internet Protocol` -> `User Datagram Protocol` -> `NetBIOS`) là giao diện đặc trưng của khung Packet Details trong công cụ Wireshark."
       },
       {
         "id": 1281,
@@ -9576,7 +9576,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Netstat"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.281 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+        "explanation": "Kết quả liệt kê lần lượt từng chặng trung gian (hop 1, 2, 3...) kèm 3 giá trị thời gian khứ hồi (RTT) và tên/địa chỉ IP của các router đi qua trên đường đến đích là đầu ra đặc trưng của lệnh `tracert`."
       },
       {
         "id": 1282,
@@ -9593,7 +9593,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "FTP"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.282 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+        "explanation": "Trên hệ điều hành Windows, lệnh `ipconfig` được dùng trong Command Prompt để xem địa chỉ IP, Subnet Mask và Default Gateway hiện đang gán cho các card mạng của máy tính."
       },
       {
         "id": 1283,
@@ -9610,7 +9610,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Kiểm tra các máy tính có truy cập vào Internet không"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.283 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+        "explanation": "Lệnh `ping` gửi các gói tin ICMP Echo Request tới máy đích và chờ nhận ICMP Echo Reply nhằm kiểm tra khả năng liên thông (kết nối thông suốt ở tầng mạng) giữa các máy tính và đo độ trễ khứ hồi."
       },
       {
         "id": 1284,
@@ -9644,7 +9644,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Netstat"
         ],
         "correct": 2,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.285 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+        "explanation": "Tiện ích `ping` (sử dụng giao thức ICMP trong bộ TCP/IP) là công cụ chuẩn dùng để kiểm tra sự thông suốt của kết nối mạng giữa máy tính cục bộ và một nút mạng đích."
       },
       {
         "id": 1286,
@@ -9661,7 +9661,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả đều đúng"
         ],
         "correct": 3,
-        "explanation": "Các mô hình kết nối ADSL phổ biến bao gồm cả PPPoA (Point-to-Point over ATM), PPPoE (RFC 2516) và IP over ATM (RFC 1483R)."
+        "explanation": "Trong thực tế triển khai đường truyền ADSL, các mô hình kết nối phổ biến bao gồm cả ba chuẩn: PPPoA (Point-to-Point over ATM), PPPoE (Point-to-Point over Ethernet — RFC 2516) và IP over ATM (RFC 1483R)."
       },
       {
         "id": 1287,
@@ -9729,7 +9729,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "NIC"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.290 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+        "explanation": "Trong cấu trúc mạng hình sao (Star Topology), mọi máy trạm đều nối tập trung về một thiết bị trung tâm là Switch hoặc Hub. Router dùng để liên kết các mạng khác nhau, Repeater chỉ khuếch đại tín hiệu, còn NIC là card mạng lắp trên từng máy."
       },
       {
         "id": 1291,
@@ -9746,7 +9746,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "IGMP"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.291 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+        "explanation": "Chương trình `traceroute` chuẩn (trên Unix/Linux và trong giáo trình) gửi các gói thăm dò UDP với TTL tăng dần từ 1 tới cổng đích không sử dụng, đồng thời nhận các thông báo lỗi ICMP (`Time Exceeded` từ router trung gian và `Port Unreachable` từ máy đích) để xác định tuyến đường."
       },
       {
         "id": 1292,
@@ -9763,7 +9763,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Cả A, B, C đều đúng"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.292 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+        "explanation": "Bridge hoạt động ở tầng Liên kết dữ liệu (Tầng 2), giúp kết nối hai phân đoạn mạng LAN và dựa vào bảng địa chỉ MAC để lọc khung tin (chỉ cho phép chuyển tiếp những khung có đích nằm ở nhánh LAN khác), giúp giảm lưu lượng thừa và tách miền xung đột."
       },
       {
         "id": 1293,
@@ -9780,7 +9780,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "A và B đều đúng"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.293 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+        "explanation": "Modem (Modulator–Demodulator) thực hiện điều chế tín hiệu số thành tín hiệu tương tự và giải điều chế ngược lại, giúp truyền dữ liệu đi xa qua các đường truyền viễn thông như đường dây điện thoại hoặc cáp đồng trục."
       },
       {
         "id": 1294,
@@ -9797,7 +9797,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Mkdir test"
         ],
         "correct": 1,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.294 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+        "explanation": "Trong tiện ích dòng lệnh FTP của Windows, tiền tố `!` cho phép chạy một lệnh shell ngay trên máy cục bộ mà không cần thoát phiên FTP; vì vậy `!md test` tạo thư mục trên máy cục bộ (còn `md`/`mkdir` không có `!` sẽ tạo thư mục trên FTP server)."
       },
       {
         "id": 1295,
@@ -9814,7 +9814,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "A và B"
         ],
         "correct": 3,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.295 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+        "explanation": "Đáp án trong ngân hàng câu hỏi PTIT chọn D (A và B). Trong đó, cơ chế cốt lõi của Web cache (Conditional GET trong HTTP) là dùng cặp tiêu đề `Last-Modified` và `If-Modified-Since` (B) để kiểm tra đối tượng có thay đổi không (nếu không server trả về `304 Not Modified`); lưu ý mã `401 Authorization Required` (A) thực chất thuộc cơ chế xác thực truy cập HTTP."
       },
       {
         "id": 1296,
@@ -9831,7 +9831,7 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tất cả đều sai"
         ],
         "correct": 0,
-        "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.296 (Phần 8: Các Công Cụ Mạng (Thực Hành))."
+        "explanation": "Card mạng máy tính (NIC) và Hub/Switch là hai thiết bị khác loại, nên cần dùng cáp bấm thẳng (Straight-through) với thứ tự dây ở hai đầu cáp giống hệt nhau (cùng chuẩn T568A hoặc cùng chuẩn T568B). Cáp chéo (B, C) chỉ dùng nối hai thiết bị cùng loại."
       }
     ]
   }

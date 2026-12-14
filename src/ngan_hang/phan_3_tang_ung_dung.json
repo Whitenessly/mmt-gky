@@ -14,7 +14,7 @@
       "Protocol Transfer Folder"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.89 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "FTP là viết tắt của File Transfer Protocol (Giao thức truyền tệp), hoạt động ở tầng Ứng dụng trên nền TCP (cổng 21 cho kênh điều khiển và cổng 20 cho kênh dữ liệu) để truyền tệp giữa máy khách và máy chủ."
   },
   {
     "id": 1090,
@@ -31,7 +31,7 @@
       "HyperText Treat Protocol"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.90 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "HTTP là viết tắt của HyperText Transfer Protocol (Giao thức truyền tải siêu văn bản), là giao thức cốt lõi của tầng Ứng dụng dùng để trao đổi dữ liệu trang Web giữa trình duyệt (client) và Web server."
   },
   {
     "id": 1091,
@@ -48,7 +48,7 @@
       "110"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.91 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Giao thức POP3 (Post Office Protocol version 3) dùng để tải thư điện tử từ Mail Server về máy khách, sử dụng cổng chuẩn TCP 110. (Cổng 53 là DNS, cổng 23 là Telnet, cổng 25 là SMTP)."
   },
   {
     "id": 1092,
@@ -65,7 +65,7 @@
       "Tất cả đều sai"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.92 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "DNS (Domain Name System) là hệ thống phân giải tên miền phân cấp của tầng Ứng dụng, có chức năng chính là ánh xạ tên miền dễ nhớ sang địa chỉ IP (phân giải xuôi) và từ địa chỉ IP sang tên miền (phân giải ngược)."
   },
   {
     "id": 1093,
@@ -82,7 +82,7 @@
       "Tất cả câu trả lời trên"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.93 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Nếu xây dựng DNS theo mô hình tập trung vào một máy chủ duy nhất sẽ gây ra các nhược điểm nghiêm trọng: điểm lỗi đơn lẻ (hỏng là tê liệt toàn hệ thống), tắc nghẽn do lượng truy vấn khổng lồ, độ trễ cao và chi phí bảo trì rất lớn. Do đó DNS thực tế được thiết kế theo kiến trúc phân tán, phân cấp."
   },
   {
     "id": 1094,
@@ -99,7 +99,7 @@
       "110"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.94 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Giao thức truyền thư điện tử SMTP (Simple Mail Transfer Protocol) sử dụng cổng mặc định là TCP 25. (Cổng 23 thuộc Telnet, cổng 21 thuộc kênh điều khiển FTP và cổng 110 thuộc POP3)."
   },
   {
     "id": 1095,
@@ -116,7 +116,7 @@
       "110"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.95 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Hệ thống phân giải tên miền DNS sử dụng cổng chuẩn 53 (chủ yếu qua UDP 53 cho các truy vấn thông thường và TCP 53 khi đồng bộ vùng dữ liệu hoặc bản tin lớn hơn giới hạn UDP)."
   },
   {
     "id": 1096,
@@ -133,7 +133,7 @@
       "DNS:UDP Port 53"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.96 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Cặp 'FTP:UDP Port 22' là sai vì FTP hoạt động trên nền TCP ở cổng 21 (điều khiển) và cổng 20 (dữ liệu), còn cổng TCP 22 là của giao thức SSH/SFTP. Ba cặp còn lại (SMTP: TCP 25, HTTP: TCP 80, DNS: UDP 53) đều chính xác."
   },
   {
     "id": 1097,
@@ -150,7 +150,7 @@
       "Tất cả các câu trên đều đúng"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.97 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "DNS hoạt động chủ yếu trên nền giao thức UDP (cổng 53) để giảm độ trễ và chi phí thiết lập kết nối cho các truy vấn ngắn. Telnet sử dụng TCP (cổng 23), còn ARP là giao thức phân giải IP sang MAC hoạt động trực tiếp trên tầng Liên kết dữ liệu."
   },
   {
     "id": 1098,
@@ -167,7 +167,7 @@
       "Giao diện Web"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.98 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "HTML (HyperText Markup Language) là ngôn ngữ đánh dấu chuẩn dùng để soạn thảo, định nghĩa cấu trúc và nội dung cho các trang thông tin Web (văn bản, hình ảnh, siêu liên kết), chứ không phải giao thức truyền tải như HTTP."
   },
   {
     "id": 1099,
@@ -184,7 +184,7 @@
       "Proxy"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.99 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Mail Server là máy chủ chuyên dụng cung cấp dịch vụ gửi, nhận và lưu trữ thư điện tử (qua các giao thức SMTP, POP3, IMAP). Web Server phục vụ trang Web, FTP Server phục vụ truyền tệp và Proxy đóng vai trò máy chủ trung gian."
   },
   {
     "id": 1100,
@@ -201,7 +201,7 @@
       "Frame (Khung dữ liệu)"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.100 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Đơn vị dữ liệu giao thức (PDU) của tầng Ứng dụng (Application) là Message (Thông điệp). Segment/Datagram là của tầng Giao vận, Packet của tầng Mạng và Frame của tầng Liên kết dữ liệu."
   },
   {
     "id": 1101,
@@ -218,7 +218,7 @@
       "Giao diện Web."
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.101 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "HTTP là giao thức tầng Ứng dụng (chạy trên nền TCP) quy định khuôn dạng thông điệp yêu cầu và phản hồi giúp các máy tính giao tiếp qua Web và truy xuất các tài nguyên siêu văn bản liên kết với nhau."
   },
   {
     "id": 1102,
@@ -235,7 +235,7 @@
       "Tầng liên kết dữ liệu"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.102 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Các giao thức ứng dụng (như HTTP, FTP, SMTP, POP3, IMAP, DNS) nằm và hoạt động trực tiếp trên tầng Ứng dụng (Application Layer) trong cả mô hình OSI lẫn mô hình TCP/IP."
   },
   {
     "id": 1103,
@@ -252,7 +252,7 @@
       "Cung cấp dữ liệu từ server sử dụng giao thức chuyển file (File Transport Protocol)"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.103 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "HTTP là giao thức kéo (pull protocol) ở tầng Ứng dụng, cung cấp cơ chế gửi yêu cầu (Request) và nhận phản hồi (Response) để lấy dữ liệu/đối tượng Web từ server chuyển về client. Việc hiển thị giao diện trang Web là nhiệm vụ của trình duyệt."
   },
   {
     "id": 1104,
@@ -269,7 +269,7 @@
       "404"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.104 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Việc gửi thư điện tử (email) trên Internet sử dụng giao thức SMTP, hoạt động bằng cách thiết lập kết nối TCP tới cổng chuẩn 25 trên máy chủ thư đích. (Cổng 80 là HTTP, cổng 110 là POP3 nhận thư, 404 là mã lỗi HTTP)."
   },
   {
     "id": 1105,
@@ -286,7 +286,7 @@
       "Cả A và B đều sai"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.105 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Trong bản ghi DNS loại CNAME có dạng (Name, Value, CNAME), trường Name là tên bí danh/tên rút gọn (alias) và trường Value là tên chính tắc (canonical name). Do đó với (cnn.com, r1.infor.cnn.com, CNAME), cnn.com là tên rút gọn của r1.infor.cnn.com."
   },
   {
     "id": 1106,
@@ -303,7 +303,7 @@
       "SNMP"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.106 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "FTP (File Transfer Protocol) là giao thức tầng Ứng dụng chuyên biệt dùng để truyền tải tệp hai chiều giữa client và server. HTTP dùng cho Web, SMTP dùng gửi thư điện tử và SNMP dùng quản trị mạng."
   },
   {
     "id": 1107,
@@ -320,7 +320,7 @@
       "Tất cả đều sai"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.107 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Trong bản ghi DNS loại NS (Name Server) có dạng (Name, Value, NS), trường Name đại diện cho một tên miền (domain) chứ không phải một máy chủ đơn lẻ, nhằm chỉ định máy chủ DNS có thẩm quyền quản lý miền đó. (Lưu ý thêm: theo chuẩn DNS thực tế, trường Value của bản ghi NS là tên miền của DNS server, rồi ánh xạ tiếp sang IP bằng bản ghi A)."
   },
   {
     "id": 1108,
@@ -337,7 +337,7 @@
       "Router ra ngoài của ISP FPT bị lỗi"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.108 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Vì sự cố xảy ra đồng loạt với tất cả thuê bao FPT nhưng không xảy ra ở các ISP khác (nên google.com vẫn bình thường và không phải do virus lẻ tẻ từng máy), nguyên nhân lớn nhất là DNS server của FPT bị lỗi cấu hình hoặc nhiễm độc DNS, phân giải tên miền google.com sang địa chỉ IP sai."
   },
   {
     "id": 1109,
@@ -354,7 +354,7 @@
       "HTML interpreter (trình thông dịch HTML)"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.109 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Các Web client là phần mềm phía người dùng gửi yêu cầu HTTP và hiển thị trang Web, được gọi chung là trình duyệt Web (Browsers, ghi là 'Browers' trong đề). Netscape Navigator và Mosaic chỉ là tên của các trình duyệt cụ thể."
   },
   {
     "id": 1110,
@@ -371,7 +371,7 @@
       "Cổng 80"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.110 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Web server phục vụ giao thức HTTP mặc định lắng nghe kết nối trên cổng chuẩn TCP 80 (và cổng 443 với HTTPS). Cổng 25 dành cho SMTP, còn 404 là mã trạng thái HTTP chứ không phải số hiệu cổng."
   },
   {
     "id": 1111,
@@ -388,7 +388,7 @@
       "Netscape"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.111 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "HTML (HyperText Markup Language) là ngôn ngữ định dạng chuẩn dùng để thiết kế cấu trúc, định dạng hiển thị và siêu liên kết của trang Web. HTTP là giao thức truyền tải, còn Mosaic và Netscape là trình duyệt Web."
   },
   {
     "id": 1112,
@@ -405,7 +405,7 @@
       "A và B"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.112 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Trong giao thức HTTP (phiên bản 1.x), phiên bản giao thức (ví dụ HTTP/1.1) luôn xuất hiện ở dòng đầu của mọi thông điệp yêu cầu và phản hồi, đồng thời tất cả các trường tiêu đề (header) đều ở dạng văn bản ASCII (text). Phát biểu C sai vì phần thân dữ liệu (body) có thể truyền dữ liệu nhị phân như ảnh, âm thanh, video."
   },
   {
     "id": 1113,
@@ -422,7 +422,7 @@
       "20 \"Not Implemented\""
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.113 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Trong HTTP, mã trạng thái 200 đi kèm cụm từ 'OK' báo hiệu yêu cầu thành công. Các phương án khác ghép sai mã: 'Moved Permanently' là mã 301 (201 là Created), 'Not Modified' là 304 (404 là Not Found) và 'Not Implemented' là mã 501."
   },
   {
     "id": 1114,
@@ -439,7 +439,7 @@
       "Tất cả đều đúng"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.114 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Giao thức POP3 hoạt động theo 3 pha: xác thực tài khoản (Authorization với lệnh USER, PASS), giao dịch đọc/tải thư (RETR) và đánh dấu xóa thư (DELE), sau đó cập nhật xóa thư khi kết thúc phiên (QUIT); do đó cả ba chức năng trên đều được POP3 hỗ trợ."
   },
   {
     "id": 1115,
@@ -456,7 +456,7 @@
       "TCP"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.115 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "HTTP là giao thức điển hình thuộc tầng Application (tầng Ứng dụng) dùng cho dịch vụ Web. IP thuộc tầng Mạng (Internet), TCP thuộc tầng Giao vận (Transport), còn NFS trong phân tầng OSI thường được xếp ở tầng Phiên."
   },
   {
     "id": 1116,
@@ -473,7 +473,7 @@
       "Photoshop"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.116 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "WWW (World Wide Web) hoạt động theo kiến trúc Client/Server, trong đó trình duyệt (Web client) gửi yêu cầu HTTP và máy chủ Web (Web server) phản hồi tài nguyên. WinWord, Excel và Photoshop là các phần mềm ứng dụng cục bộ đơn lẻ."
   },
   {
     "id": 1117,
@@ -490,7 +490,7 @@
       "Yêu cầu của Client không hợp lệ"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.117 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Mã trạng thái HTTP 404 ('Not Found') cho biết Web server không tìm thấy tài nguyên/đối tượng mà Web client yêu cầu. (Trường hợp yêu cầu không hợp lệ hoặc server không hiểu cú pháp tương ứng với mã 400 Bad Request)."
   },
   {
     "id": 1118,
@@ -507,7 +507,7 @@
       "POP"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.118 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "SMTP (Simple Mail Transfer Protocol) là giao thức đẩy (push protocol) chuẩn dùng để chuyển thư điện tử giữa các Mail server (và từ máy khách gửi thư lên Mail server), trong khi POP/IMAP dùng để máy khách lấy thư về."
   },
   {
     "id": 1119,
@@ -524,7 +524,7 @@
       "KaZaA"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.119 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Email và Web là hai ứng dụng mạng điển hình sử dụng kiến trúc Client/Server với các máy chủ luôn hoạt động để phục vụ yêu cầu từ máy khách. BitTorrent, Skype (kiến trúc kinh điển) và KaZaA sử dụng mô hình ngang hàng (P2P)."
   },
   {
     "id": 1120,
@@ -541,7 +541,7 @@
       "Skype"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.120 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Trong giáo trình Mạng máy tính (Kurose & Ross), Skype (ứng dụng gọi điện VoIP) là ví dụ tiêu biểu của mô hình P2P (ngang hàng lai), nơi các nút mạng trao đổi trực tiếp dữ liệu với nhau; còn Telnet, Email và Web theo mô hình Client/Server."
   },
   {
     "id": 1121,
@@ -558,7 +558,7 @@
       "Telnet, DNS, Email"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.121 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Web (HTTP), truyền tệp (FTP) và Email (SMTP/POP3/IMAP) đều đòi hỏi truyền dữ liệu tin cậy, không mất mát gói tin nên sử dụng giao thức TCP ở tầng Giao vận. DNS, điện thoại Internet và streaming media thường dùng UDP."
   },
   {
     "id": 1122,
@@ -575,7 +575,7 @@
       "Telnet, DNS, Email"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.122 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Các ứng dụng đa phương tiện thời gian thực như hội thảo từ xa, điện thoại Internet (VoIP) và streaming media nhạy cảm với độ trễ nhưng chấp nhận mất mát nhỏ một số gói tin, nên thường sử dụng giao thức UDP (nhanh, không thiết lập kết nối)."
   },
   {
     "id": 1123,
@@ -592,7 +592,7 @@
       "Địa chỉ IP nguồn, số hiệu cổng nguồn, địa chỉ IP đích, số hiệu cổng đích"
     ],
     "correct": 1,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.123 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Để định danh duy nhất một tiến trình ứng dụng đang chạy trên Internet, cần kết hợp địa chỉ IP (xác định máy chủ/host) và số hiệu cổng - port number (xác định tiến trình cụ thể trên host đó)."
   },
   {
     "id": 1124,
@@ -609,7 +609,7 @@
       "www.someschool.edu/someDept/pic.gif"
     ],
     "correct": 3,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.124 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Một URL (Uniform Resource Locator) chuẩn gồm hai thành phần cơ bản: tên miền máy chủ (hostname) và đường dẫn đến đối tượng (pathname), như 'www.someschool.edu/someDept/pic.gif'. Các phương án khác chỉ là tên miền, địa chỉ IP hoặc đường dẫn tương đối."
   },
   {
     "id": 1125,
@@ -626,7 +626,7 @@
       "Thời gian truyền file"
     ],
     "correct": 2,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.125 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "RTT (Round-Trip Time - thời gian khứ hồi) được định nghĩa là khoảng thời gian cần thiết để một gói tin nhỏ đi từ máy khách (client) đến máy chủ (server) rồi quay trở lại máy khách."
   },
   {
     "id": 1126,
@@ -643,6 +643,6 @@
       "(name, type, ttl, value)"
     ],
     "correct": 0,
-    "explanation": "Theo đáp án chuẩn của Ngân hàng câu hỏi Mạng Máy Tính (INT1336 - PTIT), Câu 1.126 (Phần 3: Tầng Ứng Dụng)."
+    "explanation": "Trong cơ sở dữ liệu phân tán của DNS, mỗi bản ghi tài nguyên (Resource Record - RR) được lưu dưới dạng bộ 4 giá trị (name, value, type, ttl), trong đó type (A, NS, CNAME, MX) quyết định ý nghĩa của name và value, còn ttl là thời gian lưu cache."
   }
 ]
