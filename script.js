@@ -749,8 +749,8 @@ function renderPalette() {
 function renderPagedView() {
   if (state.filteredQuestions.length === 0) {
     dom.mainQuizContainer.innerHTML = `
-      <div class="bg-white dark:bg-[#111c33] rounded-2xl p-10 text-center border border-blue-100 dark:border-blue-900/50 shadow-sm">
-        <div class="w-16 h-16 bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 rounded-full flex items-center justify-center mx-auto mb-3">
+      <div class="bg-[#f3efe1] dark:bg-[#111c33] rounded-2xl p-10 text-center border border-[#d6ceb4] dark:border-blue-900/50 shadow-sm">
+        <div class="w-16 h-16 bg-blue-600/10 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 rounded-full flex items-center justify-center mx-auto mb-3">
           <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
         </div>
         <h3 class="text-lg font-bold text-slate-800 dark:text-slate-100 mb-1">Không tìm thấy câu hỏi phù hợp</h3>
@@ -774,11 +774,11 @@ function renderPagedView() {
   if (dom.flagBtn) {
     const isFlagged = state.flaggedQuestions.has(q.id);
     if (isFlagged) {
-      dom.flagBtn.className = 'px-4 py-2 rounded-xl border border-blue-500 bg-blue-50 dark:bg-blue-900/50 text-blue-700 dark:text-blue-200 font-semibold text-sm transition flex items-center shadow-xs';
+      dom.flagBtn.className = 'px-4 py-2 rounded-xl border border-blue-500 bg-blue-600/10 dark:bg-blue-900/50 text-blue-800 dark:text-blue-200 font-semibold text-sm transition flex items-center shadow-xs';
       dom.flagBtn.innerHTML = `<svg class="w-4 h-4 mr-1.5 text-blue-500 dark:text-blue-400 fill-current" fill="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/></svg> <span id="flagBtnText">Đã đánh dấu</span>`;
     } else {
-      dom.flagBtn.className = 'px-4 py-2 rounded-xl border border-blue-200 dark:border-blue-800/80 hover:bg-blue-50 dark:hover:bg-blue-900/40 font-medium text-sm transition flex items-center text-blue-700 dark:text-blue-200';
-      dom.flagBtn.innerHTML = `<svg class="w-4 h-4 mr-1.5 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/></svg> <span id="flagBtnText">Đánh dấu xem lại</span>`;
+      dom.flagBtn.className = 'px-4 py-2 rounded-xl border border-[#cfc6ab] dark:border-blue-800/80 hover:bg-[#e5dfc9] dark:hover:bg-blue-900/40 font-medium text-sm transition flex items-center text-blue-800 dark:text-blue-200';
+      dom.flagBtn.innerHTML = `<svg class="w-4 h-4 mr-1.5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/></svg> <span id="flagBtnText">Đánh dấu xem lại</span>`;
     }
   }
 }
@@ -786,8 +786,8 @@ function renderPagedView() {
 function renderListView() {
   if (state.filteredQuestions.length === 0) {
     dom.mainQuizContainer.innerHTML = `
-      <div class="bg-white dark:bg-[#111c33] rounded-2xl p-10 text-center border border-blue-100 dark:border-blue-900/50 shadow-sm">
-        <p class="text-slate-500 dark:text-slate-400 text-base">Không tìm thấy câu hỏi nào phù hợp với bộ lọc!</p>
+      <div class="bg-[#f3efe1] dark:bg-[#111c33] rounded-2xl p-10 text-center border border-[#d6ceb4] dark:border-blue-900/50 shadow-sm">
+        <p class="text-slate-600 dark:text-slate-400 text-base">Không tìm thấy câu hỏi nào phù hợp với bộ lọc!</p>
       </div>
     `;
     return;
@@ -827,7 +827,7 @@ function createQuestionCardHtml(q, displayIdx) {
 
     return `
       <div class="${optionClass} mb-2.5" ${disabledAttr} onclick="selectOption(${q.id}, ${origOptIdx})">
-        <div class="w-7 h-7 rounded-full border flex items-center justify-center font-bold text-xs mr-3 shrink-0 ${isThisSelected ? 'bg-blue-600 text-white border-blue-600' : 'bg-blue-50/70 dark:bg-blue-950/60 border-blue-200 dark:border-blue-800 text-blue-700 dark:text-blue-200'}">
+        <div class="w-7 h-7 rounded-full border flex items-center justify-center font-bold text-xs mr-3 shrink-0 ${isThisSelected ? 'bg-blue-600 text-white border-blue-600' : 'bg-blue-600/10 dark:bg-blue-950/60 border-blue-600/25 dark:border-blue-800 text-blue-800 dark:text-blue-200'}">
           ${letters[visualIdx]}
         </div>
         <div class="flex-1 text-slate-800 dark:text-slate-200 text-sm md:text-base leading-relaxed">
@@ -845,7 +845,7 @@ function createQuestionCardHtml(q, displayIdx) {
     const correctLetter = visualCorrectIdx >= 0 ? letters[visualCorrectIdx] : letters[q.correct];
 
     explanationHtml = `
-      <div class="mt-4 p-4 rounded-xl border ${isCorrect ? 'bg-emerald-50 dark:bg-emerald-950/30 border-emerald-200 dark:border-emerald-800 text-emerald-900 dark:text-emerald-200' : 'bg-rose-50 dark:bg-rose-950/30 border-rose-200 dark:border-rose-800 text-rose-900 dark:text-rose-200'} fade-in">
+      <div class="mt-4 p-4 rounded-xl border ${isCorrect ? 'bg-emerald-600/10 dark:bg-emerald-950/30 border-emerald-600/30 dark:border-emerald-800 text-emerald-950 dark:text-emerald-200' : 'bg-rose-600/10 dark:bg-rose-950/30 border-rose-600/30 dark:border-rose-800 text-rose-950 dark:text-rose-200'} fade-in">
         <div class="flex items-center font-bold mb-1.5">
           ${isCorrect
             ? '<svg class="w-5 h-5 text-emerald-600 dark:text-emerald-400 mr-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Chính xác!'
@@ -868,15 +868,15 @@ function createQuestionCardHtml(q, displayIdx) {
   const examBadge = getChapterBadge(q);
 
   return `
-    <div id="q-card-${q.id}" class="bg-white dark:bg-[#111c33] rounded-2xl p-5 md:p-7 border border-blue-100 dark:border-blue-900/50 shadow-sm mb-6 fade-in">
-      <div class="flex items-center justify-between gap-2 mb-4 pb-3 border-b border-blue-100 dark:border-blue-900/50">
+    <div id="q-card-${q.id}" class="bg-[#f3efe1] dark:bg-[#111c33] rounded-2xl p-5 md:p-7 border border-[#d6ceb4] dark:border-blue-900/50 shadow-sm mb-6 fade-in">
+      <div class="flex items-center justify-between gap-2 mb-4 pb-3 border-b border-[#dcd5bf] dark:border-blue-900/50">
         <div class="flex items-center gap-2 flex-wrap">
           <span class="px-3 py-1 rounded-lg bg-blue-600 text-white font-bold text-sm shadow-xs shadow-blue-600/20">Câu ${displayIdx + 1}</span>
           ${examBadge}
-          <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-blue-50/80 dark:bg-blue-950/60 text-blue-700/90 dark:text-blue-300/90 border border-blue-200/60 dark:border-blue-800/50">${q.category || 'Tổng hợp'}</span>
+          <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-blue-600/10 dark:bg-blue-950/60 text-blue-800 dark:text-blue-300/90 border border-blue-600/20 dark:border-blue-800/50">${q.category || 'Tổng hợp'}</span>
         </div>
         ${isList ? `
-          <button onclick="toggleQuestionFlag(${q.id})" class="text-xs font-semibold flex items-center px-2.5 py-1 rounded-md border transition ${isFlagged ? 'border-blue-500 bg-blue-50 text-blue-700 dark:bg-blue-900/50 dark:text-blue-200' : 'border-blue-200/80 dark:border-blue-800/70 text-blue-600/80 dark:text-blue-300/80 hover:bg-blue-50 dark:hover:bg-blue-900/30'}">
+          <button onclick="toggleQuestionFlag(${q.id})" class="text-xs font-semibold flex items-center px-2.5 py-1 rounded-md border transition ${isFlagged ? 'border-blue-500 bg-blue-600/10 text-blue-800 dark:bg-blue-900/50 dark:text-blue-200' : 'border-[#cfc6ab] dark:border-blue-800/70 text-blue-700/80 dark:text-blue-300/80 hover:bg-[#e5dfc9] dark:hover:bg-blue-900/30'}">
             <svg class="w-3.5 h-3.5 mr-1 ${isFlagged ? 'text-blue-500 dark:text-blue-400 fill-current' : 'text-blue-400'}" fill="${isFlagged ? 'currentColor' : 'none'}" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/></svg>
             ${isFlagged ? 'Đã lưu' : 'Đánh dấu'}
           </button>
