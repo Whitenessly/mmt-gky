@@ -14,6 +14,8 @@ const state = {
   viewType: 'paged',      // 'paged' | 'list'
   currentIndex: 0,
   userAnswers: {},        // { [qId]: originalOptionIndex }
+  pendingAnswers: {},     // { [qId]: originalOptionIndex } (chỉ dùng khi answerMode === 'confirm')
+  answerMode: 'instant',  // 'instant' | 'confirm'
   flaggedQuestions: new Set(),
   isDark: false,
   shuffleQuestions: false,
@@ -36,6 +38,12 @@ function initDom() {
     viewListBtn: document.getElementById('viewListBtn'),
     shuffleToggle: document.getElementById('shuffleToggle'),
     resetBtn: document.getElementById('resetBtn'),
+    settingsWrapper: document.getElementById('settingsWrapper'),
+    settingsBtn: document.getElementById('settingsBtn'),
+    settingsPanel: document.getElementById('settingsPanel'),
+    closeSettingsBtn: document.getElementById('closeSettingsBtn'),
+    settingsActiveDot: document.getElementById('settingsActiveDot'),
+    confirmShortcutHint: document.getElementById('confirmShortcutHint'),
 
     progressText: document.getElementById('progressText'),
     progressBar: document.getElementById('progressBar'),
@@ -216,6 +224,7 @@ async function loadAllQuestions() {
 document.addEventListener('DOMContentLoaded', async () => {
   initDom();
   loadSavedTheme();
+  loadSavedAnswerMode();
   await loadAllQuestions();
   loadSavedState();
   populateChapterFilter();
@@ -223,6 +232,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   applyFilters();
   bindEvents();
   updateSearchControls();
+  updateSettingsUI();
   renderApp();
 });
 
@@ -497,11 +507,39 @@ function bindEvents() {
   dom.resetBtn.addEventListener('click', () => {
     if (confirm('Bạn có chắc muốn làm lại từ đầu và xóa toàn bộ câu trả lời hiện tại?')) {
       state.userAnswers = {};
+      state.pendingAnswers = {};
       state.flaggedQuestions.clear();
       saveState();
       renderApp();
     }
   });
+
+  // Cài đặt kiểu chọn đáp án (Popover)
+  if (dom.settingsBtn && dom.settingsPanel) {
+    dom.settingsBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      toggleSettingsPanel();
+    });
+
+    if (dom.closeSettingsBtn) {
+      dom.closeSettingsBtn.addEventListener('click', () => closeSettingsPanel());
+    }
+
+    dom.settingsPanel.querySelectorAll('.answer-mode-option').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const mode = btn.getAttribute('data-answer-mode');
+        setAnswerMode(mode);
+        closeSettingsPanel();
+      });
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!dom.settingsPanel.classList.contains('hidden') &&
+          dom.settingsWrapper && !dom.settingsWrapper.contains(e.target)) {
+        closeSettingsPanel();
+      }
+    });
+  }
 
   dom.prevBtn.addEventListener('click', () => {
     if (state.currentIndex > 0) {
@@ -535,6 +573,13 @@ function bindEvents() {
     const tag = e.target.tagName;
     const isTyping = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || e.target.isContentEditable;
 
+    // Đóng popover Cài đặt khi nhấn Escape
+    if (e.key === 'Escape' && dom.settingsPanel && !dom.settingsPanel.classList.contains('hidden')) {
+      e.preventDefault();
+      closeSettingsPanel();
+      return;
+    }
+
     // Phím "/" mở nhanh ô tìm kiếm kiểu GitHub
     if (e.key === '/' && !isTyping) {
       e.preventDefault();
@@ -561,6 +606,18 @@ function bindEvents() {
       }
 
       if (!currentQ) return;
+
+      // Enter: xác nhận đáp án đang chọn tạm khi bật chế độ "Chọn trước, xác nhận sau"
+      if (e.key === 'Enter' && state.answerMode === 'confirm') {
+        const insideHeader = e.target.closest && e.target.closest('header');
+        if (!insideHeader &&
+            state.userAnswers[currentQ.id] === undefined &&
+            state.pendingAnswers[currentQ.id] !== undefined) {
+          e.preventDefault();
+          confirmAnswer(currentQ.id);
+          return;
+        }
+      }
 
       // 1-4 hoặc A-D chọn đáp án
       const optionKeyMap = { '1': 0, '2': 1, '3': 2, '4': 3, 'a': 0, 'b': 1, 'c': 2, 'd': 3 };
@@ -659,9 +716,66 @@ function applyFilters() {
   }
 }
 
+// Quản lý cài đặt kiểu chọn đáp án ('instant' | 'confirm')
+function loadSavedAnswerMode() {
+  const saved = localStorage.getItem('mmt_answer_mode');
+  state.answerMode = saved === 'confirm' ? 'confirm' : 'instant';
+}
+
+function setAnswerMode(mode) {
+  const normalized = mode === 'confirm' ? 'confirm' : 'instant';
+  if (state.answerMode === normalized) {
+    updateSettingsUI();
+    return;
+  }
+  state.answerMode = normalized;
+  state.pendingAnswers = {};
+  try {
+    localStorage.setItem('mmt_answer_mode', normalized);
+  } catch (e) {
+    console.error('Failed to save answer mode', e);
+  }
+  updateSettingsUI();
+  renderApp();
+}
+
+function toggleSettingsPanel() {
+  if (!dom.settingsPanel || !dom.settingsBtn) return;
+  const willOpen = dom.settingsPanel.classList.contains('hidden');
+  dom.settingsPanel.classList.toggle('hidden', !willOpen);
+  dom.settingsBtn.setAttribute('aria-expanded', String(willOpen));
+}
+
+function closeSettingsPanel() {
+  if (!dom.settingsPanel || !dom.settingsBtn) return;
+  dom.settingsPanel.classList.add('hidden');
+  dom.settingsBtn.setAttribute('aria-expanded', 'false');
+}
+
+function updateSettingsUI() {
+  if (dom.settingsPanel) {
+    dom.settingsPanel.querySelectorAll('.answer-mode-option').forEach(btn => {
+      const isMatch = btn.getAttribute('data-answer-mode') === state.answerMode;
+      btn.classList.toggle('is-active', isMatch);
+    });
+  }
+  if (dom.settingsActiveDot) {
+    dom.settingsActiveDot.classList.toggle('hidden', state.answerMode !== 'confirm');
+  }
+  if (dom.confirmShortcutHint) {
+    dom.confirmShortcutHint.classList.toggle('hidden', state.answerMode !== 'confirm');
+  }
+}
+
 // Xử lý chọn đáp án trong chế độ luyện tập
 function selectOption(questionId, origOptIndex) {
   if (state.userAnswers[questionId] !== undefined) {
+    return;
+  }
+
+  if (state.answerMode === 'confirm') {
+    state.pendingAnswers[questionId] = origOptIndex;
+    renderApp();
     return;
   }
 
@@ -670,10 +784,25 @@ function selectOption(questionId, origOptIndex) {
   renderApp();
 }
 
+// Xác nhận chốt đáp án đang chọn tạm (chế độ 'confirm' hoặc phím Enter)
+function confirmAnswer(questionId) {
+  if (state.userAnswers[questionId] !== undefined) return;
+  const pendingIdx = state.pendingAnswers[questionId];
+  if (pendingIdx === undefined) return;
+
+  state.userAnswers[questionId] = pendingIdx;
+  delete state.pendingAnswers[questionId];
+  saveState();
+  renderApp();
+}
+
 // Cho phép làm lại câu hiện tại (phím R hoặc nút Làm lại câu này)
 function retryQuestion(questionId) {
-  if (state.userAnswers[questionId] === undefined) return;
+  const hasAnswered = state.userAnswers[questionId] !== undefined;
+  const hasPending = state.pendingAnswers[questionId] !== undefined;
+  if (!hasAnswered && !hasPending) return;
   delete state.userAnswers[questionId];
+  delete state.pendingAnswers[questionId];
   saveState();
   renderApp();
 }
@@ -799,6 +928,8 @@ function renderListView() {
 function createQuestionCardHtml(q, displayIdx) {
   const selectedOrigIdx = state.userAnswers[q.id];
   const isAnswered = selectedOrigIdx !== undefined;
+  const pendingOrigIdx = !isAnswered && state.answerMode === 'confirm' ? state.pendingAnswers[q.id] : undefined;
+  const hasPending = pendingOrigIdx !== undefined;
   const isFlagged = state.flaggedQuestions.has(q.id);
   const isList = state.viewType === 'list';
 
@@ -810,17 +941,22 @@ function createQuestionCardHtml(q, displayIdx) {
     let optionClass = 'option-label';
     let checkIcon = '';
 
-    const isThisSelected = selectedOrigIdx === origOptIdx;
+    const isThisConfirmed = isAnswered && selectedOrigIdx === origOptIdx;
+    const isThisPending = hasPending && pendingOrigIdx === origOptIdx;
+    const isThisSelected = isThisConfirmed || isThisPending;
     const isThisCorrect = origOptIdx === q.correct;
 
     if (isAnswered) {
       if (isThisCorrect) {
         optionClass += ' correct';
         checkIcon = `<span class="ml-auto text-emerald-600 dark:text-emerald-400 font-bold text-xs flex items-center shrink-0 pl-2"><svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Đáp án đúng</span>`;
-      } else if (isThisSelected) {
+      } else if (isThisConfirmed) {
         optionClass += ' incorrect';
         checkIcon = `<span class="ml-auto text-rose-600 dark:text-rose-400 font-bold text-xs flex items-center shrink-0 pl-2"><svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/></svg> Lựa chọn của bạn</span>`;
       }
+    } else if (isThisPending) {
+      optionClass += ' selected';
+      checkIcon = `<span class="ml-auto text-blue-600 dark:text-blue-400 font-semibold text-xs flex items-center shrink-0 pl-2">Đang chọn</span>`;
     }
 
     const disabledAttr = isAnswered ? 'style="cursor: default;"' : '';
@@ -837,6 +973,31 @@ function createQuestionCardHtml(q, displayIdx) {
       </div>
     `;
   }).join('');
+
+  let confirmActionHtml = '';
+  if (!isAnswered && state.answerMode === 'confirm') {
+    const pendingVisualIdx = hasPending ? perm.indexOf(pendingOrigIdx) : -1;
+    const pendingLetter = pendingVisualIdx >= 0 ? letters[pendingVisualIdx] : '';
+    confirmActionHtml = `
+      <div class="mt-4 pt-3 border-t border-[#dcd5bf] dark:border-blue-900/50 flex flex-wrap items-center justify-between gap-3">
+        <span class="text-xs text-slate-600 dark:text-slate-400">
+          ${hasPending
+            ? `Bạn đang chọn đáp án <strong class="text-blue-700 dark:text-blue-300">${pendingLetter}</strong> — có thể đổi đáp án khác trước khi chốt.`
+            : 'Chọn một đáp án ở trên, sau đó nhấn Xác nhận để kiểm tra.'}
+        </span>
+        <button
+          type="button"
+          onclick="confirmAnswer(${q.id})"
+          ${hasPending ? '' : 'disabled'}
+          class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm transition flex items-center gap-2 shadow-sm shadow-blue-600/20 disabled:opacity-40 disabled:cursor-not-allowed"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M5 13l4 4L19 7"/></svg>
+          <span>Xác nhận đáp án</span>
+          ${!isList ? '<kbd class="kbd-on-primary">Enter</kbd>' : ''}
+        </button>
+      </div>
+    `;
+  }
 
   let explanationHtml = '';
   if (isAnswered) {
@@ -892,6 +1053,9 @@ function createQuestionCardHtml(q, displayIdx) {
       <div class="options-container space-y-1">
         ${optionsHtml}
       </div>
+
+      <!-- Nút xác nhận (chế độ chọn trước, xác nhận sau) -->
+      ${confirmActionHtml}
 
       <!-- Giải thích chi tiết -->
       ${explanationHtml}
