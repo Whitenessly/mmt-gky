@@ -182,6 +182,22 @@ body {
   background: var(--card-bg);
   position: relative;
   user-select: none;
+  -webkit-user-select: none;
+}
+
+[data-answer-mode="confirm"] .option-label {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+[data-answer-mode="confirm"] .option-label .option-text {
+  cursor: text;
+}
+
+.option-label .option-letter,
+.option-label .option-status {
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 .option-label:hover {

@@ -626,7 +626,7 @@ function bindEvents() {
         const perm = getOptionsPermutation(currentQ);
         const origOptIndex = perm[visualIdx];
         if (origOptIndex !== undefined) {
-          selectOption(currentQ.id, origOptIndex);
+          selectOption(currentQ.id, origOptIndex, true);
         }
         return;
       }
@@ -753,6 +753,7 @@ function closeSettingsPanel() {
 }
 
 function updateSettingsUI() {
+  document.documentElement.setAttribute('data-answer-mode', state.answerMode);
   if (dom.settingsPanel) {
     dom.settingsPanel.querySelectorAll('.answer-mode-option').forEach(btn => {
       const isMatch = btn.getAttribute('data-answer-mode') === state.answerMode;
@@ -768,12 +769,19 @@ function updateSettingsUI() {
 }
 
 // Xử lý chọn đáp án trong chế độ luyện tập
-function selectOption(questionId, origOptIndex) {
+function selectOption(questionId, origOptIndex, fromKeyboard = false) {
   if (state.userAnswers[questionId] !== undefined) {
     return;
   }
 
   if (state.answerMode === 'confirm') {
+    // Không re-render làm mất vùng bôi đen khi người dùng đang kéo chọn chữ trên dòng đáp án bằng chuột
+    if (!fromKeyboard) {
+      const selectedText = window.getSelection ? window.getSelection().toString().trim() : '';
+      if (selectedText.length > 0) {
+        return;
+      }
+    }
     state.pendingAnswers[questionId] = origOptIndex;
     renderApp();
     return;
@@ -949,24 +957,24 @@ function createQuestionCardHtml(q, displayIdx) {
     if (isAnswered) {
       if (isThisCorrect) {
         optionClass += ' correct';
-        checkIcon = `<span class="ml-auto text-emerald-600 dark:text-emerald-400 font-bold text-xs flex items-center shrink-0 pl-2"><svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Đáp án đúng</span>`;
+        checkIcon = `<span class="option-status ml-auto text-emerald-600 dark:text-emerald-400 font-bold text-xs flex items-center shrink-0 pl-2"><svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Đáp án đúng</span>`;
       } else if (isThisConfirmed) {
         optionClass += ' incorrect';
-        checkIcon = `<span class="ml-auto text-rose-600 dark:text-rose-400 font-bold text-xs flex items-center shrink-0 pl-2"><svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/></svg> Lựa chọn của bạn</span>`;
+        checkIcon = `<span class="option-status ml-auto text-rose-600 dark:text-rose-400 font-bold text-xs flex items-center shrink-0 pl-2"><svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/></svg> Lựa chọn của bạn</span>`;
       }
     } else if (isThisPending) {
       optionClass += ' selected';
-      checkIcon = `<span class="ml-auto text-blue-600 dark:text-blue-400 font-semibold text-xs flex items-center shrink-0 pl-2">Đang chọn</span>`;
+      checkIcon = `<span class="option-status ml-auto text-blue-600 dark:text-blue-400 font-semibold text-xs flex items-center shrink-0 pl-2">Đang chọn</span>`;
     }
 
     const disabledAttr = isAnswered ? 'style="cursor: default;"' : '';
 
     return `
       <div class="${optionClass} mb-2.5" ${disabledAttr} onclick="selectOption(${q.id}, ${origOptIdx})">
-        <div class="w-7 h-7 rounded-full border flex items-center justify-center font-bold text-xs mr-3 shrink-0 ${isThisSelected ? 'bg-blue-600 text-white border-blue-600' : 'bg-blue-600/10 dark:bg-blue-950/60 border-blue-600/25 dark:border-blue-800 text-blue-800 dark:text-blue-200'}">
+        <div class="option-letter w-7 h-7 rounded-full border flex items-center justify-center font-bold text-xs mr-3 shrink-0 ${isThisSelected ? 'bg-blue-600 text-white border-blue-600' : 'bg-blue-600/10 dark:bg-blue-950/60 border-blue-600/25 dark:border-blue-800 text-blue-800 dark:text-blue-200'}">
           ${letters[visualIdx]}
         </div>
-        <div class="flex-1 text-slate-800 dark:text-slate-200 text-sm md:text-base leading-relaxed">
+        <div class="option-text flex-1 text-slate-800 dark:text-slate-200 text-sm md:text-base leading-relaxed">
           ${optText}
         </div>
         ${checkIcon}
