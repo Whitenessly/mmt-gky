@@ -594,12 +594,12 @@ function bindEvents() {
       const currentQ = state.filteredQuestions[state.currentIndex];
       const keyLower = e.key.toLowerCase();
 
-      if (e.key === 'ArrowLeft') {
+      if (e.key === 'ArrowLeft' || keyLower === 'q') {
         e.preventDefault();
         dom.prevBtn.click();
         return;
       }
-      if (e.key === 'ArrowRight') {
+      if (e.key === 'ArrowRight' || keyLower === 'e') {
         e.preventDefault();
         dom.nextBtn.click();
         return;
