@@ -2,9 +2,9 @@
   {
     "id": 1273,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.273] Sử dụng lệnh IPconfig khi muốn:",
     "options": [
@@ -19,9 +19,9 @@
   {
     "id": 1274,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.274] Lệnh Tracert dùng để:",
     "options": [
@@ -36,9 +36,9 @@
   {
     "id": 1275,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.275] Lệnh Netstat dùng để:",
     "options": [
@@ -53,9 +53,9 @@
   {
     "id": 1276,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.276] Trong cú pháp lệnh telnet ip/host port bao gồm các tham số:",
     "options": [
@@ -70,9 +70,9 @@
   {
     "id": 1277,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.277] Wireshark là một công cụ để:",
     "options": [
@@ -87,9 +87,9 @@
   {
     "id": 1278,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.278] Lệnh nào sẽ hiển thị kết quả dưới đây:<pre class=\"mt-3 p-3.5 rounded-xl bg-slate-900 text-slate-100 text-xs font-mono overflow-x-auto leading-relaxed border border-slate-700\">Reply from 74.125.128.102: byte=32 time=50ms TTL=45\nReply from 74.125.128.102: byte=32 time=51ms TTL=45\nReply from 74.125.128.102: byte=32 time=56ms TTL=45\nReply from 74.125.128.102: byte=32 time=52ms TTL=45\nPackets: Sent = 4, Received = 4, Lost = 0 &lt;0% lost&gt;\nApproximate round trip times in milli-seconds:\nMinimum = 50ms, Maximum = 56ms, Average = 52ms</pre>",
     "options": [
@@ -104,9 +104,9 @@
   {
     "id": 1279,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.279] Lệnh nào sẽ hiển thị kết quả dưới đây:<pre class=\"mt-3 p-3.5 rounded-xl bg-slate-900 text-slate-100 text-xs font-mono overflow-x-auto leading-relaxed border border-slate-700\">Proto  Local Address          Foreign Address        State\nTCP    0.0.0.0:7              nam-PC:0               LISTENING\nTCP    0.0.0.0:9              nam-PC:0               LISTENING\nTCP    0.0.0.0:13             nam-PC:0               LISTENING\nTCP    0.0.0.0:17             nam-PC:0               LISTENING</pre>",
     "options": [
@@ -121,9 +121,9 @@
   {
     "id": 1280,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.280] Công cụ nào sẽ hiển thị các thông tin như dưới đây:<pre class=\"mt-3 p-3.5 rounded-xl bg-slate-900 text-slate-100 text-xs font-mono overflow-x-auto leading-relaxed border border-slate-700\">+ Frame 2 (228 bytes on wire, 228 bytes captured)\n+ Ethernet II, Src: Microsof_2a:45:d2 (00:03:ff:2a:45:d2), Dst: Broadcast (ff:ff:ff:ff:ff:ff)\n+ Internet Protocol, Src: 192.168.0.122 (192.168.0.122), Dst: 192.168.0.255 (192.168.0.255)\n+ User Datagram Protocol, Src Port: netbios-dgm (138), Dst Port: netbios-dgm (138)\n- NetBIOS Datagram Service\n    Message Type: Direct_group datagram (17)\n    More fragments follow: No\n    This is first fragment: Yes\n    Node Type: B node (0)\n    Datagram ID: 0x8050\n    Source IP: 192.168.0.122 (192.168.0.122)\n    Source Port: 138\n    Datagram length: 172 bytes</pre>",
     "options": [
@@ -138,9 +138,9 @@
   {
     "id": 1281,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.281] Lệnh nào sẽ hiển thị kết quả dưới đây:<pre class=\"mt-3 p-3.5 rounded-xl bg-slate-900 text-slate-100 text-xs font-mono overflow-x-auto leading-relaxed border border-slate-700\">  1    &lt;1 ms    &lt;1 ms    &lt;1 ms  RouterA [172.16.9.1]\n  2     1 ms     1 ms     1 ms  routerB [203.162.39.97]\n  3    30 ms     9 ms    47 ms  serverX [203.162.204.21]</pre>",
     "options": [
@@ -155,9 +155,9 @@
   {
     "id": 1282,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.282] Lệnh nào sau đây cho biết địa chỉ IP của máy tính:",
     "options": [
@@ -172,9 +172,9 @@
   {
     "id": 1283,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.283] Lệnh PING dùng để:",
     "options": [
@@ -189,9 +189,9 @@
   {
     "id": 1284,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.284] Lệnh nào dưới đây được dùng để xác định đường truyền (trong hệ điều hành Windows):",
     "options": [
@@ -206,9 +206,9 @@
   {
     "id": 1285,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.285] Tiện ích TCP/IP nào dùng để kiểm tra sự kết nối mạng:",
     "options": [
@@ -223,9 +223,9 @@
   {
     "id": 1286,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.286] Những khẳng định nào sau đây là đúng khi nói về các mô hình kết nối ADSL:",
     "options": [
@@ -240,9 +240,9 @@
   {
     "id": 1287,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.287] Công nghệ ADSL là công nghệ đường dây thuê bao số truy nhập:",
     "options": [
@@ -257,9 +257,9 @@
   {
     "id": 1288,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.288] Khi quên mật khẩu của ADSL Router, làm cách nào để khôi phục mật khẩu mặc định:",
     "options": [
@@ -274,9 +274,9 @@
   {
     "id": 1289,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.289] Thực hiện cấu hình ADSL Router để kết nối Internet, những thông số cơ bản cần thiết lập là:",
     "options": [
@@ -291,9 +291,9 @@
   {
     "id": 1290,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.290] Trang thiết bị mạng trung tâm dùng để kết nối các máy tính trong mạng hình sao (STAR):",
     "options": [
@@ -308,9 +308,9 @@
   {
     "id": 1291,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.291] Chương trình Traceroute sử dụng các giao thức nào:",
     "options": [
@@ -325,9 +325,9 @@
   {
     "id": 1292,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.292] Thiết bị Bridge cho phép:",
     "options": [
@@ -342,9 +342,9 @@
   {
     "id": 1293,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.293] Modem dùng để:",
     "options": [
@@ -359,9 +359,9 @@
   {
     "id": 1294,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.294] Bạn đang sử dụng FTP trong Command Promt, bạn muốn tạo một thư mục mang tên \"Test\" trên máy cục bộ của bạn (bạn vẫn không thoát khỏi FTP). Bạn sẽ sử dụng lệnh gì:",
     "options": [
@@ -376,9 +376,9 @@
   {
     "id": 1295,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.295] Trong các cơ chế sau đây, cơ chế nào được sử dụng để cài đặt Web cache:",
     "options": [
@@ -393,9 +393,9 @@
   {
     "id": 1296,
     "exam_type": "ngan_hang",
-    "chapter": 8,
-    "chapter_code": "nh_8",
-    "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+    "chapter": 6,
+    "chapter_code": "practice",
+    "chapter_title": "Thực Hành & Công Cụ Mạng",
     "category": "Công Cụ & Thực Hành Mạng",
     "question": "[Câu 1.296] Sợi cáp xoắn nối giữa card mạng với hub thì:",
     "options": [
