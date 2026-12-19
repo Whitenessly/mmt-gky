@@ -245,9 +245,19 @@
 
         <!-- Question Palette Box -->
         <div class="bg-[#f3efe1] dark:bg-[#111c33] rounded-2xl p-5 border border-[#d6ceb4] dark:border-blue-900/50 shadow-sm">
-          <div class="flex items-center justify-between mb-3 pb-2.5 border-b border-[#dcd5bf] dark:border-blue-900/50">
+          <div class="flex items-center justify-between gap-2 mb-3 pb-2.5 border-b border-[#dcd5bf] dark:border-blue-900/50">
             <h3 class="font-bold text-sm text-slate-900 dark:text-white">Bảng danh sách câu hỏi</h3>
-            <span class="text-xs text-blue-700/80 dark:text-blue-300/70">Chọn câu để nhảy tới</span>
+            <button
+              id="jumpUnansweredBtn"
+              type="button"
+              title="Chuyển tới câu chưa làm tiếp theo"
+              class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold bg-blue-600/10 hover:bg-blue-600/20 dark:bg-blue-900/50 dark:hover:bg-blue-800/60 text-blue-700 dark:text-blue-200 border border-blue-600/25 dark:border-blue-700/70 transition shrink-0 disabled:opacity-40 disabled:cursor-not-allowed"
+            >
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 5l7 7-7 7M5 5l7 7-7 7"/>
+              </svg>
+              <span id="jumpUnansweredBtnText">Câu chưa làm</span>
+            </button>
           </div>
 
           <!-- Grid of numbers -->
@@ -301,6 +311,6 @@
   </main>
 
   <script src="src/questions_bundle.js?v=3.3"></script>
-  <script src="script.js?v=3.5"></script>
+  <script src="script.js?v=3.6"></script>
 </body>
 </html>
