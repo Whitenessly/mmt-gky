@@ -51,6 +51,8 @@ function initDom() {
 
     mainQuizContainer: document.getElementById('mainQuizContainer'),
     paletteContainer: document.getElementById('paletteContainer'),
+    jumpUnansweredBtn: document.getElementById('jumpUnansweredBtn'),
+    jumpUnansweredBtnText: document.getElementById('jumpUnansweredBtnText'),
 
     pagedControls: document.getElementById('pagedControls'),
     prevBtn: document.getElementById('prevBtn'),
@@ -565,13 +567,178 @@ function bindEvents() {
     }
   });
 
-  // Hệ thống phím tắt bàn phím (đồng bộ chuẩn web Lịch sử Đảng + GitHub search "/")
+  if (dom.jumpUnansweredBtn) {
+    dom.jumpUnansweredBtn.addEventListener('click', () => {
+      jumpToNextUnanswered();
+    });
+  }
+
+  // Hệ thống phím tắt bàn phím (hỗ trợ bộ gõ tiếng Việt Telex/UniKey + GitHub search "/")
+  const IME_BURST_IDLE_MS = 25;
+  const IME_DUP_GUARD_MS = 35;
+  const SWALLOWED_KEYUP_WINDOW_MS = 600;
+  const OPTION_CODE_MAP = {
+    Digit1: 0, Digit2: 1, Digit3: 2, Digit4: 3,
+    KeyA: 0, KeyB: 1, KeyC: 2, KeyD: 3
+  };
+  const NUMPAD_CODE_MAP = { Numpad1: 0, Numpad2: 1, Numpad3: 2, Numpad4: 3 };
+  const TELEX_GRAVE_SET = new Set(['à', 'ầ', 'ằ', 'è', 'ề', 'ì', 'ò', 'ồ', 'ờ', 'ù', 'ừ', 'ỳ']);
+  const TELEX_HOOK_SET = new Set(['ả', 'ẩ', 'ẳ', 'ẻ', 'ể', 'ỉ', 'ỏ', 'ổ', 'ở', 'ủ', 'ử', 'ỷ']);
+
+  let imeBurstTimer = null;
+  let imeBurstBackspaces = 0;
+  let imeBurstEntries = [];
+  let imeBurstEntryCodes = new Set();
+  let swallowedKeyupCandidate = null;
+  let pendingSwallowedKeyupAt = -Infinity;
+  let lastShortcut = { action: '', at: -Infinity };
+
+  function isEditableTarget(el) {
+    if (!el) return false;
+    const tag = el.tagName;
+    return tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || el.isContentEditable;
+  }
+
+  function resolveActionFromCode(code, numLock) {
+    if (code === 'ArrowLeft' || code === 'KeyQ') return 'prev';
+    if (code === 'ArrowRight' || code === 'KeyE') return 'next';
+    if (typeof OPTION_CODE_MAP[code] === 'number') return `opt:${OPTION_CODE_MAP[code]}`;
+    if (numLock && typeof NUMPAD_CODE_MAP[code] === 'number') return `opt:${NUMPAD_CODE_MAP[code]}`;
+    if (code === 'KeyR') return 'retry';
+    if (code === 'KeyF') return 'flag';
+    return null;
+  }
+
+  function resolveTelexAccentAction(key) {
+    const k = (key || '').normalize('NFC').toLowerCase();
+    if (TELEX_GRAVE_SET.has(k)) return 'flag';
+    if (TELEX_HOOK_SET.has(k)) return 'retry';
+    if (k === 'ê') return 'next';
+    if (k === 'â') return 'opt:0';
+    if (k === 'đ') return 'opt:3';
+    return null;
+  }
+
+  function resolveActionFromKey(key) {
+    const accentAction = resolveTelexAccentAction(key);
+    if (accentAction) return accentAction;
+    const k = (key || '').normalize('NFC').toLowerCase();
+    if (k === 'arrowleft' || k === 'q') return 'prev';
+    if (k === 'arrowright' || k === 'e') return 'next';
+    if (k === '1' || k === 'a') return 'opt:0';
+    if (k === '2' || k === 'b') return 'opt:1';
+    if (k === '3' || k === 'c') return 'opt:2';
+    if (k === '4' || k === 'd') return 'opt:3';
+    if (k === 'r') return 'retry';
+    if (k === 'f') return 'flag';
+    return null;
+  }
+
+  function resolveBurstAction(backspaces, entries) {
+    if (entries.length === 0) return null;
+    // Khi số ký tự bơm ra > số Backspace (vd: BS + e + e, BS + ê + f), UniKey đang khôi phục ký tự gốc
+    // kèm phím người dùng vừa bấm ở cuối chuỗi.
+    if (entries.length > backspaces) {
+      const last = entries[entries.length - 1];
+      return resolveActionFromCode(last.code, last.numLock) || resolveActionFromKey(last.key);
+    }
+    // Khi số ký tự <= số Backspace (vd: BS + ê, BS + BS + đ + e), UniKey vừa ghép dấu tiếng Việt.
+    for (const entry of entries) {
+      const accentAction = resolveTelexAccentAction(entry.key);
+      if (accentAction) return accentAction;
+    }
+    const last = entries[entries.length - 1];
+    return resolveActionFromCode(last.code, last.numLock) || resolveActionFromKey(last.key);
+  }
+
+  function executePagedAction(action, isRepeat = false) {
+    if (!action || state.viewType !== 'paged') return false;
+    const now = performance.now();
+    // Chặn kích hoạt kép khi bộ gõ bơm 2 ký tự giống nhau trong vài mili-giây không kèm Backspace
+    if (!isRepeat && lastShortcut.action === action && (now - lastShortcut.at) < IME_DUP_GUARD_MS) {
+      return false;
+    }
+    lastShortcut = { action, at: now };
+
+    if (action === 'prev') {
+      dom.prevBtn.click();
+      return true;
+    }
+    if (action === 'next') {
+      dom.nextBtn.click();
+      return true;
+    }
+
+    const currentQ = state.filteredQuestions[state.currentIndex];
+    if (!currentQ) return false;
+
+    if (action.startsWith('opt:')) {
+      const visualIdx = Number(action.slice(4));
+      const perm = getOptionsPermutation(currentQ);
+      const origOptIndex = perm[visualIdx];
+      if (origOptIndex !== undefined) {
+        selectOption(currentQ.id, origOptIndex, true);
+        return true;
+      }
+      return false;
+    }
+    if (action === 'retry') {
+      retryQuestion(currentQ.id);
+      return true;
+    }
+    if (action === 'flag') {
+      toggleQuestionFlag(currentQ.id);
+      return true;
+    }
+    return false;
+  }
+
+  function flushImeBurst() {
+    if (imeBurstTimer !== null) {
+      clearTimeout(imeBurstTimer);
+      imeBurstTimer = null;
+    }
+    const backspaces = imeBurstBackspaces;
+    const entries = imeBurstEntries;
+    const keyupFallback = swallowedKeyupCandidate;
+    imeBurstBackspaces = 0;
+    imeBurstEntries = [];
+    imeBurstEntryCodes = new Set();
+    swallowedKeyupCandidate = null;
+
+    if (state.viewType !== 'paged' || isEditableTarget(document.activeElement)) {
+      return false;
+    }
+
+    const action = resolveBurstAction(backspaces, entries);
+    if (action) {
+      pendingSwallowedKeyupAt = -Infinity;
+      return executePagedAction(action, false);
+    }
+    if (keyupFallback) {
+      pendingSwallowedKeyupAt = -Infinity;
+      return executePagedAction(keyupFallback, false);
+    }
+    // Dự phòng nếu UniKey dùng clipboard (BS + Ctrl+V) hoặc trình duyệt trả 'Unidentified' trên keydown
+    pendingSwallowedKeyupAt = performance.now();
+    return false;
+  }
+
+  function scheduleImeBurstFlush() {
+    if (imeBurstTimer !== null) {
+      clearTimeout(imeBurstTimer);
+    }
+    imeBurstTimer = setTimeout(flushImeBurst, IME_BURST_IDLE_MS);
+  }
+
   document.addEventListener('keydown', (e) => {
     // Bỏ qua nếu đang giữ phím bổ trợ (Ctrl / Alt / Meta) để không cản Ctrl+R, Ctrl+F...
-    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.ctrlKey || e.metaKey || e.altKey) {
+      if (imeBurstTimer === null) pendingSwallowedKeyupAt = -Infinity;
+      return;
+    }
 
-    const tag = e.target.tagName;
-    const isTyping = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || e.target.isContentEditable;
+    const isTyping = isEditableTarget(e.target);
 
     // Đóng popover Cài đặt khi nhấn Escape
     if (e.key === 'Escape' && dom.settingsPanel && !dom.settingsPanel.classList.contains('hidden')) {
@@ -588,69 +755,77 @@ function bindEvents() {
       return;
     }
 
-    if (isTyping) return;
+    if (isTyping || state.viewType !== 'paged') return;
 
-    if (state.viewType === 'paged') {
-      const currentQ = state.filteredQuestions[state.currentIndex];
-      const code = e.code;
+    const code = e.code || '';
+    const numLock = Boolean(e.getModifierState && e.getModifierState('NumLock'));
 
-      // Dùng e.code (phím vật lý) để tránh xung đột bộ gõ tiếng Việt (Telex/UniKey)
-      // khi e.key là 'Process' / keyCode 229 hoặc ký tự Unicode chèn lại (e.code === '').
-      if (code === 'ArrowLeft' || e.key === 'ArrowLeft' || code === 'KeyQ') {
-        e.preventDefault();
-        dom.prevBtn.click();
-        return;
-      }
-      if (code === 'ArrowRight' || e.key === 'ArrowRight' || code === 'KeyE') {
-        e.preventDefault();
-        dom.nextBtn.click();
-        return;
-      }
+    // Gom chuỗi Backspace + ký tự thay thế do UniKey bơm ra thành đúng 1 thao tác phím
+    if (code === 'Backspace' || e.key === 'Backspace') {
+      e.preventDefault();
+      imeBurstBackspaces++;
+      scheduleImeBurstFlush();
+      return;
+    }
 
-      if (!currentQ) return;
-
-      // Enter: xác nhận đáp án đang chọn tạm khi bật chế độ "Chọn trước, xác nhận sau"
-      if (e.key === 'Enter' && state.answerMode === 'confirm') {
-        const insideHeader = e.target.closest && e.target.closest('header');
-        if (!insideHeader &&
-            state.userAnswers[currentQ.id] === undefined &&
-            state.pendingAnswers[currentQ.id] !== undefined) {
+    if (imeBurstTimer !== null) {
+      if (code === 'ArrowLeft' || code === 'ArrowRight' || e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+        flushImeBurst();
+      } else {
+        imeBurstEntries.push({ code, key: e.key, numLock });
+        if (code) imeBurstEntryCodes.add(code);
+        if (resolveActionFromCode(code, numLock) || resolveActionFromKey(e.key)) {
           e.preventDefault();
-          confirmAnswer(currentQ.id);
-          return;
         }
-      }
-
-      // 1-4 hoặc A-D chọn đáp án
-      const optionCodeMap = {
-        'Digit1': 0, 'Digit2': 1, 'Digit3': 2, 'Digit4': 3,
-        'KeyA': 0, 'KeyB': 1, 'KeyC': 2, 'KeyD': 3
-      };
-      const numpadCodeMap = { 'Numpad1': 0, 'Numpad2': 1, 'Numpad3': 2, 'Numpad4': 3 };
-      const rawIdx = optionCodeMap[code] !== undefined && typeof optionCodeMap[code] === 'number'
-        ? optionCodeMap[code]
-        : (e.getModifierState && e.getModifierState('NumLock') ? numpadCodeMap[code] : undefined);
-      if (typeof rawIdx === 'number') {
-        const perm = getOptionsPermutation(currentQ);
-        const origOptIndex = perm[rawIdx];
-        if (origOptIndex !== undefined) {
-          selectOption(currentQ.id, origOptIndex, true);
-        }
+        scheduleImeBurstFlush();
         return;
       }
+    }
 
-      // R: làm lại câu hiện tại
-      if (code === 'KeyR') {
+    pendingSwallowedKeyupAt = -Infinity;
+
+    // Enter: xác nhận đáp án đang chọn tạm khi bật chế độ "Chọn trước, xác nhận sau"
+    if (e.key === 'Enter' && state.answerMode === 'confirm') {
+      const currentQ = state.filteredQuestions[state.currentIndex];
+      const insideHeader = e.target.closest && e.target.closest('header');
+      if (currentQ && !insideHeader &&
+          state.userAnswers[currentQ.id] === undefined &&
+          state.pendingAnswers[currentQ.id] !== undefined) {
         e.preventDefault();
-        retryQuestion(currentQ.id);
+        confirmAnswer(currentQ.id);
         return;
       }
+    }
 
-      // F: đánh dấu xem lại
-      if (code === 'KeyF') {
-        e.preventDefault();
-        toggleQuestionFlag(currentQ.id);
+    const action = resolveActionFromCode(code, numLock) || resolveActionFromKey(e.key);
+    if (!action) return;
+
+    if (!action.startsWith('opt:')) {
+      e.preventDefault();
+    }
+    executePagedAction(action, Boolean(e.repeat));
+  });
+
+  document.addEventListener('keyup', (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (state.viewType !== 'paged' || isEditableTarget(e.target)) return;
+
+    const code = e.code || '';
+    if (!code || code === 'ArrowLeft' || code === 'ArrowRight') return;
+    const numLock = Boolean(e.getModifierState && e.getModifierState('NumLock'));
+    const action = resolveActionFromCode(code, numLock);
+    if (!action) return;
+
+    if (imeBurstTimer !== null) {
+      if (!imeBurstEntryCodes.has(code)) {
+        swallowedKeyupCandidate = action;
       }
+      return;
+    }
+
+    if ((performance.now() - pendingSwallowedKeyupAt) < SWALLOWED_KEYUP_WINDOW_MS) {
+      pendingSwallowedKeyupAt = -Infinity;
+      executePagedAction(action, false);
     }
   });
 }
@@ -849,10 +1024,59 @@ function renderProgress() {
   dom.scoreBadge.textContent = `Điểm: ${score10}/10 (${correct}/${total} câu đúng)`;
 }
 
+function findNextUnansweredIndex() {
+  const list = state.filteredQuestions;
+  const total = list.length;
+  if (total === 0) return -1;
+
+  const start = (state.currentIndex >= 0 && state.currentIndex < total) ? state.currentIndex : -1;
+  for (let offset = 1; offset <= total; offset++) {
+    const idx = (start + offset) % total;
+    if (state.userAnswers[list[idx].id] === undefined) {
+      return idx;
+    }
+  }
+  return -1;
+}
+
+function jumpToNextUnanswered() {
+  const targetIdx = findNextUnansweredIndex();
+  if (targetIdx === -1) return;
+
+  const targetQ = state.filteredQuestions[targetIdx];
+  state.currentIndex = targetIdx;
+  if (state.viewType === 'list') {
+    const targetCard = document.getElementById(`q-card-${targetQ.id}`);
+    if (targetCard) targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  } else {
+    renderApp();
+    scrollToQuestion();
+  }
+}
+
+function updateJumpUnansweredButton() {
+  if (!dom.jumpUnansweredBtn) return;
+  const total = state.filteredQuestions.length;
+  const unansweredCount = state.filteredQuestions.filter(q => state.userAnswers[q.id] === undefined).length;
+  dom.jumpUnansweredBtn.disabled = unansweredCount === 0;
+
+  if (dom.jumpUnansweredBtnText) {
+    dom.jumpUnansweredBtnText.textContent = (total > 0 && unansweredCount === 0) ? 'Đã làm hết' : 'Câu chưa làm';
+  }
+  if (total === 0) {
+    dom.jumpUnansweredBtn.title = 'Không có câu hỏi phù hợp';
+  } else if (unansweredCount === 0) {
+    dom.jumpUnansweredBtn.title = 'Bạn đã làm hết các câu trong danh sách hiện tại';
+  } else {
+    dom.jumpUnansweredBtn.title = `Chuyển tới câu chưa làm tiếp theo (còn ${unansweredCount} câu)`;
+  }
+}
+
 function renderPalette() {
   const container = dom.paletteContainer;
   const prevScrollTop = container.scrollTop;
   container.innerHTML = '';
+  updateJumpUnansweredButton();
   if (state.filteredQuestions.length === 0) {
     container.innerHTML = '<p class="text-xs text-slate-500 col-span-full text-center py-2">Không có câu hỏi phù hợp.</p>';
     return;
