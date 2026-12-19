@@ -592,14 +592,16 @@ function bindEvents() {
 
     if (state.viewType === 'paged') {
       const currentQ = state.filteredQuestions[state.currentIndex];
-      const keyLower = e.key.toLowerCase();
+      const code = e.code;
 
-      if (e.key === 'ArrowLeft' || keyLower === 'q') {
+      // Dùng e.code (phím vật lý) để tránh xung đột bộ gõ tiếng Việt (Telex/UniKey)
+      // khi e.key là 'Process' / keyCode 229 hoặc ký tự Unicode chèn lại (e.code === '').
+      if (code === 'ArrowLeft' || e.key === 'ArrowLeft' || code === 'KeyQ') {
         e.preventDefault();
         dom.prevBtn.click();
         return;
       }
-      if (e.key === 'ArrowRight' || keyLower === 'e') {
+      if (code === 'ArrowRight' || e.key === 'ArrowRight' || code === 'KeyE') {
         e.preventDefault();
         dom.nextBtn.click();
         return;
@@ -620,11 +622,17 @@ function bindEvents() {
       }
 
       // 1-4 hoặc A-D chọn đáp án
-      const optionKeyMap = { '1': 0, '2': 1, '3': 2, '4': 3, 'a': 0, 'b': 1, 'c': 2, 'd': 3 };
-      if (keyLower in optionKeyMap) {
-        const visualIdx = optionKeyMap[keyLower];
+      const optionCodeMap = {
+        'Digit1': 0, 'Digit2': 1, 'Digit3': 2, 'Digit4': 3,
+        'KeyA': 0, 'KeyB': 1, 'KeyC': 2, 'KeyD': 3
+      };
+      const numpadCodeMap = { 'Numpad1': 0, 'Numpad2': 1, 'Numpad3': 2, 'Numpad4': 3 };
+      const rawIdx = optionCodeMap[code] !== undefined && typeof optionCodeMap[code] === 'number'
+        ? optionCodeMap[code]
+        : (e.getModifierState && e.getModifierState('NumLock') ? numpadCodeMap[code] : undefined);
+      if (typeof rawIdx === 'number') {
         const perm = getOptionsPermutation(currentQ);
-        const origOptIndex = perm[visualIdx];
+        const origOptIndex = perm[rawIdx];
         if (origOptIndex !== undefined) {
           selectOption(currentQ.id, origOptIndex, true);
         }
@@ -632,14 +640,14 @@ function bindEvents() {
       }
 
       // R: làm lại câu hiện tại
-      if (keyLower === 'r') {
+      if (code === 'KeyR') {
         e.preventDefault();
         retryQuestion(currentQ.id);
         return;
       }
 
       // F: đánh dấu xem lại
-      if (keyLower === 'f') {
+      if (code === 'KeyF') {
         e.preventDefault();
         toggleQuestionFlag(currentQ.id);
       }
