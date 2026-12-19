@@ -2,9 +2,9 @@
   {
     "id": 1218,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.218] Frame là dữ liệu ở tầng:",
     "options": [
@@ -19,9 +19,9 @@
   {
     "id": 1219,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.219] Kiểm soát lỗi và kiểm soát luồng dữ liệu được thực hiện bởi:",
     "options": [
@@ -36,9 +36,9 @@
   {
     "id": 1220,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.220] Giao thức nào dùng để chuyển đổi từ địa chỉ IP sang địa chỉ vật lý MAC:",
     "options": [
@@ -53,9 +53,9 @@
   {
     "id": 1221,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.221] Tiến trình cho phép host tự động lấy địa chỉ IP cho nó từ server khi kết nối vào mạng:",
     "options": [
@@ -70,9 +70,9 @@
   {
     "id": 1222,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.222] CSMA/CD là phương pháp truy nhập ngẫu nhiên sử dụng cho mạng có cấu trúc hình:",
     "options": [
@@ -87,9 +87,9 @@
   {
     "id": 1223,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.223] CSMA/CD là viết tắt của:",
     "options": [
@@ -104,9 +104,9 @@
   {
     "id": 1224,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.224] Ba byte đầu tiên của địa chỉ MAC cho biết thông tin gì:",
     "options": [
@@ -121,9 +121,9 @@
   {
     "id": 1225,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.225] Trang thiết bị mạng nào dùng để nối các mạng và kiểm soát được broadcast:",
     "options": [
@@ -138,9 +138,9 @@
   {
     "id": 1226,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.226] Địa chỉ nào dưới đây là địa chỉ tầng 2 (địa chỉ MAC):",
     "options": [
@@ -155,9 +155,9 @@
   {
     "id": 1227,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.227] CSMA/CD là kiểu truy cập nào trong các kiểu sau đây:",
     "options": [
@@ -172,9 +172,9 @@
   {
     "id": 1228,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.228] Phương pháp truy nhập nào dưới đây lắng nghe lưu thông mạng trên đường truyền trước khi truyền dữ liệu:",
     "options": [
@@ -189,9 +189,9 @@
   {
     "id": 1229,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.229] Chuẩn nào dưới đây đặc tả về chuẩn kiến trúc mạng cục bộ cho Ethernet, bao gồm các chuẩn tầng vật lý và tầng con MAC:",
     "options": [
@@ -206,9 +206,9 @@
   {
     "id": 1230,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.230] Địa chỉ vật lý (MAC Address) nào sau đây là không đúng:",
     "options": [
@@ -223,9 +223,9 @@
   {
     "id": 1231,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.231] Thiết bị Hub cho phép:",
     "options": [
@@ -240,9 +240,9 @@
   {
     "id": 1232,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.232] Máy tính A và Z có địa chỉ trên 2 SUBNET khác nhau. Điều gì xảy ra khi máy tính A gửi broadcasts (ARP request) đi tìm địa chỉ MAC của máy tính Z:",
     "options": [
@@ -257,9 +257,9 @@
   {
     "id": 1233,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.233] Điều gì xảy ra khi máy tính A gửi broadcasts (ARP request) đi tìm địa chỉ MAC của máy tính B trên cùng một mạng:",
     "options": [
@@ -274,9 +274,9 @@
   {
     "id": 1234,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.234] Trong mô hình OSI, việc xác định địa chỉ vật lý từ địa chỉ logic là trách nhiệm của:",
     "options": [
@@ -291,9 +291,9 @@
   {
     "id": 1235,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.235] Dịch vụ nào sau đây mà tầng liên kết dữ liệu phải cung cấp:",
     "options": [
@@ -308,9 +308,9 @@
   {
     "id": 1236,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.236] Giả sử người ta sẽ bổ sung 1 bit kiểm tra vào cuối của dòng dữ liệu gửi đi sao cho tổng số bit 1 trong chuỗi mới là một số lẻ. Bên nhận nhận được chuỗi 1000101010001 thì:",
     "options": [
@@ -325,9 +325,9 @@
   {
     "id": 1237,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.237] Switch là thiết bị hoạt động ở tầng:",
     "options": [
@@ -342,9 +342,9 @@
   {
     "id": 1238,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.238] Công nghệ Ethernet sử dụng phương pháp truy nhập đường truyền nào sau đây:",
     "options": [
@@ -359,9 +359,9 @@
   {
     "id": 1239,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.239] Phát biểu nào sau đây là đúng nhất cho Switch:",
     "options": [
@@ -376,9 +376,9 @@
   {
     "id": 1240,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.240] Điều gì sẽ xảy ra với dữ liệu khi có xung đột (collision) trong quá trình truyền dữ liệu:",
     "options": [
@@ -393,9 +393,9 @@
   {
     "id": 1241,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.241] Công nghệ LAN nào sử dụng kỹ thuật CSMA/CD:",
     "options": [
@@ -410,9 +410,9 @@
   {
     "id": 1242,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.242] Trang thiết bị mạng nào sau đây làm giảm bớt sự xung đột (collisions):",
     "options": [
@@ -427,9 +427,9 @@
   {
     "id": 1243,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.243] Để hạn chế sự đụng độ (collision) của các gói tin trên mạng, người ta chia mạng thành các mạng nhỏ hơn và nối kết chúng lại bằng các thiết bị:",
     "options": [
@@ -444,9 +444,9 @@
   {
     "id": 1244,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.244] Chuỗi số \"00-08-ac-41-5d-9f\" có thể là:",
     "options": [
@@ -461,9 +461,9 @@
   {
     "id": 1245,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.245] Địa chỉ nào được Switch sử dụng khi quyết định gửi data sang cổng (port) nào:",
     "options": [
@@ -478,9 +478,9 @@
   {
     "id": 1246,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.246] Dịch vụ nào sau đây mà tầng liên kết dữ liệu phải cung cấp:",
     "options": [
@@ -495,9 +495,9 @@
   {
     "id": 1247,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.247] Giả sử có một Hệ thống 2 LAN segment được nối với nhau qua một router là máy tính. Máy tính đóng vai trò Router có bao nhiêu card mạng:",
     "options": [
@@ -512,9 +512,9 @@
   {
     "id": 1248,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.248] Chọn định nghĩa đúng về địa chỉ MAC:",
     "options": [
@@ -529,9 +529,9 @@
   {
     "id": 1249,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.249] Công nghệ nào sau đây có độ đài của khung dữ liệu cố định:",
     "options": [
@@ -546,9 +546,9 @@
   {
     "id": 1250,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.250] Độ dài của khung dữ liệu của ATM là:",
     "options": [
@@ -563,9 +563,9 @@
   {
     "id": 1251,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.251] ATM có tốc độ trao đổi thông tin từ:",
     "options": [
@@ -580,9 +580,9 @@
   {
     "id": 1252,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.252] Chuẩn IEEE 802 chia tầng Liên kết dữ liệu của mô hình OSI thành 2 tầng con:",
     "options": [
@@ -597,9 +597,9 @@
   {
     "id": 1253,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.253] Fast Ethernet còn được gọi là:",
     "options": [
@@ -614,9 +614,9 @@
   {
     "id": 1254,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.254] Tốc độ truyền dữ liệu của topology 1000Base-FX là:",
     "options": [
@@ -631,9 +631,9 @@
   {
     "id": 1255,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.255] Kỹ thuật mạng LAN Fast Ethernet có tốc độ truyền dữ liệu cơ bản là:",
     "options": [
@@ -648,9 +648,9 @@
   {
     "id": 1256,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.256] Chuẩn WLAN 802.11b/g có tốc độ truyền dữ liệu tương ứng là:",
     "options": [
@@ -665,9 +665,9 @@
   {
     "id": 1257,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.257] Tần số hoạt động của chuẩn WLAN 802.11g là:",
     "options": [
@@ -682,9 +682,9 @@
   {
     "id": 1258,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.258] Đường truyền tín hiệu tương tự, đường truyền âm thoại chuẩn được sử dụng trong các cuộc giao tiếp qua điện thoại gọi là đường truyền:",
     "options": [
@@ -699,9 +699,9 @@
   {
     "id": 1259,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.259] Chức năng của Proxy là gì:",
     "options": [
@@ -716,9 +716,9 @@
   {
     "id": 1260,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.260] Trình điều khiển (driver) là:",
     "options": [
@@ -733,9 +733,9 @@
   {
     "id": 1261,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.261] Giao thức nào trong các giao thức sau dùng trong mô hình mạng WAN:",
     "options": [
@@ -750,9 +750,9 @@
   {
     "id": 1262,
     "exam_type": "ngan_hang",
-    "chapter": 6,
-    "chapter_code": "nh_6",
-    "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+    "chapter": 5,
+    "chapter_code": "ch5",
+    "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
     "category": "Tầng Liên Kết & Vật Lý",
     "question": "[Câu 1.262] Giao thức nào trong các giao thức sau dùng trong mô hình mạng LAN:",
     "options": [

@@ -2,9 +2,9 @@
   {
     "id": 1058,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.58] Thứ tự của các tầng trong mô hình tham chiếu OSI:",
     "options": [
@@ -19,9 +19,9 @@
   {
     "id": 1059,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.59] Thứ tự các tầng từ cao đến thấp trong mô hình TCP/IP:",
     "options": [
@@ -36,9 +36,9 @@
   {
     "id": 1060,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.60] Thứ tự đúng của các đơn vị dữ liệu trong mô hình TCP/IP:",
     "options": [
@@ -53,9 +53,9 @@
   {
     "id": 1061,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.61] Thứ tự các tầng của mô hình OSI theo thứ tự từ trên xuống là:",
     "options": [
@@ -70,9 +70,9 @@
   {
     "id": 1062,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.62] Chức năng của tầng trình diễn là chuyển đổi:",
     "options": [
@@ -87,9 +87,9 @@
   {
     "id": 1063,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.63] Chức năng của tầng giao vận là:",
     "options": [
@@ -104,9 +104,9 @@
   {
     "id": 1064,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.64] Chức năng của tầng mạng là:",
     "options": [
@@ -121,9 +121,9 @@
   {
     "id": 1065,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.65] Chức năng của tầng liên kết dữ liệu là:",
     "options": [
@@ -138,9 +138,9 @@
   {
     "id": 1066,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.66] Chức năng của tầng vật lý là:",
     "options": [
@@ -155,9 +155,9 @@
   {
     "id": 1067,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.67] Khi kết nối máy tính từ nhà vào ISP thông qua đường dây điện thoại, tín hiệu trên đường điện thoại sẽ thuộc về tầng:",
     "options": [
@@ -172,9 +172,9 @@
   {
     "id": 1068,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.68] Theo mô hình OSI, định dạng ảnh JPG nằm ở tầng:",
     "options": [
@@ -189,9 +189,9 @@
   {
     "id": 1069,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.69] Mô hình OSI chia hoạt động truyền thông thành mấy tầng:",
     "options": [
@@ -206,9 +206,9 @@
   {
     "id": 1070,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.70] Các tầng của mô hình OSI theo thứ tự từ dưới lên là:",
     "options": [
@@ -223,9 +223,9 @@
   {
     "id": 1071,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.71] Tầng nào xác định giao diện giữa người sử dụng và môi trường OSI:",
     "options": [
@@ -240,9 +240,9 @@
   {
     "id": 1072,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.72] Tầng nào dưới đây thiết lập, duy trì, huỷ bỏ \"các giao dịch\" giữa các thực thể đầu cuối:",
     "options": [
@@ -257,9 +257,9 @@
   {
     "id": 1073,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.73] Tầng nào thực hiện việc chuyển giao các thông điệp giữa các tiến trình trên các thiết bị:",
     "options": [
@@ -274,9 +274,9 @@
   {
     "id": 1074,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.74] Điều khiển các cuộc liên lạc là chức năng của tầng nào:",
     "options": [
@@ -291,9 +291,9 @@
   {
     "id": 1075,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.75] Trong mô hình OSI, tầng nào thực hiện việc chọn đường và chuyển tiếp thông tin:",
     "options": [
@@ -308,9 +308,9 @@
   {
     "id": 1076,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.76] Trong mô hình OSI, việc mở và đóng các cuộc hội thoại giữa các máy tính là trách nhiệm của:",
     "options": [
@@ -325,9 +325,9 @@
   {
     "id": 1077,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.77] Trong mô hình OSI, đâu là mối quan hệ của một tầng (N) đối với tầng bên trên nó (N+1):",
     "options": [
@@ -342,9 +342,9 @@
   {
     "id": 1078,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.78] Trong mô hình mạng Internet, chuẩn UNICODE (cho việc mã hoá các ký tự) sẽ nằm ở tầng:",
     "options": [
@@ -359,9 +359,9 @@
   {
     "id": 1079,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.79] Theo mô hình OSI, định dạng ảnh JPG nằm ở tầng:",
     "options": [
@@ -376,9 +376,9 @@
   {
     "id": 1080,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.80] Đơn vị dữ liệu ở tầng presentation là:",
     "options": [
@@ -393,9 +393,9 @@
   {
     "id": 1081,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.81] Chọn chức năng của tầng Presentation:",
     "options": [
@@ -410,9 +410,9 @@
   {
     "id": 1082,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.82] Tầng nào trong mô hình OSI chịu trách nhiệm mã hoá dữ liệu:",
     "options": [
@@ -427,9 +427,9 @@
   {
     "id": 1083,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.83] Tầng nào trong mô hình OSI làm việc với các tín hiệu điện:",
     "options": [
@@ -444,9 +444,9 @@
   {
     "id": 1084,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.84] Mô hình TCP/IP chia hoạt động truyền thông thành mấy tầng:",
     "options": [
@@ -461,9 +461,9 @@
   {
     "id": 1085,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.85] Thứ tự các tầng từ thấp đến cao trong mô hình TCP/IP:",
     "options": [
@@ -478,9 +478,9 @@
   {
     "id": 1086,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.86] Đơn vị dữ liệu ở tầng Data link là:",
     "options": [
@@ -495,9 +495,9 @@
   {
     "id": 1087,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.87] Đơn vị dữ liệu ở tầng Internet là:",
     "options": [
@@ -512,9 +512,9 @@
   {
     "id": 1088,
     "exam_type": "ngan_hang",
-    "chapter": 2,
-    "chapter_code": "nh_2",
-    "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "Mô Hình OSI & TCP/IP",
     "question": "[Câu 1.88] Chức năng của tầng ứng dụng là:",
     "options": [

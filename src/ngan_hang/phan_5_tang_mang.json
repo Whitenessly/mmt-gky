@@ -2,9 +2,9 @@
   {
     "id": 1161,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.161] Byte đầu tiên của một địa chỉ IP có dạng: 11100001. Vậy nó thuộc lớp nào:",
     "options": [
@@ -19,9 +19,9 @@
   {
     "id": 1162,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.162] Trong mạng máy tính dùng giao thức TCP/IP và đều dùng Subnet Mask là 255.255.255.0 thì cặp máy tính nào sau đây liên thông:",
     "options": [
@@ -36,9 +36,9 @@
   {
     "id": 1163,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.163] Cho địa chỉ 192.64.10.0/28. Hãy cho biết số lượng mạng con và số lượng máy trên mỗi mạng con:",
     "options": [
@@ -53,9 +53,9 @@
   {
     "id": 1164,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.164] Một mạng lớp B cần chia thành 3 mạng con sử dụng Subnet mask nào sau đây:",
     "options": [
@@ -70,9 +70,9 @@
   {
     "id": 1165,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.165] Cho kết xuất lệnh <code>route print</code> trên máy X như sau:<pre class=\"mt-3 p-3.5 rounded-xl bg-slate-900 text-slate-100 text-xs font-mono overflow-x-auto leading-relaxed border border-slate-700\">Network Destination        Netmask          Gateway       Interface  Metric\n          0.0.0.0          0.0.0.0       172.16.9.1     172.16.9.12      20\n        127.0.0.0        255.0.0.0        127.0.0.1       127.0.0.1       1\n       172.16.9.0    255.255.255.0      172.16.9.12     172.16.9.12      20\n      172.16.9.12  255.255.255.255        127.0.0.1       127.0.0.1      20</pre><div class=\"mt-2\">Máy X có địa chỉ IP:</div>",
     "options": [
@@ -87,9 +87,9 @@
   {
     "id": 1166,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.166] Các địa chỉ IP cùng mạng con với địa chỉ 131.107.2.56/28:",
     "options": [
@@ -104,9 +104,9 @@
   {
     "id": 1167,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.167] Địa chỉ IP nào sau đây cùng địa chỉ mạng (Subnet) với địa chỉ IP 192.168.1.10/24:",
     "options": [
@@ -121,9 +121,9 @@
   {
     "id": 1168,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.168] Để biết một địa chỉ IP thuộc lớp địa chỉ nào, căn cứ vào:",
     "options": [
@@ -138,9 +138,9 @@
   {
     "id": 1169,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.169] Một địa chỉ mạng lớp C được chia thành 5 mạng con (subnet). Mặt nạ mạng (subnet mask) cần dùng:",
     "options": [
@@ -155,9 +155,9 @@
   {
     "id": 1170,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.170] Trong địa chỉ IPv4, có 5 lớp tất cả: A, B, C, D, E. Lớp C là lớp có dãy địa chỉ:",
     "options": [
@@ -172,9 +172,9 @@
   {
     "id": 1171,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.171] Địa chỉ IP nào sau đây là hợp lệ:",
     "options": [
@@ -189,9 +189,9 @@
   {
     "id": 1172,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.172] Cho địa chỉ IP: 192.168.5.39/28. Cho biết địa chỉ mạng của địa chỉ IP này:",
     "options": [
@@ -206,9 +206,9 @@
   {
     "id": 1173,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.173] IPv4 có bao nhiêu địa chỉ IP:",
     "options": [
@@ -223,9 +223,9 @@
   {
     "id": 1174,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.174] IPv4, lớp B có số NetIDs/HostIDs sử dụng tương ứng là:",
     "options": [
@@ -240,9 +240,9 @@
   {
     "id": 1175,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.175] Giao thức OSPF sử dụng thuật toán tìm đường đi nào:",
     "options": [
@@ -257,9 +257,9 @@
   {
     "id": 1176,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.176] Giao thức RIP sử dụng thuật toán tìm đường đi nào:",
     "options": [
@@ -274,9 +274,9 @@
   {
     "id": 1177,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.177] Thông điệp ICMP được đặt trong gói dữ liệu:",
     "options": [
@@ -291,9 +291,9 @@
   {
     "id": 1178,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.178] Địa chỉ IP nào sau đây là hợp lệ:",
     "options": [
@@ -308,9 +308,9 @@
   {
     "id": 1179,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.179] Địa chỉ lớp nào cho phép mượn 15 bits để chia subnets:",
     "options": [
@@ -325,9 +325,9 @@
   {
     "id": 1180,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.180] Giao thức nào sau đây thuộc tầng mạng (Internet Layer) trong mô hình TCP/IP:",
     "options": [
@@ -342,9 +342,9 @@
   {
     "id": 1181,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.181] Việt Nam được trung tâm thông tin Châu Á Thái bình dương APNIC phân địa chỉ IP thuộc lớp nào:",
     "options": [
@@ -359,9 +359,9 @@
   {
     "id": 1182,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.182] Địa chỉ IP 203.162.0.11 thuộc địa chỉ lớp nào:",
     "options": [
@@ -376,9 +376,9 @@
   {
     "id": 1183,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.183] Những thuật ngữ nào dùng để mô tả các đơn vị dữ liệu tại tầng mạng:",
     "options": [
@@ -393,9 +393,9 @@
   {
     "id": 1184,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.184] Giao thức IP là giao thức:",
     "options": [
@@ -410,9 +410,9 @@
   {
     "id": 1185,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.185] Cấu trúc khuôn dạng của địa chỉ IP lớp A là:",
     "options": [
@@ -427,9 +427,9 @@
   {
     "id": 1186,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.186] Cấu trúc khuôn dạng của địa chỉ IP lớp B là:",
     "options": [
@@ -444,9 +444,9 @@
   {
     "id": 1187,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.187] Địa chỉ mạng NetID: 192.168.0.32/27 có dãy địa chỉ máy HostIDs sử dụng tương ứng là:",
     "options": [
@@ -461,9 +461,9 @@
   {
     "id": 1188,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.188] Trong Header của IP Packet có chứa:",
     "options": [
@@ -478,9 +478,9 @@
   {
     "id": 1189,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.189] Giao thức nào được router hay máy tính sử dụng để thông báo cho các máy tính khác về tình trạng lỗi:",
     "options": [
@@ -495,9 +495,9 @@
   {
     "id": 1190,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.190] Dịch vụ mạng nào sau đây phải dựa trên ICMP:",
     "options": [
@@ -512,9 +512,9 @@
   {
     "id": 1191,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.191] Giải pháp nào sau đây có thể giải quyết tình trạng khan hiếm địa chỉ IP:",
     "options": [
@@ -529,9 +529,9 @@
   {
     "id": 1192,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.192] Giao thức RIP được triển khai tại:",
     "options": [
@@ -546,9 +546,9 @@
   {
     "id": 1193,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.193] Giao thức nào trong số các giao thức sau thuộc tầng mạng:",
     "options": [
@@ -563,9 +563,9 @@
   {
     "id": 1194,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.194] Trong mạng máy tính dùng giao thức TCP/IP và Subnet Mask là 255.255.255.224 hãy xác định địa chỉ broadcast của mạng nếu biết rằng một máy tính trong mạng có địa chỉ là 192.168.1.1:",
     "options": [
@@ -580,9 +580,9 @@
   {
     "id": 1195,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.195] Router hoạt động tại tầng nào trong mô hình OSI:",
     "options": [
@@ -597,9 +597,9 @@
   {
     "id": 1196,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.196] Nếu 4 PCs kết nối với nhau thông qua HUB thì cần bao nhiêu địa chỉ IP cho 5 trang thiếi bị mạng này:",
     "options": [
@@ -614,9 +614,9 @@
   {
     "id": 1197,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.197] Các thiết bị mạng nào sau đây có khả năng duy trì và trao đổi thông tin với nhau về hiện trạng kết nối của toàn bộ mạng trong một xí nghiệp hoặc một khuôn viên:",
     "options": [
@@ -631,9 +631,9 @@
   {
     "id": 1198,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.198] Router là một thiết bị dùng để:",
     "options": [
@@ -648,9 +648,9 @@
   {
     "id": 1199,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.199] Thiết bị Router cho phép:",
     "options": [
@@ -665,9 +665,9 @@
   {
     "id": 1200,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.200] Tầng Network chịu trách nhiệm:",
     "options": [
@@ -682,9 +682,9 @@
   {
     "id": 1201,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.201] Các thiết bị mạng nào sau đây có khả năng định tuyến cho một gói tin (chuyển gói tin sang một mạng kế khác nằm trên đường đến mạng đích) bằng cách dựa vào địa chỉ IP của máy đích có trong gói tin và thông tin hiện thời về tình trạng mạng được thể hiện trong bảng định tuyến có trong thiết bị:",
     "options": [
@@ -699,9 +699,9 @@
   {
     "id": 1202,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.202] Địa chỉ nào thuộc về lớp A:",
     "options": [
@@ -716,9 +716,9 @@
   {
     "id": 1203,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.203] Nếu lấy một địa chỉ lớp B để chia subnet với netmask là 255.255.240.0 thì có bao nhiêu subnets có thể sử dụng được:",
     "options": [
@@ -733,9 +733,9 @@
   {
     "id": 1204,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.204] Địa chỉ nào sau đây thuộc lớp A:",
     "options": [
@@ -750,9 +750,9 @@
   {
     "id": 1205,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.205] Máy tính đóng vai trò Router có bao nhiêu địa chỉ IP:",
     "options": [
@@ -767,9 +767,9 @@
   {
     "id": 1206,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.206] Chức năng chính của router là:",
     "options": [
@@ -784,9 +784,9 @@
   {
     "id": 1207,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.207] Trong các địa chỉ sau, chọn địa chỉ không nằm cùng mạng với các địa chỉ còn lại:",
     "options": [
@@ -801,9 +801,9 @@
   {
     "id": 1208,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.208] Địa chỉ nào sau đây là địa chỉ broadcast của mạng lớp B:",
     "options": [
@@ -818,9 +818,9 @@
   {
     "id": 1209,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.209] Địa chỉ IP 172.200.25.55/255.255.0.0",
     "options": [
@@ -835,9 +835,9 @@
   {
     "id": 1210,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.210] Thuật toán chạy trên gateway router là:",
     "options": [
@@ -852,9 +852,9 @@
   {
     "id": 1211,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.211] Chức năng chính của Router:",
     "options": [
@@ -869,9 +869,9 @@
   {
     "id": 1212,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.212] Kết nối mạng có giá trị MTU là 1500 bytes. Kích thước gói dữ liệu lớn nhất có thể truyền qua kết nối này là:",
     "options": [
@@ -886,9 +886,9 @@
   {
     "id": 1213,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.213] Có địa chỉ 200.23.16.0/23, giá trị 23 là:",
     "options": [
@@ -903,9 +903,9 @@
   {
     "id": 1214,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.214] IPv6 có không gian địa chỉ là:",
     "options": [
@@ -920,9 +920,9 @@
   {
     "id": 1215,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.215] Gói tin IPv6 có bao nhiêu byte trong phần tiêu đề:",
     "options": [
@@ -937,9 +937,9 @@
   {
     "id": 1216,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.216] Đâu là biểu diễn của một địa chỉ IPv6:",
     "options": [
@@ -954,9 +954,9 @@
   {
     "id": 1217,
     "exam_type": "ngan_hang",
-    "chapter": 5,
-    "chapter_code": "nh_5",
-    "chapter_title": "Phần 5: Tầng Mạng",
+    "chapter": 4,
+    "chapter_code": "ch4",
+    "chapter_title": "Chương 4: Tầng Mạng",
     "category": "Tầng Mạng",
     "question": "[Câu 1.217] Đâu là biểu diễn dạng rút gọn của địa chỉ IPv6: 2001:0F68:0000:0000:0000:0000:1986:69AF",
     "options": [

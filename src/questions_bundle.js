@@ -4791,8 +4791,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1001,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.1] Các mạng máy tính được thiết kế và cài đặt theo quan điểm:",
         "options": [
@@ -4808,8 +4808,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1002,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.2] Khi sử dụng mạng máy tính ta sẽ thu được các lợi ích:",
         "options": [
@@ -4825,8 +4825,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1003,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.3] Đơn vị cơ bản đo tốc độ truyền dữ liệu là:",
         "options": [
@@ -4842,8 +4842,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1004,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.4] Quá trình dữ liệu di chuyển từ hệ thống máy tính này sang hệ thống máy tính khác phải trải qua giai đoạn nào:",
         "options": [
@@ -4859,8 +4859,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1005,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.5] Kết nối mạng sử dụng các giao thức khác nhau bằng các:",
         "options": [
@@ -4876,8 +4876,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1006,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.6] Nhược điểm của mạng dạng hình sao (Star) là:",
         "options": [
@@ -4893,8 +4893,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1007,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.7] Đặc điểm của mạng dạng Bus:",
         "options": [
@@ -4910,8 +4910,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1008,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.8] Trong kỹ thuật chuyển mạch kênh, trước khi trao đổi thông tin, hệ thống sẽ thiết lập kết nối giữa 2 thực thể bằng một:",
         "options": [
@@ -4927,8 +4927,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1009,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.9] Kết nối liên mạng các mạng LAN, WAN, MAN độc lập với nhau bằng các thiết bị có chức năng:",
         "options": [
@@ -4944,8 +4944,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1010,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.10] Cáp UTP Cat5e sử dụng đầu nối:",
         "options": [
@@ -4961,8 +4961,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1011,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.11] Cáp UTP Cat 5 có bao nhiêu đôi cáp:",
         "options": [
@@ -4978,8 +4978,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1012,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.12] Đặc điểm quan trọng của kiến trúc mạng client/server (khách/chủ):",
         "options": [
@@ -4995,8 +4995,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1013,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.13] Khẳng định nào sau đây là đúng khi nói về mạng có cấu trúc điểm- điểm:",
         "options": [
@@ -5012,8 +5012,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1014,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.14] Khẳng định nào sau đây là đúng khi nói về nhược điểm của mạng có cấu trúc điểm- điểm:",
         "options": [
@@ -5029,8 +5029,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1015,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.15] Khẳng định nào sau đây là đúng khi nói về đặc trưng của mạng quảng bá:",
         "options": [
@@ -5046,8 +5046,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1016,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.16] Khẳng định nào sau đây là đúng khi nói về mạng chuyển mạch kênh:",
         "options": [
@@ -5063,8 +5063,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1017,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.17] Khẳng định nào sau đây là đúng khi nói về mạng chuyển mạch gói:",
         "options": [
@@ -5080,8 +5080,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1018,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.18] Khẳng định nào sau đây là đúng khi nói về quá trình phân mảnh gói tin:",
         "options": [
@@ -5097,8 +5097,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1019,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.19] Khẳng định nào sau đây là đúng khi nói về truyền dữ liệu theo phương thức hướng liên kết:",
         "options": [
@@ -5114,8 +5114,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1020,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.20] Khẳng định nào sau đây là đúng nói về cấu trúc vật lý của mạng:",
         "options": [
@@ -5131,8 +5131,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1021,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.21] Mạng Internet là:",
         "options": [
@@ -5148,8 +5148,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1022,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.22] Trong mạng hình BUS, tất cả các trạm truy nhập ngẫu nhiên vào:",
         "options": [
@@ -5165,8 +5165,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1023,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.23] Mạng LAN hình sao (STAR) khi có sự cố:",
         "options": [
@@ -5182,8 +5182,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1024,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.24] Với kiểu kết nối mạng theo dạng hình sao (Star), khi một trạm trong mạng ngưng hoạt động thì các trạm còn lại:",
         "options": [
@@ -5199,8 +5199,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1025,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.25] Hình trạng mạng nào cho phép tất cả các cặp thiết bị đều có 1 đường nối vật lý trực tiếp:",
         "options": [
@@ -5216,8 +5216,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1026,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.26] Về nguyên tắc cơ bản, dùng cáp UTP Cat5e nào sau đây để kết nối trực tiếp giữa 2 PC với nhau:",
         "options": [
@@ -5233,8 +5233,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1027,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.27] Kết quả nào sau đây không đúng:",
         "options": [
@@ -5250,8 +5250,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1028,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.28] Kiểu mạng nào được hạn chế ở cấp tòa cao ốc hay một công sở:",
         "options": [
@@ -5267,8 +5267,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1029,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.29] Chiều dài tối đa của một đoạn trong kiến trúc 100Base-TX:",
         "options": [
@@ -5284,8 +5284,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1030,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.30] Xét về tỷ lệ lỗi trên đường truyền dữ liệu thì loại mạng nào cao nhất:",
         "options": [
@@ -5301,8 +5301,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1031,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.31] Độ dài tối đa cho phép khi sử dụng dây cáp mạng UTP là bao nhiêu mét:",
         "options": [
@@ -5318,8 +5318,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1032,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.32] Quá trình dữ liệu di chuyển từ hệ thống máy tính này sang hệ thống máy tính khác phải trải qua giai đoạn nào:",
         "options": [
@@ -5335,8 +5335,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1033,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.33] Khi nối mạng giữa 2 máy tính, thường sử dụng loại cáp nào để nối trực tiếp giữa chúng:",
         "options": [
@@ -5352,8 +5352,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1034,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.34] Các quy tắc điều quản việc truyền thông máy tính được gọi là:",
         "options": [
@@ -5369,8 +5369,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1035,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.35] Hai kiểu máy tính khác nhau có thể truyền thông nếu:",
         "options": [
@@ -5386,8 +5386,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1036,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.36] Để kết nối hai máy tính với nhau ta có thể sử dụng:",
         "options": [
@@ -5403,8 +5403,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1037,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.37] Biễu diễn số 125 từ cơ số decimal sang cơ số binary:",
         "options": [
@@ -5420,8 +5420,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1038,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.38] Số nhị phân nào dưới đây có giá trị là 164:",
         "options": [
@@ -5437,8 +5437,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1039,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.39] Thiết bị nào hoạt động ở tầng Vật lý:",
         "options": [
@@ -5454,8 +5454,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1040,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.40] Môi trường truyền tin thông thuờng trong mạng máy tính là:",
         "options": [
@@ -5471,8 +5471,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1041,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.41] Các thành phần tạo nên mạng là:",
         "options": [
@@ -5488,8 +5488,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1042,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.42] Khẳng định nào sau đây là đúng khi nói về đặc tính để phân biệt một tế bào (cell) và một gói tin:",
         "options": [
@@ -5505,8 +5505,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1043,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.43] Protocol là:",
         "options": [
@@ -5522,8 +5522,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1044,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.44] Thiết bị nào sau đây được sử dụng tại trung tâm của mạng hình sao:",
         "options": [
@@ -5539,8 +5539,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1045,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.45] Kiến trúc một mạng LAN có thể là:",
         "options": [
@@ -5556,8 +5556,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1046,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.46] Giá trị của 11101101 (giá trị các bit nhị phân) trong cơ số 16 là:",
         "options": [
@@ -5573,8 +5573,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1047,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.47] Mô tả nào sau đây dành cho mạng hình sao (star):",
         "options": [
@@ -5590,8 +5590,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1048,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.48] Loại cáp nào được sử dụng phổ biến nhất hiện nay:",
         "options": [
@@ -5607,8 +5607,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1049,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.49] Giao thức mạng nào dưới đây được sử dụng trong mạng cục bộ LAN:",
         "options": [
@@ -5624,8 +5624,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1050,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.50] Khẳng định nào sau đây là đúng khi nói về giao thức sử dụng trên cáp sợi quang:",
         "options": [
@@ -5641,8 +5641,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1051,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.51] Các chuẩn Internet là:",
         "options": [
@@ -5658,8 +5658,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1052,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.52] Giải thông (bandwidth) là:",
         "options": [
@@ -5675,8 +5675,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1053,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.53] Thông lượng (throughput) là:",
         "options": [
@@ -5692,8 +5692,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1054,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.54] Độ suy hao là:",
         "options": [
@@ -5709,8 +5709,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1055,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.55] Độ nhiễu điện từ là:",
         "options": [
@@ -5726,8 +5726,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1056,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.56] Truyền dẫn theo dải cơ sở (baseband):",
         "options": [
@@ -5743,8 +5743,8 @@ window.MMT_QUESTIONS_BUNDLE = {
         "id": 1057,
         "exam_type": "ngan_hang",
         "chapter": 1,
-        "chapter_code": "nh_1",
-        "chapter_title": "Phần 1: Các Khái Niệm Cơ Bản",
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Khái Niệm Cơ Bản",
         "question": "[Câu 1.57] Truyền dẫn theo dải rộng (broadband):",
         "options": [
@@ -5761,9 +5761,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1058,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.58] Thứ tự của các tầng trong mô hình tham chiếu OSI:",
         "options": [
@@ -5778,9 +5778,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1059,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.59] Thứ tự các tầng từ cao đến thấp trong mô hình TCP/IP:",
         "options": [
@@ -5795,9 +5795,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1060,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.60] Thứ tự đúng của các đơn vị dữ liệu trong mô hình TCP/IP:",
         "options": [
@@ -5812,9 +5812,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1061,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.61] Thứ tự các tầng của mô hình OSI theo thứ tự từ trên xuống là:",
         "options": [
@@ -5829,9 +5829,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1062,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.62] Chức năng của tầng trình diễn là chuyển đổi:",
         "options": [
@@ -5846,9 +5846,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1063,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.63] Chức năng của tầng giao vận là:",
         "options": [
@@ -5863,9 +5863,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1064,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.64] Chức năng của tầng mạng là:",
         "options": [
@@ -5880,9 +5880,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1065,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.65] Chức năng của tầng liên kết dữ liệu là:",
         "options": [
@@ -5897,9 +5897,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1066,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.66] Chức năng của tầng vật lý là:",
         "options": [
@@ -5914,9 +5914,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1067,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.67] Khi kết nối máy tính từ nhà vào ISP thông qua đường dây điện thoại, tín hiệu trên đường điện thoại sẽ thuộc về tầng:",
         "options": [
@@ -5931,9 +5931,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1068,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.68] Theo mô hình OSI, định dạng ảnh JPG nằm ở tầng:",
         "options": [
@@ -5948,9 +5948,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1069,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.69] Mô hình OSI chia hoạt động truyền thông thành mấy tầng:",
         "options": [
@@ -5965,9 +5965,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1070,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.70] Các tầng của mô hình OSI theo thứ tự từ dưới lên là:",
         "options": [
@@ -5982,9 +5982,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1071,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.71] Tầng nào xác định giao diện giữa người sử dụng và môi trường OSI:",
         "options": [
@@ -5999,9 +5999,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1072,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.72] Tầng nào dưới đây thiết lập, duy trì, huỷ bỏ \"các giao dịch\" giữa các thực thể đầu cuối:",
         "options": [
@@ -6016,9 +6016,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1073,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.73] Tầng nào thực hiện việc chuyển giao các thông điệp giữa các tiến trình trên các thiết bị:",
         "options": [
@@ -6033,9 +6033,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1074,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.74] Điều khiển các cuộc liên lạc là chức năng của tầng nào:",
         "options": [
@@ -6050,9 +6050,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1075,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.75] Trong mô hình OSI, tầng nào thực hiện việc chọn đường và chuyển tiếp thông tin:",
         "options": [
@@ -6067,9 +6067,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1076,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.76] Trong mô hình OSI, việc mở và đóng các cuộc hội thoại giữa các máy tính là trách nhiệm của:",
         "options": [
@@ -6084,9 +6084,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1077,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.77] Trong mô hình OSI, đâu là mối quan hệ của một tầng (N) đối với tầng bên trên nó (N+1):",
         "options": [
@@ -6101,9 +6101,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1078,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.78] Trong mô hình mạng Internet, chuẩn UNICODE (cho việc mã hoá các ký tự) sẽ nằm ở tầng:",
         "options": [
@@ -6118,9 +6118,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1079,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.79] Theo mô hình OSI, định dạng ảnh JPG nằm ở tầng:",
         "options": [
@@ -6135,9 +6135,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1080,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.80] Đơn vị dữ liệu ở tầng presentation là:",
         "options": [
@@ -6152,9 +6152,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1081,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.81] Chọn chức năng của tầng Presentation:",
         "options": [
@@ -6169,9 +6169,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1082,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.82] Tầng nào trong mô hình OSI chịu trách nhiệm mã hoá dữ liệu:",
         "options": [
@@ -6186,9 +6186,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1083,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.83] Tầng nào trong mô hình OSI làm việc với các tín hiệu điện:",
         "options": [
@@ -6203,9 +6203,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1084,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.84] Mô hình TCP/IP chia hoạt động truyền thông thành mấy tầng:",
         "options": [
@@ -6220,9 +6220,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1085,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.85] Thứ tự các tầng từ thấp đến cao trong mô hình TCP/IP:",
         "options": [
@@ -6237,9 +6237,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1086,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.86] Đơn vị dữ liệu ở tầng Data link là:",
         "options": [
@@ -6254,9 +6254,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1087,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.87] Đơn vị dữ liệu ở tầng Internet là:",
         "options": [
@@ -6271,9 +6271,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1088,
         "exam_type": "ngan_hang",
-        "chapter": 2,
-        "chapter_code": "nh_2",
-        "chapter_title": "Phần 2: Mô Hình OSI và TCP/IP",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "Mô Hình OSI & TCP/IP",
         "question": "[Câu 1.88] Chức năng của tầng ứng dụng là:",
         "options": [
@@ -6290,9 +6290,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1089,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.89] FTP là từ viết tắt của:",
         "options": [
@@ -6307,9 +6307,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1090,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.90] HTTP là từ viết tắt của:",
         "options": [
@@ -6324,9 +6324,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1091,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.91] Giao thức POP3 sử dụng cổng dịch vụ số:",
         "options": [
@@ -6341,9 +6341,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1092,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.92] Dịch vụ DNS có chức năng chính là gì:",
         "options": [
@@ -6358,9 +6358,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1093,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.93] Nhược điểm nếu xây dựng hệ thống dịch vụ tên miền (DNS) theo mô hình tập trung là:",
         "options": [
@@ -6375,9 +6375,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1094,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.94] Số hiệu cổng (port) của giao thức truyền mail SMTP là:",
         "options": [
@@ -6392,9 +6392,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1095,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.95] Giao thức truyền thông trong DNS sử dụng cổng dịch vụ số:",
         "options": [
@@ -6409,9 +6409,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1096,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.96] Trong số các cặp giao thức và cổng dịch vụ sau, cặp nào là sai:",
         "options": [
@@ -6426,9 +6426,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1097,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.97] Giao thức nào sau đây hoạt động trên nền giao thức UDP:",
         "options": [
@@ -6443,9 +6443,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1098,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.98] Khẳng định nào sau đây là đúng khi nói về ngôn ngữ đánh dấu siêu văn bản HTML:",
         "options": [
@@ -6460,9 +6460,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1099,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.99] Khẳng định nào sau đây là đúng khi nói về tên gọi loại máy chủ cung cấp dịch vụ thư điện tử:",
         "options": [
@@ -6477,9 +6477,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1100,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.100] Khẳng định nào sau đây là đúng khi nói về đơn vị dữ liệu của tầng Ứng dụng (Application):",
         "options": [
@@ -6494,9 +6494,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1101,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.101] HTTP (Hypertex Transfer Protocol) là:",
         "options": [
@@ -6511,9 +6511,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1102,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.102] Các giao thức ứng dụng hoạt động trên:",
         "options": [
@@ -6528,9 +6528,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1103,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.103] HTTP làm nhiệm vụ gì:",
         "options": [
@@ -6545,9 +6545,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1104,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.104] Trên Internet, email được gửi từ máy nguồn bằng cách thiết lập một kết nối TCP đến một cổng cụ thể trên máy đích. Cổng đó là:",
         "options": [
@@ -6562,9 +6562,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1105,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.105] Giả sử có một bản ghi của dịch vụ DNS là (cnn.com, r1.infor.cnn.com, CNAME)",
         "options": [
@@ -6579,9 +6579,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1106,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.106] Giao thức được sử dụng để 2 bên truyền file là:",
         "options": [
@@ -6596,9 +6596,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1107,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.107] Giả sử có một bản ghi của dịch vụ DNS là (alpha.com, 123.4.5.7, NS). Chọn câu trả lời đúng:",
         "options": [
@@ -6613,9 +6613,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1108,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.108] Giả sử tất cả các máy tính thuê bao Internet của FPT khi truy cập vào website google.com đều bị chuyển hướng sang một trang web khác. Các máy tính thuê bao các ISP khác không gặp tình huống này. Nguyên nhân gây ra lỗi lớn nhất sẽ là:",
         "options": [
@@ -6630,9 +6630,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1109,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.109] Các Web client thường được gọi là gì:",
         "options": [
@@ -6647,9 +6647,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1110,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.110] Web server thường sử dụng phần mềm chạy trên:",
         "options": [
@@ -6664,9 +6664,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1111,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.111] Để thiết kế một trang Web như chúng ta vẫn thấy trên màn hình (các định dạng font chữ, màu sắc, các hiệu ứng đồ họa, các đường liên kết), người ta đã phát triển một kiểu định dạng đặc biệt. Định dạng trang chuẩn được dùng trong Web là:",
         "options": [
@@ -6681,9 +6681,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1112,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.112] Phát biểu nào sau đây đúng về giao thức HTTP:",
         "options": [
@@ -6698,9 +6698,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1113,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.113] Trong những thông điệp HTTP trả lời dưới đây, thông điệp nào đúng:",
         "options": [
@@ -6715,9 +6715,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1114,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.114] Những thông điệp nào dưới đây được giao thức POP3 hỗ trợ:",
         "options": [
@@ -6732,9 +6732,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1115,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.115] Giao thức nào thuộc tầng Application:",
         "options": [
@@ -6749,9 +6749,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1116,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.116] Cho biết ứng dụng nào thuộc loại Client/Server:",
         "options": [
@@ -6766,9 +6766,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1117,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.117] Mã 404 trong thông điệp trả lời từ Web server cho Web client có ý nghĩa:",
         "options": [
@@ -6783,9 +6783,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1118,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.118] Giao thức được sử dụng để truyền thư giữa các máy chủ phục vụ thư (Mail server) là:",
         "options": [
@@ -6800,9 +6800,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1119,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.119] Ứng dụng nào sử dụng mô hình client/server:",
         "options": [
@@ -6817,9 +6817,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1120,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.120] Ứng dụng nào sử dụng mô hình P2P:",
         "options": [
@@ -6834,9 +6834,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1121,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.121] Các ứng dụng dùng giao thức TCP:",
         "options": [
@@ -6851,9 +6851,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1122,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.122] Các ứng dụng dùng giao thức UDP:",
         "options": [
@@ -6868,9 +6868,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1123,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.123] Định danh (identifier) của tiến trình bao gồm:",
         "options": [
@@ -6885,9 +6885,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1124,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.124] Đâu là một URL:",
         "options": [
@@ -6902,9 +6902,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1125,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.125] RTT (Round Trip Time) là:",
         "options": [
@@ -6919,9 +6919,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1126,
         "exam_type": "ngan_hang",
-        "chapter": 3,
-        "chapter_code": "nh_3",
-        "chapter_title": "Phần 3: Tầng Ứng Dụng",
+        "chapter": 2,
+        "chapter_code": "ch2",
+        "chapter_title": "Chương 2: Tầng Ứng Dụng",
         "category": "Tầng Ứng Dụng",
         "question": "[Câu 1.126] Trong cơ sở dữ liệu của DNS lưu trữ các resource record (RR) có dạng:",
         "options": [
@@ -6938,9 +6938,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1127,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.127] Những giao thức nào sau đây thuộc tầng vận chuyển (Transport Layer) trong mô hình TCP/IP:",
         "options": [
@@ -6955,9 +6955,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1128,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.128] Giao thức nào cung cấp tính năng vận chuyển gói tin có độ tin cậy cao:",
         "options": [
@@ -6972,9 +6972,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1129,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.129] Trường Window trong header của gói TCP liên quan đến:",
         "options": [
@@ -6989,9 +6989,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1130,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.130] Gói tin TCP yêu cầu kết nối sẽ có giá trị của các cờ:",
         "options": [
@@ -7006,9 +7006,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1131,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.131] TCP và UDP hoạt động ở tầng nào trong mô hình OSI:",
         "options": [
@@ -7023,9 +7023,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1132,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.132] Khẳng định nào sau đây là đúng khi nói về kỹ thuật sử dụng băng thông hiệu quả:",
         "options": [
@@ -7040,9 +7040,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1133,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.133] Giao thức TCP hoạt động cùng tầng với những giao thức nào:",
         "options": [
@@ -7057,9 +7057,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1134,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.134] Các giao thức TCP và UDP hoạt động ở tầng nào:",
         "options": [
@@ -7074,9 +7074,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1135,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.135] Giao thức UDP được sử dụng cho những ứng dụng:",
         "options": [
@@ -7091,9 +7091,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1136,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.136] Tầng giao vận Host to Host hoạt động bởi giao thức:",
         "options": [
@@ -7108,9 +7108,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1137,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.137] Trong gói dữ liệu UDP (UDP segment), vùng dữ liệu thực sự bắt đầu từ byte thứ:",
         "options": [
@@ -7125,9 +7125,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1138,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.138] Đẳng thức nào sau đây mô tả chính xác nhất giao thức UDP:",
         "options": [
@@ -7142,9 +7142,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1139,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.139] Để phát hiện lỗi trong gói tin, người ta sử dụng kỹ thuật:",
         "options": [
@@ -7159,9 +7159,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1140,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.140] Khi thực thể TCP gửi một gói SYNACK segment với trường Acknowledgement Number = 100, điều này có nghĩa là:",
         "options": [
@@ -7176,9 +7176,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1141,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.141] Giao thức giao vận chạy phía trên IP mà không cần thiết lập kết nối trước khi truyền là:",
         "options": [
@@ -7193,9 +7193,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1142,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.142] Giao thức TCP có thể xử lý:",
         "options": [
@@ -7210,9 +7210,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1143,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.143] Checksum trong gói dữ liệu UDP có độ dài:",
         "options": [
@@ -7227,9 +7227,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1144,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.144] Vị trí dữ liệu thực sự trong gói dữ liệu TCP bắt đầu từ byte:",
         "options": [
@@ -7244,9 +7244,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1145,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.145] Giả sử thực thể TCP A cần gửi 1500 byte cho thực thể giao vận B. Gói thứ nhất chứa 1000 byte dữ liệu, trường Sequence Number của gói này là 100. Trường Sequence Number của gói thứ hai sẽ là:",
         "options": [
@@ -7261,9 +7261,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1146,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.146] Với giao thức TCP, bên nhận sẽ thông báo lại cho bên gửi về số lượng tối đa dữ liệu mà nó có thể nhận được. Giá trị này được xác định tại trường:",
         "options": [
@@ -7278,9 +7278,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1147,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.147] Sau khi thực thể TCP gửi đi gói SYN segment với trường Sequence Number = 100, nó nhận được gói ACKSYN với truờng Sequence Number = 200. Trường Acknowledgment Number của gói ACKSYN này sẽ là:",
         "options": [
@@ -7295,9 +7295,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1148,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.148] Giả sử ứng dụng tạo ra một thông điệp 60 byte. Thông điệp này được đặt trong TCP segment rồi sau đó là IP datagram. Giả sử cả gói TCP lẫn gói IP không có trường dữ liệu đặc biệt (Optional = 0). Trong mỗi IP datagram sẽ chứa bao nhiêu phần trăm dữ liệu thật sự:",
         "options": [
@@ -7312,9 +7312,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1149,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.149] TCP port mặc định được sử dụng cho FTP server có giá trị là bao nhiêu:",
         "options": [
@@ -7329,9 +7329,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1150,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.150] Trong gói dữ liệu UDP (UDP segment), địa chỉ dùng để xác định tiến trình nhận nằm ở:",
         "options": [
@@ -7346,9 +7346,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1151,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.151] Các protocol TCP và UDP hoạt động ở tầng nào trong các tầng sau đây:",
         "options": [
@@ -7363,9 +7363,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1152,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.152] Giao thức TCP làm việc ở tầng nào của mô hình OSI:",
         "options": [
@@ -7380,9 +7380,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1153,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.153] Giao thức nào dưới đây không đảm bảo dữ liệu gửi đi có tới máy nhận hoàn chỉnh hay không:",
         "options": [
@@ -7397,9 +7397,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1154,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.154] Các giao thức của tầng giao vận (Transport):",
         "options": [
@@ -7414,9 +7414,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1155,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.155] Giả sử trường Length của một gói dữ liệu UDP có giá trị 150. Dữ liệu thực sự sẽ có:",
         "options": [
@@ -7431,9 +7431,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1156,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.156] Quan sát một người đang truy cập một trang web, thấy anh ta gõ đường dẫn như sau: http://www.tomang.net:3000. Hãy cho biết Server web mà trang web trên sử dụng TCP port như thế nào:",
         "options": [
@@ -7448,9 +7448,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1157,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.157] UDP socket được xác định bởi:",
         "options": [
@@ -7465,9 +7465,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1158,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.158] TCP socket được xác định bởi:",
         "options": [
@@ -7482,9 +7482,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1159,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.159] Giao thức truyền tin cậy (rdt-reliable data transfer protocol) cần được sử dụng trên:",
         "options": [
@@ -7499,9 +7499,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1160,
         "exam_type": "ngan_hang",
-        "chapter": 4,
-        "chapter_code": "nh_4",
-        "chapter_title": "Phần 4: Tầng Giao Vận",
+        "chapter": 3,
+        "chapter_code": "ch3",
+        "chapter_title": "Chương 3: Tầng Giao Vận",
         "category": "Tầng Giao Vận",
         "question": "[Câu 1.160] Độ phức tạp của giao thức truyền tin cậy (rdt-reliable data transfer protocol) phụ thuộc vào:",
         "options": [
@@ -7518,9 +7518,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1161,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.161] Byte đầu tiên của một địa chỉ IP có dạng: 11100001. Vậy nó thuộc lớp nào:",
         "options": [
@@ -7535,9 +7535,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1162,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.162] Trong mạng máy tính dùng giao thức TCP/IP và đều dùng Subnet Mask là 255.255.255.0 thì cặp máy tính nào sau đây liên thông:",
         "options": [
@@ -7552,9 +7552,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1163,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.163] Cho địa chỉ 192.64.10.0/28. Hãy cho biết số lượng mạng con và số lượng máy trên mỗi mạng con:",
         "options": [
@@ -7569,9 +7569,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1164,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.164] Một mạng lớp B cần chia thành 3 mạng con sử dụng Subnet mask nào sau đây:",
         "options": [
@@ -7586,9 +7586,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1165,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.165] Cho kết xuất lệnh <code>route print</code> trên máy X như sau:<pre class=\"mt-3 p-3.5 rounded-xl bg-slate-900 text-slate-100 text-xs font-mono overflow-x-auto leading-relaxed border border-slate-700\">Network Destination        Netmask          Gateway       Interface  Metric\n          0.0.0.0          0.0.0.0       172.16.9.1     172.16.9.12      20\n        127.0.0.0        255.0.0.0        127.0.0.1       127.0.0.1       1\n       172.16.9.0    255.255.255.0      172.16.9.12     172.16.9.12      20\n      172.16.9.12  255.255.255.255        127.0.0.1       127.0.0.1      20</pre><div class=\"mt-2\">Máy X có địa chỉ IP:</div>",
         "options": [
@@ -7603,9 +7603,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1166,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.166] Các địa chỉ IP cùng mạng con với địa chỉ 131.107.2.56/28:",
         "options": [
@@ -7620,9 +7620,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1167,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.167] Địa chỉ IP nào sau đây cùng địa chỉ mạng (Subnet) với địa chỉ IP 192.168.1.10/24:",
         "options": [
@@ -7637,9 +7637,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1168,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.168] Để biết một địa chỉ IP thuộc lớp địa chỉ nào, căn cứ vào:",
         "options": [
@@ -7654,9 +7654,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1169,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.169] Một địa chỉ mạng lớp C được chia thành 5 mạng con (subnet). Mặt nạ mạng (subnet mask) cần dùng:",
         "options": [
@@ -7671,9 +7671,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1170,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.170] Trong địa chỉ IPv4, có 5 lớp tất cả: A, B, C, D, E. Lớp C là lớp có dãy địa chỉ:",
         "options": [
@@ -7688,9 +7688,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1171,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.171] Địa chỉ IP nào sau đây là hợp lệ:",
         "options": [
@@ -7705,9 +7705,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1172,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.172] Cho địa chỉ IP: 192.168.5.39/28. Cho biết địa chỉ mạng của địa chỉ IP này:",
         "options": [
@@ -7722,9 +7722,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1173,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.173] IPv4 có bao nhiêu địa chỉ IP:",
         "options": [
@@ -7739,9 +7739,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1174,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.174] IPv4, lớp B có số NetIDs/HostIDs sử dụng tương ứng là:",
         "options": [
@@ -7756,9 +7756,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1175,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.175] Giao thức OSPF sử dụng thuật toán tìm đường đi nào:",
         "options": [
@@ -7773,9 +7773,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1176,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.176] Giao thức RIP sử dụng thuật toán tìm đường đi nào:",
         "options": [
@@ -7790,9 +7790,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1177,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.177] Thông điệp ICMP được đặt trong gói dữ liệu:",
         "options": [
@@ -7807,9 +7807,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1178,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.178] Địa chỉ IP nào sau đây là hợp lệ:",
         "options": [
@@ -7824,9 +7824,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1179,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.179] Địa chỉ lớp nào cho phép mượn 15 bits để chia subnets:",
         "options": [
@@ -7841,9 +7841,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1180,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.180] Giao thức nào sau đây thuộc tầng mạng (Internet Layer) trong mô hình TCP/IP:",
         "options": [
@@ -7858,9 +7858,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1181,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.181] Việt Nam được trung tâm thông tin Châu Á Thái bình dương APNIC phân địa chỉ IP thuộc lớp nào:",
         "options": [
@@ -7875,9 +7875,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1182,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.182] Địa chỉ IP 203.162.0.11 thuộc địa chỉ lớp nào:",
         "options": [
@@ -7892,9 +7892,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1183,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.183] Những thuật ngữ nào dùng để mô tả các đơn vị dữ liệu tại tầng mạng:",
         "options": [
@@ -7909,9 +7909,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1184,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.184] Giao thức IP là giao thức:",
         "options": [
@@ -7926,9 +7926,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1185,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.185] Cấu trúc khuôn dạng của địa chỉ IP lớp A là:",
         "options": [
@@ -7943,9 +7943,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1186,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.186] Cấu trúc khuôn dạng của địa chỉ IP lớp B là:",
         "options": [
@@ -7960,9 +7960,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1187,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.187] Địa chỉ mạng NetID: 192.168.0.32/27 có dãy địa chỉ máy HostIDs sử dụng tương ứng là:",
         "options": [
@@ -7977,9 +7977,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1188,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.188] Trong Header của IP Packet có chứa:",
         "options": [
@@ -7994,9 +7994,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1189,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.189] Giao thức nào được router hay máy tính sử dụng để thông báo cho các máy tính khác về tình trạng lỗi:",
         "options": [
@@ -8011,9 +8011,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1190,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.190] Dịch vụ mạng nào sau đây phải dựa trên ICMP:",
         "options": [
@@ -8028,9 +8028,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1191,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.191] Giải pháp nào sau đây có thể giải quyết tình trạng khan hiếm địa chỉ IP:",
         "options": [
@@ -8045,9 +8045,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1192,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.192] Giao thức RIP được triển khai tại:",
         "options": [
@@ -8062,9 +8062,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1193,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.193] Giao thức nào trong số các giao thức sau thuộc tầng mạng:",
         "options": [
@@ -8079,9 +8079,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1194,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.194] Trong mạng máy tính dùng giao thức TCP/IP và Subnet Mask là 255.255.255.224 hãy xác định địa chỉ broadcast của mạng nếu biết rằng một máy tính trong mạng có địa chỉ là 192.168.1.1:",
         "options": [
@@ -8096,9 +8096,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1195,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.195] Router hoạt động tại tầng nào trong mô hình OSI:",
         "options": [
@@ -8113,9 +8113,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1196,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.196] Nếu 4 PCs kết nối với nhau thông qua HUB thì cần bao nhiêu địa chỉ IP cho 5 trang thiếi bị mạng này:",
         "options": [
@@ -8130,9 +8130,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1197,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.197] Các thiết bị mạng nào sau đây có khả năng duy trì và trao đổi thông tin với nhau về hiện trạng kết nối của toàn bộ mạng trong một xí nghiệp hoặc một khuôn viên:",
         "options": [
@@ -8147,9 +8147,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1198,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.198] Router là một thiết bị dùng để:",
         "options": [
@@ -8164,9 +8164,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1199,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.199] Thiết bị Router cho phép:",
         "options": [
@@ -8181,9 +8181,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1200,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.200] Tầng Network chịu trách nhiệm:",
         "options": [
@@ -8198,9 +8198,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1201,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.201] Các thiết bị mạng nào sau đây có khả năng định tuyến cho một gói tin (chuyển gói tin sang một mạng kế khác nằm trên đường đến mạng đích) bằng cách dựa vào địa chỉ IP của máy đích có trong gói tin và thông tin hiện thời về tình trạng mạng được thể hiện trong bảng định tuyến có trong thiết bị:",
         "options": [
@@ -8215,9 +8215,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1202,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.202] Địa chỉ nào thuộc về lớp A:",
         "options": [
@@ -8232,9 +8232,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1203,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.203] Nếu lấy một địa chỉ lớp B để chia subnet với netmask là 255.255.240.0 thì có bao nhiêu subnets có thể sử dụng được:",
         "options": [
@@ -8249,9 +8249,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1204,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.204] Địa chỉ nào sau đây thuộc lớp A:",
         "options": [
@@ -8266,9 +8266,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1205,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.205] Máy tính đóng vai trò Router có bao nhiêu địa chỉ IP:",
         "options": [
@@ -8283,9 +8283,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1206,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.206] Chức năng chính của router là:",
         "options": [
@@ -8300,9 +8300,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1207,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.207] Trong các địa chỉ sau, chọn địa chỉ không nằm cùng mạng với các địa chỉ còn lại:",
         "options": [
@@ -8317,9 +8317,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1208,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.208] Địa chỉ nào sau đây là địa chỉ broadcast của mạng lớp B:",
         "options": [
@@ -8334,9 +8334,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1209,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.209] Địa chỉ IP 172.200.25.55/255.255.0.0",
         "options": [
@@ -8351,9 +8351,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1210,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.210] Thuật toán chạy trên gateway router là:",
         "options": [
@@ -8368,9 +8368,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1211,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.211] Chức năng chính của Router:",
         "options": [
@@ -8385,9 +8385,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1212,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.212] Kết nối mạng có giá trị MTU là 1500 bytes. Kích thước gói dữ liệu lớn nhất có thể truyền qua kết nối này là:",
         "options": [
@@ -8402,9 +8402,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1213,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.213] Có địa chỉ 200.23.16.0/23, giá trị 23 là:",
         "options": [
@@ -8419,9 +8419,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1214,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.214] IPv6 có không gian địa chỉ là:",
         "options": [
@@ -8436,9 +8436,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1215,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.215] Gói tin IPv6 có bao nhiêu byte trong phần tiêu đề:",
         "options": [
@@ -8453,9 +8453,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1216,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.216] Đâu là biểu diễn của một địa chỉ IPv6:",
         "options": [
@@ -8470,9 +8470,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1217,
         "exam_type": "ngan_hang",
-        "chapter": 5,
-        "chapter_code": "nh_5",
-        "chapter_title": "Phần 5: Tầng Mạng",
+        "chapter": 4,
+        "chapter_code": "ch4",
+        "chapter_title": "Chương 4: Tầng Mạng",
         "category": "Tầng Mạng",
         "question": "[Câu 1.217] Đâu là biểu diễn dạng rút gọn của địa chỉ IPv6: 2001:0F68:0000:0000:0000:0000:1986:69AF",
         "options": [
@@ -8489,9 +8489,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1218,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.218] Frame là dữ liệu ở tầng:",
         "options": [
@@ -8506,9 +8506,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1219,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.219] Kiểm soát lỗi và kiểm soát luồng dữ liệu được thực hiện bởi:",
         "options": [
@@ -8523,9 +8523,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1220,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.220] Giao thức nào dùng để chuyển đổi từ địa chỉ IP sang địa chỉ vật lý MAC:",
         "options": [
@@ -8540,9 +8540,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1221,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.221] Tiến trình cho phép host tự động lấy địa chỉ IP cho nó từ server khi kết nối vào mạng:",
         "options": [
@@ -8557,9 +8557,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1222,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.222] CSMA/CD là phương pháp truy nhập ngẫu nhiên sử dụng cho mạng có cấu trúc hình:",
         "options": [
@@ -8574,9 +8574,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1223,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.223] CSMA/CD là viết tắt của:",
         "options": [
@@ -8591,9 +8591,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1224,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.224] Ba byte đầu tiên của địa chỉ MAC cho biết thông tin gì:",
         "options": [
@@ -8608,9 +8608,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1225,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.225] Trang thiết bị mạng nào dùng để nối các mạng và kiểm soát được broadcast:",
         "options": [
@@ -8625,9 +8625,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1226,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.226] Địa chỉ nào dưới đây là địa chỉ tầng 2 (địa chỉ MAC):",
         "options": [
@@ -8642,9 +8642,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1227,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.227] CSMA/CD là kiểu truy cập nào trong các kiểu sau đây:",
         "options": [
@@ -8659,9 +8659,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1228,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.228] Phương pháp truy nhập nào dưới đây lắng nghe lưu thông mạng trên đường truyền trước khi truyền dữ liệu:",
         "options": [
@@ -8676,9 +8676,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1229,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.229] Chuẩn nào dưới đây đặc tả về chuẩn kiến trúc mạng cục bộ cho Ethernet, bao gồm các chuẩn tầng vật lý và tầng con MAC:",
         "options": [
@@ -8693,9 +8693,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1230,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.230] Địa chỉ vật lý (MAC Address) nào sau đây là không đúng:",
         "options": [
@@ -8710,9 +8710,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1231,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.231] Thiết bị Hub cho phép:",
         "options": [
@@ -8727,9 +8727,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1232,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.232] Máy tính A và Z có địa chỉ trên 2 SUBNET khác nhau. Điều gì xảy ra khi máy tính A gửi broadcasts (ARP request) đi tìm địa chỉ MAC của máy tính Z:",
         "options": [
@@ -8744,9 +8744,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1233,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.233] Điều gì xảy ra khi máy tính A gửi broadcasts (ARP request) đi tìm địa chỉ MAC của máy tính B trên cùng một mạng:",
         "options": [
@@ -8761,9 +8761,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1234,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.234] Trong mô hình OSI, việc xác định địa chỉ vật lý từ địa chỉ logic là trách nhiệm của:",
         "options": [
@@ -8778,9 +8778,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1235,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.235] Dịch vụ nào sau đây mà tầng liên kết dữ liệu phải cung cấp:",
         "options": [
@@ -8795,9 +8795,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1236,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.236] Giả sử người ta sẽ bổ sung 1 bit kiểm tra vào cuối của dòng dữ liệu gửi đi sao cho tổng số bit 1 trong chuỗi mới là một số lẻ. Bên nhận nhận được chuỗi 1000101010001 thì:",
         "options": [
@@ -8812,9 +8812,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1237,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.237] Switch là thiết bị hoạt động ở tầng:",
         "options": [
@@ -8829,9 +8829,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1238,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.238] Công nghệ Ethernet sử dụng phương pháp truy nhập đường truyền nào sau đây:",
         "options": [
@@ -8846,9 +8846,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1239,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.239] Phát biểu nào sau đây là đúng nhất cho Switch:",
         "options": [
@@ -8863,9 +8863,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1240,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.240] Điều gì sẽ xảy ra với dữ liệu khi có xung đột (collision) trong quá trình truyền dữ liệu:",
         "options": [
@@ -8880,9 +8880,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1241,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.241] Công nghệ LAN nào sử dụng kỹ thuật CSMA/CD:",
         "options": [
@@ -8897,9 +8897,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1242,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.242] Trang thiết bị mạng nào sau đây làm giảm bớt sự xung đột (collisions):",
         "options": [
@@ -8914,9 +8914,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1243,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.243] Để hạn chế sự đụng độ (collision) của các gói tin trên mạng, người ta chia mạng thành các mạng nhỏ hơn và nối kết chúng lại bằng các thiết bị:",
         "options": [
@@ -8931,9 +8931,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1244,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.244] Chuỗi số \"00-08-ac-41-5d-9f\" có thể là:",
         "options": [
@@ -8948,9 +8948,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1245,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.245] Địa chỉ nào được Switch sử dụng khi quyết định gửi data sang cổng (port) nào:",
         "options": [
@@ -8965,9 +8965,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1246,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.246] Dịch vụ nào sau đây mà tầng liên kết dữ liệu phải cung cấp:",
         "options": [
@@ -8982,9 +8982,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1247,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.247] Giả sử có một Hệ thống 2 LAN segment được nối với nhau qua một router là máy tính. Máy tính đóng vai trò Router có bao nhiêu card mạng:",
         "options": [
@@ -8999,9 +8999,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1248,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.248] Chọn định nghĩa đúng về địa chỉ MAC:",
         "options": [
@@ -9016,9 +9016,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1249,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.249] Công nghệ nào sau đây có độ đài của khung dữ liệu cố định:",
         "options": [
@@ -9033,9 +9033,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1250,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.250] Độ dài của khung dữ liệu của ATM là:",
         "options": [
@@ -9050,9 +9050,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1251,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.251] ATM có tốc độ trao đổi thông tin từ:",
         "options": [
@@ -9067,9 +9067,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1252,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.252] Chuẩn IEEE 802 chia tầng Liên kết dữ liệu của mô hình OSI thành 2 tầng con:",
         "options": [
@@ -9084,9 +9084,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1253,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.253] Fast Ethernet còn được gọi là:",
         "options": [
@@ -9101,9 +9101,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1254,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.254] Tốc độ truyền dữ liệu của topology 1000Base-FX là:",
         "options": [
@@ -9118,9 +9118,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1255,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.255] Kỹ thuật mạng LAN Fast Ethernet có tốc độ truyền dữ liệu cơ bản là:",
         "options": [
@@ -9135,9 +9135,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1256,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.256] Chuẩn WLAN 802.11b/g có tốc độ truyền dữ liệu tương ứng là:",
         "options": [
@@ -9152,9 +9152,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1257,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.257] Tần số hoạt động của chuẩn WLAN 802.11g là:",
         "options": [
@@ -9169,9 +9169,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1258,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.258] Đường truyền tín hiệu tương tự, đường truyền âm thoại chuẩn được sử dụng trong các cuộc giao tiếp qua điện thoại gọi là đường truyền:",
         "options": [
@@ -9186,9 +9186,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1259,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.259] Chức năng của Proxy là gì:",
         "options": [
@@ -9203,9 +9203,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1260,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.260] Trình điều khiển (driver) là:",
         "options": [
@@ -9220,9 +9220,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1261,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.261] Giao thức nào trong các giao thức sau dùng trong mô hình mạng WAN:",
         "options": [
@@ -9237,9 +9237,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1262,
         "exam_type": "ngan_hang",
-        "chapter": 6,
-        "chapter_code": "nh_6",
-        "chapter_title": "Phần 6: Tầng Liên Kết & Vật Lý",
+        "chapter": 5,
+        "chapter_code": "ch5",
+        "chapter_title": "Chương 5: Tầng Liên Kết & Mạng LAN",
         "category": "Tầng Liên Kết & Vật Lý",
         "question": "[Câu 1.262] Giao thức nào trong các giao thức sau dùng trong mô hình mạng LAN:",
         "options": [
@@ -9256,9 +9256,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1263,
         "exam_type": "ngan_hang",
-        "chapter": 7,
-        "chapter_code": "nh_7",
-        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "An Toàn & Bảo Mật Mạng",
         "question": "[Câu 1.263] Bảo vệ các tài nguyên thông tin trên mạng là cần thiết và cấp bách, vì:",
         "options": [
@@ -9273,9 +9273,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1264,
         "exam_type": "ngan_hang",
-        "chapter": 7,
-        "chapter_code": "nh_7",
-        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "An Toàn & Bảo Mật Mạng",
         "question": "[Câu 1.264] An toàn mạng theo nghĩa là bảo vệ và đảm bảo an toàn:",
         "options": [
@@ -9290,9 +9290,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1265,
         "exam_type": "ngan_hang",
-        "chapter": 7,
-        "chapter_code": "nh_7",
-        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "An Toàn & Bảo Mật Mạng",
         "question": "[Câu 1.265] Vi phạm an toàn thông tin hiểu theo nghĩa:",
         "options": [
@@ -9307,9 +9307,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1266,
         "exam_type": "ngan_hang",
-        "chapter": 7,
-        "chapter_code": "nh_7",
-        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "An Toàn & Bảo Mật Mạng",
         "question": "[Câu 1.266] Mật mã là quá trình chuyển đối thông tin từ bản rõ sang:",
         "options": [
@@ -9324,9 +9324,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1267,
         "exam_type": "ngan_hang",
-        "chapter": 7,
-        "chapter_code": "nh_7",
-        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "An Toàn & Bảo Mật Mạng",
         "question": "[Câu 1.267] Firewall là một hệ thống kiểm soát, ngăn chặn:",
         "options": [
@@ -9341,9 +9341,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1268,
         "exam_type": "ngan_hang",
-        "chapter": 7,
-        "chapter_code": "nh_7",
-        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "An Toàn & Bảo Mật Mạng",
         "question": "[Câu 1.268] Một bộ lọc packet (cài đặt trên firewall) có thể:",
         "options": [
@@ -9358,9 +9358,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1269,
         "exam_type": "ngan_hang",
-        "chapter": 7,
-        "chapter_code": "nh_7",
-        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "An Toàn & Bảo Mật Mạng",
         "question": "[Câu 1.269] Chứng thực là:",
         "options": [
@@ -9375,9 +9375,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1270,
         "exam_type": "ngan_hang",
-        "chapter": 7,
-        "chapter_code": "nh_7",
-        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "An Toàn & Bảo Mật Mạng",
         "question": "[Câu 1.270] Sự toàn vẹn thông điệp là:",
         "options": [
@@ -9392,9 +9392,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1271,
         "exam_type": "ngan_hang",
-        "chapter": 7,
-        "chapter_code": "nh_7",
-        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "An Toàn & Bảo Mật Mạng",
         "question": "[Câu 1.271] DES (Data Encryption Standard) được sử dụng trong:",
         "options": [
@@ -9409,9 +9409,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1272,
         "exam_type": "ngan_hang",
-        "chapter": 7,
-        "chapter_code": "nh_7",
-        "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+        "chapter": 1,
+        "chapter_code": "ch1",
+        "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
         "category": "An Toàn & Bảo Mật Mạng",
         "question": "[Câu 1.272] Giải thuật RSA được sử dụng trong:",
         "options": [
@@ -9428,9 +9428,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1273,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.273] Sử dụng lệnh IPconfig khi muốn:",
         "options": [
@@ -9445,9 +9445,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1274,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.274] Lệnh Tracert dùng để:",
         "options": [
@@ -9462,9 +9462,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1275,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.275] Lệnh Netstat dùng để:",
         "options": [
@@ -9479,9 +9479,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1276,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.276] Trong cú pháp lệnh telnet ip/host port bao gồm các tham số:",
         "options": [
@@ -9496,9 +9496,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1277,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.277] Wireshark là một công cụ để:",
         "options": [
@@ -9513,9 +9513,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1278,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.278] Lệnh nào sẽ hiển thị kết quả dưới đây:<pre class=\"mt-3 p-3.5 rounded-xl bg-slate-900 text-slate-100 text-xs font-mono overflow-x-auto leading-relaxed border border-slate-700\">Reply from 74.125.128.102: byte=32 time=50ms TTL=45\nReply from 74.125.128.102: byte=32 time=51ms TTL=45\nReply from 74.125.128.102: byte=32 time=56ms TTL=45\nReply from 74.125.128.102: byte=32 time=52ms TTL=45\nPackets: Sent = 4, Received = 4, Lost = 0 &lt;0% lost&gt;\nApproximate round trip times in milli-seconds:\nMinimum = 50ms, Maximum = 56ms, Average = 52ms</pre>",
         "options": [
@@ -9530,9 +9530,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1279,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.279] Lệnh nào sẽ hiển thị kết quả dưới đây:<pre class=\"mt-3 p-3.5 rounded-xl bg-slate-900 text-slate-100 text-xs font-mono overflow-x-auto leading-relaxed border border-slate-700\">Proto  Local Address          Foreign Address        State\nTCP    0.0.0.0:7              nam-PC:0               LISTENING\nTCP    0.0.0.0:9              nam-PC:0               LISTENING\nTCP    0.0.0.0:13             nam-PC:0               LISTENING\nTCP    0.0.0.0:17             nam-PC:0               LISTENING</pre>",
         "options": [
@@ -9547,9 +9547,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1280,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.280] Công cụ nào sẽ hiển thị các thông tin như dưới đây:<pre class=\"mt-3 p-3.5 rounded-xl bg-slate-900 text-slate-100 text-xs font-mono overflow-x-auto leading-relaxed border border-slate-700\">+ Frame 2 (228 bytes on wire, 228 bytes captured)\n+ Ethernet II, Src: Microsof_2a:45:d2 (00:03:ff:2a:45:d2), Dst: Broadcast (ff:ff:ff:ff:ff:ff)\n+ Internet Protocol, Src: 192.168.0.122 (192.168.0.122), Dst: 192.168.0.255 (192.168.0.255)\n+ User Datagram Protocol, Src Port: netbios-dgm (138), Dst Port: netbios-dgm (138)\n- NetBIOS Datagram Service\n    Message Type: Direct_group datagram (17)\n    More fragments follow: No\n    This is first fragment: Yes\n    Node Type: B node (0)\n    Datagram ID: 0x8050\n    Source IP: 192.168.0.122 (192.168.0.122)\n    Source Port: 138\n    Datagram length: 172 bytes</pre>",
         "options": [
@@ -9564,9 +9564,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1281,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.281] Lệnh nào sẽ hiển thị kết quả dưới đây:<pre class=\"mt-3 p-3.5 rounded-xl bg-slate-900 text-slate-100 text-xs font-mono overflow-x-auto leading-relaxed border border-slate-700\">  1    &lt;1 ms    &lt;1 ms    &lt;1 ms  RouterA [172.16.9.1]\n  2     1 ms     1 ms     1 ms  routerB [203.162.39.97]\n  3    30 ms     9 ms    47 ms  serverX [203.162.204.21]</pre>",
         "options": [
@@ -9581,9 +9581,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1282,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.282] Lệnh nào sau đây cho biết địa chỉ IP của máy tính:",
         "options": [
@@ -9598,9 +9598,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1283,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.283] Lệnh PING dùng để:",
         "options": [
@@ -9615,9 +9615,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1284,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.284] Lệnh nào dưới đây được dùng để xác định đường truyền (trong hệ điều hành Windows):",
         "options": [
@@ -9632,9 +9632,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1285,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.285] Tiện ích TCP/IP nào dùng để kiểm tra sự kết nối mạng:",
         "options": [
@@ -9649,9 +9649,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1286,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.286] Những khẳng định nào sau đây là đúng khi nói về các mô hình kết nối ADSL:",
         "options": [
@@ -9666,9 +9666,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1287,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.287] Công nghệ ADSL là công nghệ đường dây thuê bao số truy nhập:",
         "options": [
@@ -9683,9 +9683,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1288,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.288] Khi quên mật khẩu của ADSL Router, làm cách nào để khôi phục mật khẩu mặc định:",
         "options": [
@@ -9700,9 +9700,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1289,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.289] Thực hiện cấu hình ADSL Router để kết nối Internet, những thông số cơ bản cần thiết lập là:",
         "options": [
@@ -9717,9 +9717,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1290,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.290] Trang thiết bị mạng trung tâm dùng để kết nối các máy tính trong mạng hình sao (STAR):",
         "options": [
@@ -9734,9 +9734,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1291,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.291] Chương trình Traceroute sử dụng các giao thức nào:",
         "options": [
@@ -9751,9 +9751,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1292,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.292] Thiết bị Bridge cho phép:",
         "options": [
@@ -9768,9 +9768,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1293,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.293] Modem dùng để:",
         "options": [
@@ -9785,9 +9785,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1294,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.294] Bạn đang sử dụng FTP trong Command Promt, bạn muốn tạo một thư mục mang tên \"Test\" trên máy cục bộ của bạn (bạn vẫn không thoát khỏi FTP). Bạn sẽ sử dụng lệnh gì:",
         "options": [
@@ -9802,9 +9802,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1295,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.295] Trong các cơ chế sau đây, cơ chế nào được sử dụng để cài đặt Web cache:",
         "options": [
@@ -9819,9 +9819,9 @@ window.MMT_QUESTIONS_BUNDLE = {
       {
         "id": 1296,
         "exam_type": "ngan_hang",
-        "chapter": 8,
-        "chapter_code": "nh_8",
-        "chapter_title": "Phần 8: Các Công Cụ Mạng (Thực Hành)",
+        "chapter": 6,
+        "chapter_code": "practice",
+        "chapter_title": "Thực Hành & Công Cụ Mạng",
         "category": "Công Cụ & Thực Hành Mạng",
         "question": "[Câu 1.296] Sợi cáp xoắn nối giữa card mạng với hub thì:",
         "options": [

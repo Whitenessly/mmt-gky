@@ -2,9 +2,9 @@
   {
     "id": 1263,
     "exam_type": "ngan_hang",
-    "chapter": 7,
-    "chapter_code": "nh_7",
-    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "An Toàn & Bảo Mật Mạng",
     "question": "[Câu 1.263] Bảo vệ các tài nguyên thông tin trên mạng là cần thiết và cấp bách, vì:",
     "options": [
@@ -19,9 +19,9 @@
   {
     "id": 1264,
     "exam_type": "ngan_hang",
-    "chapter": 7,
-    "chapter_code": "nh_7",
-    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "An Toàn & Bảo Mật Mạng",
     "question": "[Câu 1.264] An toàn mạng theo nghĩa là bảo vệ và đảm bảo an toàn:",
     "options": [
@@ -36,9 +36,9 @@
   {
     "id": 1265,
     "exam_type": "ngan_hang",
-    "chapter": 7,
-    "chapter_code": "nh_7",
-    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "An Toàn & Bảo Mật Mạng",
     "question": "[Câu 1.265] Vi phạm an toàn thông tin hiểu theo nghĩa:",
     "options": [
@@ -53,9 +53,9 @@
   {
     "id": 1266,
     "exam_type": "ngan_hang",
-    "chapter": 7,
-    "chapter_code": "nh_7",
-    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "An Toàn & Bảo Mật Mạng",
     "question": "[Câu 1.266] Mật mã là quá trình chuyển đối thông tin từ bản rõ sang:",
     "options": [
@@ -70,9 +70,9 @@
   {
     "id": 1267,
     "exam_type": "ngan_hang",
-    "chapter": 7,
-    "chapter_code": "nh_7",
-    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "An Toàn & Bảo Mật Mạng",
     "question": "[Câu 1.267] Firewall là một hệ thống kiểm soát, ngăn chặn:",
     "options": [
@@ -87,9 +87,9 @@
   {
     "id": 1268,
     "exam_type": "ngan_hang",
-    "chapter": 7,
-    "chapter_code": "nh_7",
-    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "An Toàn & Bảo Mật Mạng",
     "question": "[Câu 1.268] Một bộ lọc packet (cài đặt trên firewall) có thể:",
     "options": [
@@ -104,9 +104,9 @@
   {
     "id": 1269,
     "exam_type": "ngan_hang",
-    "chapter": 7,
-    "chapter_code": "nh_7",
-    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "An Toàn & Bảo Mật Mạng",
     "question": "[Câu 1.269] Chứng thực là:",
     "options": [
@@ -121,9 +121,9 @@
   {
     "id": 1270,
     "exam_type": "ngan_hang",
-    "chapter": 7,
-    "chapter_code": "nh_7",
-    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "An Toàn & Bảo Mật Mạng",
     "question": "[Câu 1.270] Sự toàn vẹn thông điệp là:",
     "options": [
@@ -138,9 +138,9 @@
   {
     "id": 1271,
     "exam_type": "ngan_hang",
-    "chapter": 7,
-    "chapter_code": "nh_7",
-    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "An Toàn & Bảo Mật Mạng",
     "question": "[Câu 1.271] DES (Data Encryption Standard) được sử dụng trong:",
     "options": [
@@ -155,9 +155,9 @@
   {
     "id": 1272,
     "exam_type": "ngan_hang",
-    "chapter": 7,
-    "chapter_code": "nh_7",
-    "chapter_title": "Phần 7: An Toàn và Bảo Mật Mạng",
+    "chapter": 1,
+    "chapter_code": "ch1",
+    "chapter_title": "Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng",
     "category": "An Toàn & Bảo Mật Mạng",
     "question": "[Câu 1.272] Giải thuật RSA được sử dụng trong:",
     "options": [

@@ -84,6 +84,18 @@ function getOptionsPermutation(q) {
 
 // Nhãn badge chương / đề thi đồng bộ theo các sắc độ của tông màu xanh dương
 function getChapterBadge(q) {
+  if (q.exam_type === 'ngan_hang') {
+    const shortMap = {
+      'ch1': 'Chương 1: Tổng Quan',
+      'ch2': 'Chương 2: Tầng Ứng Dụng',
+      'ch3': 'Chương 3: Tầng Giao Vận',
+      'ch4': 'Chương 4: Tầng Mạng',
+      'ch5': 'Chương 5: Tầng Liên Kết',
+      'practice': 'Thực Hành & Công Cụ Mạng'
+    };
+    const label = shortMap[q.chapter_code] || q.chapter_title || 'Ngân Hàng Câu Hỏi';
+    return `<span class="px-2.5 py-1 text-xs font-semibold rounded-md bg-blue-100/90 text-blue-900 dark:bg-blue-400/15 dark:text-blue-200 border border-blue-300/70 dark:border-blue-400/30">Ngân hàng • ${label}</span>`;
+  }
   if (q.chapter_code === 'goc_1' || q.exam === 1) {
     return '<span class="px-2.5 py-1 text-xs font-semibold rounded-md bg-blue-600/12 text-blue-800 dark:bg-blue-500/20 dark:text-blue-200 border border-blue-300/60 dark:border-blue-500/30">Đề 1: Lý Thuyết MMT</span>';
   }
@@ -107,10 +119,6 @@ function getChapterBadge(q) {
   }
   if (q.chapter_code === 'practice') {
     return '<span class="px-2.5 py-1 text-xs font-semibold rounded-md bg-sky-500/12 text-sky-800 dark:bg-sky-500/20 dark:text-sky-200 border border-sky-300/60 dark:border-sky-500/30">Thực Hành & Lệnh Mạng</span>';
-  }
-  if (q.exam_type === 'ngan_hang' || (q.chapter_code && q.chapter_code.startsWith('nh_'))) {
-    const label = q.chapter_title || 'Ngân Hàng Câu Hỏi';
-    return `<span class="px-2.5 py-1 text-xs font-semibold rounded-md bg-blue-100/90 text-blue-900 dark:bg-blue-400/15 dark:text-blue-200 border border-blue-300/70 dark:border-blue-400/30">Ngân hàng • ${label}</span>`;
   }
   return '<span class="px-2.5 py-1 text-xs font-semibold rounded-md bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-200">MMT PTIT</span>';
 }
@@ -156,20 +164,20 @@ async function loadAllQuestions() {
     }
     if (b.ngan_hang) {
       const nhCodeMap = {
-        'phan_1_khai_niem_co_ban': 'nh_1',
-        'phan_2_osi_tcpip': 'nh_2',
-        'phan_3_tang_ung_dung': 'nh_3',
-        'phan_4_tang_giao_van': 'nh_4',
-        'phan_5_tang_mang': 'nh_5',
-        'phan_6_lien_ket_vat_ly': 'nh_6',
-        'phan_7_an_toan_bao_mat': 'nh_7',
-        'phan_8_cong_cu_mang': 'nh_8'
+        'phan_1_khai_niem_co_ban': 'ch1',
+        'phan_2_osi_tcpip': 'ch1',
+        'phan_7_an_toan_bao_mat': 'ch1',
+        'phan_3_tang_ung_dung': 'ch2',
+        'phan_4_tang_giao_van': 'ch3',
+        'phan_5_tang_mang': 'ch4',
+        'phan_6_lien_ket_vat_ly': 'ch5',
+        'phan_8_cong_cu_mang': 'practice'
       };
       Object.keys(b.ngan_hang).forEach(k => {
         const arr = b.ngan_hang[k] || [];
         arr.forEach(q => {
           q.exam_type = 'ngan_hang';
-          q.chapter_code = q.chapter_code || nhCodeMap[k] || 'nh_' + (q.chapter || 1);
+          q.chapter_code = q.chapter_code || nhCodeMap[k] || 'ch1';
           loadedQuestions.push(q);
         });
       });
@@ -188,14 +196,14 @@ async function loadAllQuestions() {
         { url: 'src/de_nangcao/chuong_4_tang_mang.json', type: 'nang_cao', code: 'ch4' },
         { url: 'src/de_nangcao/chuong_5_tang_lien_ket.json', type: 'nang_cao', code: 'ch5' },
         { url: 'src/de_nangcao/cong_cu_thuc_hanh_mang.json', type: 'nang_cao', code: 'practice' },
-        { url: 'src/ngan_hang/phan_1_khai_niem_co_ban.json', type: 'ngan_hang', code: 'nh_1' },
-        { url: 'src/ngan_hang/phan_2_osi_tcpip.json', type: 'ngan_hang', code: 'nh_2' },
-        { url: 'src/ngan_hang/phan_3_tang_ung_dung.json', type: 'ngan_hang', code: 'nh_3' },
-        { url: 'src/ngan_hang/phan_4_tang_giao_van.json', type: 'ngan_hang', code: 'nh_4' },
-        { url: 'src/ngan_hang/phan_5_tang_mang.json', type: 'ngan_hang', code: 'nh_5' },
-        { url: 'src/ngan_hang/phan_6_lien_ket_vat_ly.json', type: 'ngan_hang', code: 'nh_6' },
-        { url: 'src/ngan_hang/phan_7_an_toan_bao_mat.json', type: 'ngan_hang', code: 'nh_7' },
-        { url: 'src/ngan_hang/phan_8_cong_cu_mang.json', type: 'ngan_hang', code: 'nh_8' }
+        { url: 'src/ngan_hang/phan_1_khai_niem_co_ban.json', type: 'ngan_hang', code: 'ch1' },
+        { url: 'src/ngan_hang/phan_2_osi_tcpip.json', type: 'ngan_hang', code: 'ch1' },
+        { url: 'src/ngan_hang/phan_7_an_toan_bao_mat.json', type: 'ngan_hang', code: 'ch1' },
+        { url: 'src/ngan_hang/phan_3_tang_ung_dung.json', type: 'ngan_hang', code: 'ch2' },
+        { url: 'src/ngan_hang/phan_4_tang_giao_van.json', type: 'ngan_hang', code: 'ch3' },
+        { url: 'src/ngan_hang/phan_5_tang_mang.json', type: 'ngan_hang', code: 'ch4' },
+        { url: 'src/ngan_hang/phan_6_lien_ket_vat_ly.json', type: 'ngan_hang', code: 'ch5' },
+        { url: 'src/ngan_hang/phan_8_cong_cu_mang.json', type: 'ngan_hang', code: 'practice' }
       ];
 
       for (const item of fetchList) {
@@ -238,50 +246,56 @@ document.addEventListener('DOMContentLoaded', async () => {
   renderApp();
 });
 
-// Cập nhật danh sách Học phần / Chương dựa theo Nhóm đề được chọn
+// Cập nhật danh sách Học phần / Chương thống nhất theo đúng đề cương 5 chương + Thực hành PTIT
 function populateChapterFilter() {
   const group = state.groupFilter;
   const currentChapter = state.chapterFilter;
 
-  const chapterOptions = [
-    { value: 'all', label: 'Tất cả học phần / chương' },
-    { value: 'goc_1', group: 'de_goc', label: '📋 Đề 1 (Gốc): Lý Thuyết MMT Tổng Hợp (30 câu)' },
-    { value: 'goc_2', group: 'de_goc', label: '🛠️ Đề 2 (Gốc): Công Cụ & Lệnh Mạng (25 câu)' },
-    { value: 'ch1', group: 'de_nangcao', label: '📖 Chương 1 (Nâng cao): Tổng Quan Mạng & Internet (35 câu)' },
-    { value: 'ch2', group: 'de_nangcao', label: '🌐 Chương 2 (Nâng cao): Tầng Ứng Dụng (35 câu)' },
-    { value: 'ch3', group: 'de_nangcao', label: '⚡ Chương 3 (Nâng cao): Tầng Giao Vận (35 câu)' },
-    { value: 'ch4', group: 'de_nangcao', label: '🔀 Chương 4 (Nâng cao): Tầng Mạng (40 câu)' },
-    { value: 'ch5', group: 'de_nangcao', label: '🔗 Chương 5 (Nâng cao): Tầng Liên Kết & LAN (35 câu)' },
-    { value: 'practice', group: 'de_nangcao', label: '💻 Chuyên đề Thực Hành & Công Cụ Mạng (55 câu)' },
-    { value: 'nh_1', group: 'ngan_hang', label: '📚 Phần 1 (Ngân hàng): Các Khái Niệm Cơ Bản (57 câu)' },
-    { value: 'nh_2', group: 'ngan_hang', label: '📚 Phần 2 (Ngân hàng): Mô Hình OSI & TCP/IP (31 câu)' },
-    { value: 'nh_3', group: 'ngan_hang', label: '📚 Phần 3 (Ngân hàng): Tầng Ứng Dụng (38 câu)' },
-    { value: 'nh_4', group: 'ngan_hang', label: '📚 Phần 4 (Ngân hàng): Tầng Giao Vận (34 câu)' },
-    { value: 'nh_5', group: 'ngan_hang', label: '📚 Phần 5 (Ngân hàng): Tầng Mạng (57 câu)' },
-    { value: 'nh_6', group: 'ngan_hang', label: '📚 Phần 6 (Ngân hàng): Tầng Liên Kết & Vật Lý (45 câu)' },
-    { value: 'nh_7', group: 'ngan_hang', label: '📚 Phần 7 (Ngân hàng): An Toàn & Bảo Mật Mạng (10 câu)' },
-    { value: 'nh_8', group: 'ngan_hang', label: '📚 Phần 8 (Ngân hàng): Các Công Cụ Mạng (24 câu)' }
+  let groupQuestions = state.allQuestions;
+  if (group === 'de_goc') {
+    groupQuestions = groupQuestions.filter(q => q.exam_type === 'goc');
+  } else if (group === 'de_nangcao') {
+    groupQuestions = groupQuestions.filter(q => q.exam_type === 'nang_cao');
+  } else if (group === 'ngan_hang') {
+    groupQuestions = groupQuestions.filter(q => q.exam_type === 'ngan_hang');
+  } else if (group === 'saved') {
+    groupQuestions = groupQuestions.filter(q => state.flaggedQuestions.has(q.id));
+  } else if (group === 'wrong') {
+    groupQuestions = groupQuestions.filter(q => state.userAnswers[q.id] !== undefined && state.userAnswers[q.id] !== q.correct);
+  }
+
+  const chapterDefs = [
+    { value: 'goc_1',    label: '📋 Đề 1 (Gốc): Lý Thuyết MMT Tổng Hợp' },
+    { value: 'goc_2',    label: '🛠️ Đề 2 (Gốc): Công Cụ & Lệnh Mạng' },
+    { value: 'ch1',      label: '📖 Chương 1: Tổng Quan, Mô Hình & An Ninh Mạng' },
+    { value: 'ch2',      label: '🌐 Chương 2: Tầng Ứng Dụng' },
+    { value: 'ch3',      label: '⚡ Chương 3: Tầng Giao Vận' },
+    { value: 'ch4',      label: '🔀 Chương 4: Tầng Mạng' },
+    { value: 'ch5',      label: '🔗 Chương 5: Tầng Liên Kết & Mạng LAN' },
+    { value: 'practice', label: '💻 Thực Hành & Công Cụ Mạng' }
   ];
 
   dom.chapterSelect.innerHTML = '';
 
-  const filteredChapters = chapterOptions.filter(ch => {
-    if (ch.value === 'all') return true;
-    if (group === 'de_goc') return ch.group === 'de_goc';
-    if (group === 'de_nangcao') return ch.group === 'de_nangcao';
-    if (group === 'ngan_hang') return ch.group === 'ngan_hang';
-    return true;
-  });
+  const validValues = ['all'];
+  const allOpt = document.createElement('option');
+  allOpt.value = 'all';
+  allOpt.textContent = `Tất cả học phần / chương (${groupQuestions.length} câu)`;
+  if (currentChapter === 'all') allOpt.selected = true;
+  dom.chapterSelect.appendChild(allOpt);
 
-  filteredChapters.forEach(ch => {
+  chapterDefs.forEach(ch => {
+    const count = groupQuestions.filter(q => q.chapter_code === ch.value).length;
+    if (count === 0) return;
+    validValues.push(ch.value);
     const opt = document.createElement('option');
     opt.value = ch.value;
-    opt.textContent = ch.label;
+    opt.textContent = `${ch.label} (${count} câu)`;
     if (ch.value === currentChapter) opt.selected = true;
     dom.chapterSelect.appendChild(opt);
   });
 
-  if (!filteredChapters.some(c => c.value === state.chapterFilter)) {
+  if (!validValues.includes(state.chapterFilter)) {
     state.chapterFilter = 'all';
     dom.chapterSelect.value = 'all';
   }
