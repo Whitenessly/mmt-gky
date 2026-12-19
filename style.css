@@ -276,11 +276,12 @@ body {
 .palette-btn {
   aspect-ratio: 1;
   font-weight: 600;
-  border-radius: 8px;
+  border-radius: 7px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.875rem;
+  font-size: 0.75rem;
+  line-height: 1;
   transition: all 0.15s ease;
   border: 2px solid var(--border-color);
   background: var(--card-bg);
@@ -306,8 +307,8 @@ body {
   position: absolute;
   top: 2px;
   right: 2px;
-  width: 8px;
-  height: 8px;
+  width: 6px;
+  height: 6px;
   background-color: var(--primary-400);
   border-radius: 50%;
   box-shadow: 0 0 0 1.5px var(--card-bg);

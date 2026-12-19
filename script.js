@@ -842,11 +842,15 @@ function renderProgress() {
 }
 
 function renderPalette() {
-  dom.paletteContainer.innerHTML = '';
+  const container = dom.paletteContainer;
+  const prevScrollTop = container.scrollTop;
+  container.innerHTML = '';
   if (state.filteredQuestions.length === 0) {
-    dom.paletteContainer.innerHTML = '<p class="text-xs text-slate-500 col-span-5 text-center py-2">Không có câu hỏi phù hợp.</p>';
+    container.innerHTML = '<p class="text-xs text-slate-500 col-span-full text-center py-2">Không có câu hỏi phù hợp.</p>';
     return;
   }
+
+  let activeBtn = null;
 
   state.filteredQuestions.forEach((q, idx) => {
     const btn = document.createElement('button');
@@ -857,7 +861,10 @@ function renderPalette() {
     const isFlagged = state.flaggedQuestions.has(q.id);
     const isActive = state.viewType === 'paged' && state.currentIndex === idx;
 
-    if (isActive) btn.classList.add('active');
+    if (isActive) {
+      btn.classList.add('active');
+      activeBtn = btn;
+    }
     if (isFlagged) btn.classList.add('marked');
 
     if (isAnswered) {
@@ -879,8 +886,21 @@ function renderPalette() {
       }
     });
 
-    dom.paletteContainer.appendChild(btn);
+    container.appendChild(btn);
   });
+
+  // Giữ vị trí cuộn cũ rồi tự động cuộn trong bảng câu hỏi để hàng chứa câu đang xem luôn nằm trọn trong khung nhìn
+  container.scrollTop = prevScrollTop;
+  if (activeBtn) {
+    const contRect = container.getBoundingClientRect();
+    const btnRect = activeBtn.getBoundingClientRect();
+    const margin = 6;
+    if (btnRect.top < contRect.top + margin) {
+      container.scrollTop += (btnRect.top - contRect.top) - margin;
+    } else if (btnRect.bottom > contRect.bottom - margin) {
+      container.scrollTop += (btnRect.bottom - contRect.bottom) + margin;
+    }
+  }
 }
 
 function renderPagedView() {
