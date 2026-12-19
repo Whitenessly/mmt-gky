@@ -98,8 +98,8 @@
       "Từ 131.107.2.48 đến 131.107.2.62",
       "Từ 131.107.2.55 đến 131.107.2.126"
     ],
-    "correct": 2,
-    "explanation": "Với prefix /28, kích thước mỗi mạng con là 2⁴ = 16 địa chỉ; do 48 ≤ 56 ≤ 63 nên mạng con chứa 131.107.2.56 có địa chỉ mạng 131.107.2.48, dải host dùng được từ 131.107.2.49 đến 131.107.2.62 và broadcast 131.107.2.63. Đáp án trong ngân hàng PTIT chọn C (131.107.2.48 đến 131.107.2.62; lưu ý chuẩn kỹ thuật thì .48 là địa chỉ mạng, toàn dải subnet là .48–.63 và dải host cấp phát là .49–.62)."
+    "correct": 0,
+    "explanation": "Với mặt nạ /28, mỗi mạng con có kích thước 2⁴ = 16 địa chỉ (bước nhảy 16). Vì 48 ≤ 56 ≤ 63, địa chỉ 131.107.2.56/28 thuộc mạng con có toàn bộ dải địa chỉ từ 131.107.2.48 đến 131.107.2.63 (trong đó .48 là địa chỉ mạng, .49–.62 là dải host dùng được và .63 là địa chỉ broadcast)."
   },
   {
     "id": 1167,
@@ -404,8 +404,8 @@
       "Đòi hỏi độ tin cậy cao trong quá trình trao đổi thông tin",
       "Yêu cầu kiểm soát luồng và kiểm soát lỗi"
     ],
-    "correct": 0,
-    "explanation": "Đáp án đánh dấu trong Ngân hàng câu hỏi PTIT là A (Hướng liên kết). Lưu ý theo chuẩn RFC 791 và lý thuyết Mạng Máy Tính: giao thức IP thực tế là giao thức không liên kết (connectionless, đáp án B), hoạt động theo cơ chế nỗ lực tối đa (best-effort), không đảm bảo độ tin cậy và không kiểm soát luồng."
+    "correct": 1,
+    "explanation": "Theo chuẩn RFC 791, giao thức IP là giao thức không liên kết (connectionless), truyền gói tin theo cơ chế nỗ lực tối đa (best-effort), không thiết lập kết nối trước, không đảm bảo độ tin cậy và không kiểm soát luồng."
   },
   {
     "id": 1185,
@@ -506,8 +506,8 @@
       "SMTP",
       "X Windows"
     ],
-    "correct": 2,
-    "explanation": "Đáp án đánh dấu trong Ngân hàng câu hỏi PTIT là C (SMTP). Lưu ý theo chuẩn RFC 792 và lý thuyết Mạng Máy Tính: công cụ dựa trên ICMP thực tế là Ping (đáp án B, dùng bản tin ICMP Echo Request/Echo Reply), còn SMTP là giao thức truyền thư chạy trên TCP cổng 25."
+    "correct": 1,
+    "explanation": "Ping là tiện ích mạng hoạt động trực tiếp trên giao thức ICMP (RFC 792) bằng cách gửi gói tin ICMP Echo Request và nhận lại ICMP Echo Reply để kiểm tra kết nối. DNS dùng UDP/TCP 53, còn SMTP chạy trên TCP 25."
   },
   {
     "id": 1191,
@@ -778,8 +778,8 @@
       "A và B đều đúng",
       "A và B đều sai"
     ],
-    "correct": 0,
-    "explanation": "Chức năng chính và mục đích cơ bản của Router là kết nối các mạng (network) khác nhau và định tuyến gói tin giữa chúng; việc chia nhỏ broadcast domain là đặc tính kỹ thuật đi kèm ở tầng 3 nên ngân hàng PTIT chọn đáp án A."
+    "correct": 2,
+    "explanation": "Router hoạt động ở tầng Mạng (Layer 3), vừa có chức năng chính là kết nối các mạng (network) khác nhau để định tuyến gói tin, vừa tự động chia nhỏ miền quảng bá (mỗi cổng router là một broadcast domain riêng biệt)."
   },
   {
     "id": 1207,

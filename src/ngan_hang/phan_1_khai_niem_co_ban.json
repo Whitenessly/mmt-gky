@@ -79,10 +79,10 @@
       "Bộ chuyển tiếp",
       "Cổng giao tiếp",
       "SONET",
-      "Bộ định tuyến Mẫu 2"
+      "Bộ định tuyến"
     ],
-    "correct": 3,
-    "explanation": "Theo đáp án ngân hàng PTIT, chọn \"Bộ định tuyến\" (Router) vì thiết bị này kết nối các mạng khác nhau (có thể khác chuẩn tầng liên kết dữ liệu như Ethernet và WAN/PPP) và chuyển tiếp gói tin ở tầng Mạng. (Lưu ý: theo chuẩn lý thuyết OSI, thiết bị chuyên kết nối các mạng dùng bộ giao thức hoàn toàn khác nhau ở nhiều tầng là Gateway — Cổng giao tiếp.)"
+    "correct": 1,
+    "explanation": "Cổng giao tiếp (Gateway) là thiết bị chuyên dùng để kết nối các mạng sử dụng các bộ giao thức hoàn toàn khác nhau bằng cách chuyển đổi giao thức giữa nhiều tầng. Router (Bộ định tuyến) chủ yếu kết nối các mạng cùng dùng giao thức tầng mạng (như IP)."
   },
   {
     "id": 1006,
@@ -710,8 +710,8 @@
       "Các tế bào có độ dài cố định",
       "Các gói tin có độ dài cố định"
     ],
-    "correct": 3,
-    "explanation": "(Lưu ý: Ngân hàng PTIT đánh dấu đáp án D, nhưng theo chuẩn lý thuyết Mạng Máy Tính thì đáp án chính xác phải là C — \"Các tế bào có độ dài cố định\".) Cụ thể, điểm phân biệt cốt lõi giữa tế bào (cell, ví dụ ATM cell cố định đúng 53 byte) và gói tin (packet) là tế bào có độ dài cố định, còn gói tin có độ dài thay đổi linh hoạt."
+    "correct": 2,
+    "explanation": "Điểm phân biệt cốt lõi giữa tế bào (cell, ví dụ ATM cell cố định đúng 53 byte) và gói tin (packet) là các tế bào có độ dài cố định, trong khi gói tin có độ dài thay đổi linh hoạt."
   },
   {
     "id": 1043,
@@ -846,8 +846,8 @@
       "SONET",
       "Cả B và C đều đúng"
     ],
-    "correct": 0,
-    "explanation": "(Lưu ý: Ngân hàng PTIT đánh dấu đáp án A — Frame Relay, nhưng theo chuẩn lý thuyết Mạng Máy Tính thì đáp án chính xác phải là D — \"Cả B và C đều đúng\".) Cụ thể, cả FDDI (Fiber Distributed Data Interface) và SONET (Synchronous Optical Networking) đều là các chuẩn/giao thức xây dựng riêng cho cáp sợi quang, trong khi Frame Relay là giao thức chuyển mạch gói WAN ở tầng Liên kết dữ liệu không gắn riêng với cáp quang."
+    "correct": 3,
+    "explanation": "Cả FDDI (Fiber Distributed Data Interface) và SONET (Synchronous Optical Networking) đều là các chuẩn/giao thức xây dựng riêng cho cáp sợi quang, trong khi Frame Relay là giao thức chuyển mạch gói WAN không gắn riêng với cáp quang."
   },
   {
     "id": 1051,

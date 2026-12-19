@@ -251,8 +251,8 @@
       "Tầng phiên",
       "Tầng vật lý"
     ],
-    "correct": 0,
-    "explanation": "Theo đáp án ngân hàng câu hỏi PTIT, phương án được chọn là Tầng mạng. (Lưu ý chuẩn lý thuyết OSI: việc thiết lập, duy trì, đồng bộ hóa và hủy bỏ các phiên/giao dịch giữa các thực thể đầu cuối thực chất là chức năng của Tầng phiên - Session Layer, còn Tầng mạng phụ trách đánh địa chỉ IP và chọn đường)."
+    "correct": 2,
+    "explanation": "Theo chuẩn mô hình OSI (ISO/IEC 7498-1), Tầng phiên (Session Layer – tầng 5) chịu trách nhiệm thiết lập, duy trì, đồng bộ hóa và hủy bỏ các phiên/giao dịch giữa các thực thể đầu cuối. Tầng mạng chỉ đảm nhiệm đánh địa chỉ IP và chọn đường."
   },
   {
     "id": 1073,
@@ -285,8 +285,8 @@
       "Tầng phiên",
       "Tầng trình diễn"
     ],
-    "correct": 1,
-    "explanation": "Theo đáp án ngân hàng câu hỏi PTIT, phương án được chọn là Tầng mạng. (Lưu ý chuẩn lý thuyết OSI: điều khiển các cuộc liên lạc/hội thoại - dialog control là chức năng đặc trưng của Tầng phiên - Session Layer, trong khi Tầng mạng đảm nhiệm định tuyến và chuyển tiếp gói tin)."
+    "correct": 2,
+    "explanation": "Theo chuẩn mô hình OSI, điều khiển các cuộc liên lạc/hội thoại (Dialog Control: đơn công, bán song công, song công) là chức năng đặc trưng của Tầng phiên (Session Layer – tầng 5)."
   },
   {
     "id": 1075,

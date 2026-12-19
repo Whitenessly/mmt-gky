@@ -200,8 +200,8 @@
       "Route",
       "Tracert"
     ],
-    "correct": 0,
-    "explanation": "Đáp án tô đỏ trong tài liệu Ngân hàng câu hỏi PTIT là A (Nslookup). Lưu ý thực tế trên Windows: lệnh xác định đường đi (route) của gói tin là Tracert (D), còn Nslookup dùng để tra cứu DNS."
+    "correct": 3,
+    "explanation": "Trên hệ điều hành Windows, lệnh `tracert` (Trace Route) được dùng để xác định đường truyền và liệt kê các router trung gian (hop) mà gói tin đi qua tới đích. Lệnh `nslookup` dùng để tra cứu DNS, `ipconfig` xem cấu hình IP và `route` xem/sửa bảng định tuyến."
   },
   {
     "id": 1285,
@@ -268,8 +268,8 @@
       "Dùng software để dò Username và Password",
       "Không thể khôi phục mật khẩu mặc định"
     ],
-    "correct": 0,
-    "explanation": "Đáp án tô đỏ trong tài liệu Ngân hàng câu hỏi PTIT là A. Lưu ý thực tế: để khôi phục mật khẩu mặc định khi quên mật khẩu đã đổi trên ADSL Router, cần nhấn giữ nút Reset phần cứng (B)."
+    "correct": 1,
+    "explanation": "Khi quên mật khẩu quản trị đã thay đổi trên ADSL Router, cách khôi phục về cấu hình và mật khẩu mặc định của nhà sản xuất là cấp điện cho thiết bị rồi nhấn giữ nút Reset phần cứng trong khoảng 10–15 giây (Factory Reset)."
   },
   {
     "id": 1289,
@@ -387,8 +387,8 @@
       "Phương thức yêu cầu POST",
       "A và B"
     ],
-    "correct": 3,
-    "explanation": "Đáp án trong ngân hàng câu hỏi PTIT chọn D (A và B). Trong đó, cơ chế cốt lõi của Web cache (Conditional GET trong HTTP) là dùng cặp tiêu đề `Last-Modified` và `If-Modified-Since` (B) để kiểm tra đối tượng có thay đổi không (nếu không server trả về `304 Not Modified`); lưu ý mã `401 Authorization Required` (A) thực chất thuộc cơ chế xác thực truy cập HTTP."
+    "correct": 1,
+    "explanation": "Cơ chế cốt lõi để cài đặt và xác thực dữ liệu trong Web cache (Conditional GET của HTTP) là cặp trường tiêu đề `Last-Modified` và `If-Modified-Since` (nếu đối tượng chưa thay đổi, server trả về `304 Not Modified`). Mã `401 Authorization Required` thuộc cơ chế xác thực người dùng, không phải Web cache."
   },
   {
     "id": 1296,

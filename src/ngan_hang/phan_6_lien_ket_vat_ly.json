@@ -81,8 +81,8 @@
       "Vòng (RING)",
       "Lai ghép BUS-STAR"
     ],
-    "correct": 2,
-    "explanation": "Đáp án ngân hàng PTIT đánh dấu phương án C (Vòng - RING). Lưu ý về mặt lý thuyết chuẩn: CSMA/CD là phương pháp truy nhập ngẫu nhiên của mạng Ethernet (IEEE 802.3), vốn hoạt động trên cấu trúc hình BUS (đường trục dùng chung), trong khi mạng hình Vòng (RING) thường sử dụng cơ chế chuyển thẻ bài (Token Ring)."
+    "correct": 1,
+    "explanation": "CSMA/CD (Carrier Sense Multiple Access with Collision Detection) là phương pháp truy nhập ngẫu nhiên của mạng Ethernet chuẩn IEEE 802.3, được thiết kế cho mạng có cấu trúc hình BUS (đường trục dùng chung). Mạng hình vòng (RING) sử dụng cơ chế chuyển thẻ bài (Token Ring)."
   },
   {
     "id": 1223,
@@ -302,8 +302,8 @@
       "Tạo đường truyền tin cậy",
       "Câu A và B đều đúng"
     ],
-    "correct": 3,
-    "explanation": "Tầng liên kết dữ liệu có nhiệm vụ cơ bản là đóng gói datagram từ tầng mạng vào các khung (Frame) để truyền qua liên kết vật lý. Lưu ý: Đáp án ngân hàng PTIT chọn D (cả A và B), tuy nhiên theo chuẩn mô hình OSI chặt chẽ, việc mã hóa các bit thành tín hiệu vật lý (phương án B) thuộc trách nhiệm của tầng Vật lý (Physical Layer), còn phương án A mới là dịch vụ đặc trưng của tầng Liên kết dữ liệu."
+    "correct": 0,
+    "explanation": "Chức năng đặc trưng của tầng Liên kết dữ liệu (Data Link Layer – tầng 2) là đóng gói gói tin từ tầng mạng vào các khung (Frame) để truyền qua liên kết. Việc mã hóa các bit thành tín hiệu vật lý thuộc trách nhiệm của tầng Vật lý (Layer 1)."
   },
   {
     "id": 1236,
@@ -744,8 +744,8 @@
       "DLC",
       "Tất cả phương án trên"
     ],
-    "correct": 3,
-    "explanation": "Đáp án ngân hàng PTIT đánh dấu phương án D (Tất cả phương án trên). Lưu ý về mặt lý thuyết chuẩn: Trong 3 giao thức trên, chỉ có TCP/IP là giao thức có khả năng định tuyến (routable) để hoạt động trên mạng diện rộng WAN, còn NetBEUI và DLC là các giao thức không định tuyến (non-routable), vốn chỉ dùng trong phạm vi mạng cục bộ LAN."
+    "correct": 0,
+    "explanation": "Trong các giao thức đã cho, chỉ có TCP/IP là giao thức có khả năng định tuyến (routable) để hoạt động xuyên suốt trên mạng diện rộng WAN và Internet. NetBEUI và DLC là các giao thức không định tuyến (non-routable), chỉ dùng trong phạm vi mạng cục bộ LAN."
   },
   {
     "id": 1262,

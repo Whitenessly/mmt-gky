@@ -4867,10 +4867,10 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Bộ chuyển tiếp",
           "Cổng giao tiếp",
           "SONET",
-          "Bộ định tuyến Mẫu 2"
+          "Bộ định tuyến"
         ],
-        "correct": 3,
-        "explanation": "Theo đáp án ngân hàng PTIT, chọn \"Bộ định tuyến\" (Router) vì thiết bị này kết nối các mạng khác nhau (có thể khác chuẩn tầng liên kết dữ liệu như Ethernet và WAN/PPP) và chuyển tiếp gói tin ở tầng Mạng. (Lưu ý: theo chuẩn lý thuyết OSI, thiết bị chuyên kết nối các mạng dùng bộ giao thức hoàn toàn khác nhau ở nhiều tầng là Gateway — Cổng giao tiếp.)"
+        "correct": 1,
+        "explanation": "Cổng giao tiếp (Gateway) là thiết bị chuyên dùng để kết nối các mạng sử dụng các bộ giao thức hoàn toàn khác nhau bằng cách chuyển đổi giao thức giữa nhiều tầng. Router (Bộ định tuyến) chủ yếu kết nối các mạng cùng dùng giao thức tầng mạng (như IP)."
       },
       {
         "id": 1006,
@@ -5498,8 +5498,8 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Các tế bào có độ dài cố định",
           "Các gói tin có độ dài cố định"
         ],
-        "correct": 3,
-        "explanation": "(Lưu ý: Ngân hàng PTIT đánh dấu đáp án D, nhưng theo chuẩn lý thuyết Mạng Máy Tính thì đáp án chính xác phải là C — \"Các tế bào có độ dài cố định\".) Cụ thể, điểm phân biệt cốt lõi giữa tế bào (cell, ví dụ ATM cell cố định đúng 53 byte) và gói tin (packet) là tế bào có độ dài cố định, còn gói tin có độ dài thay đổi linh hoạt."
+        "correct": 2,
+        "explanation": "Điểm phân biệt cốt lõi giữa tế bào (cell, ví dụ ATM cell cố định đúng 53 byte) và gói tin (packet) là các tế bào có độ dài cố định, trong khi gói tin có độ dài thay đổi linh hoạt."
       },
       {
         "id": 1043,
@@ -5634,8 +5634,8 @@ window.MMT_QUESTIONS_BUNDLE = {
           "SONET",
           "Cả B và C đều đúng"
         ],
-        "correct": 0,
-        "explanation": "(Lưu ý: Ngân hàng PTIT đánh dấu đáp án A — Frame Relay, nhưng theo chuẩn lý thuyết Mạng Máy Tính thì đáp án chính xác phải là D — \"Cả B và C đều đúng\".) Cụ thể, cả FDDI (Fiber Distributed Data Interface) và SONET (Synchronous Optical Networking) đều là các chuẩn/giao thức xây dựng riêng cho cáp sợi quang, trong khi Frame Relay là giao thức chuyển mạch gói WAN ở tầng Liên kết dữ liệu không gắn riêng với cáp quang."
+        "correct": 3,
+        "explanation": "Cả FDDI (Fiber Distributed Data Interface) và SONET (Synchronous Optical Networking) đều là các chuẩn/giao thức xây dựng riêng cho cáp sợi quang, trong khi Frame Relay là giao thức chuyển mạch gói WAN không gắn riêng với cáp quang."
       },
       {
         "id": 1051,
@@ -6010,8 +6010,8 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tầng phiên",
           "Tầng vật lý"
         ],
-        "correct": 0,
-        "explanation": "Theo đáp án ngân hàng câu hỏi PTIT, phương án được chọn là Tầng mạng. (Lưu ý chuẩn lý thuyết OSI: việc thiết lập, duy trì, đồng bộ hóa và hủy bỏ các phiên/giao dịch giữa các thực thể đầu cuối thực chất là chức năng của Tầng phiên - Session Layer, còn Tầng mạng phụ trách đánh địa chỉ IP và chọn đường)."
+        "correct": 2,
+        "explanation": "Theo chuẩn mô hình OSI (ISO/IEC 7498-1), Tầng phiên (Session Layer – tầng 5) chịu trách nhiệm thiết lập, duy trì, đồng bộ hóa và hủy bỏ các phiên/giao dịch giữa các thực thể đầu cuối. Tầng mạng chỉ đảm nhiệm đánh địa chỉ IP và chọn đường."
       },
       {
         "id": 1073,
@@ -6044,8 +6044,8 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tầng phiên",
           "Tầng trình diễn"
         ],
-        "correct": 1,
-        "explanation": "Theo đáp án ngân hàng câu hỏi PTIT, phương án được chọn là Tầng mạng. (Lưu ý chuẩn lý thuyết OSI: điều khiển các cuộc liên lạc/hội thoại - dialog control là chức năng đặc trưng của Tầng phiên - Session Layer, trong khi Tầng mạng đảm nhiệm định tuyến và chuyển tiếp gói tin)."
+        "correct": 2,
+        "explanation": "Theo chuẩn mô hình OSI, điều khiển các cuộc liên lạc/hội thoại (Dialog Control: đơn công, bán song công, song công) là chức năng đặc trưng của Tầng phiên (Session Layer – tầng 5)."
       },
       {
         "id": 1075,
@@ -7340,8 +7340,8 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Byte 5 và 6",
           "Không xác định"
         ],
-        "correct": 0,
-        "explanation": "Đáp án chuẩn trong ngân hàng câu hỏi PTIT chọn A (Byte 1 và 2). Lưu ý theo chuẩn RFC 768 về cấu trúc UDP header (8 byte): Byte 1–2 là Source Port (cổng nguồn), còn Destination Port (cổng đích xác định tiến trình nhận) nằm ở Byte 3–4 (B)."
+        "correct": 1,
+        "explanation": "Theo chuẩn RFC 768, tiêu đề UDP dài 8 byte gồm 4 trường mỗi trường 2 byte: Byte 1–2 là Source Port (cổng nguồn), Byte 3–4 là Destination Port (cổng đích dùng để xác định tiến trình nhận), Byte 5–6 là Length, Byte 7–8 là Checksum."
       },
       {
         "id": 1151,
@@ -7442,8 +7442,8 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Sử dụng port chuẩn",
           "Sử dụng port dành riêng cho Web server"
         ],
-        "correct": 3,
-        "explanation": "Đáp án trong ngân hàng câu hỏi PTIT chọn D (xem cổng 3000 là port được cấu hình riêng cho Web server này). Lưu ý theo lý thuyết chuẩn: cổng mặc định của HTTP là 80, nên khi phải ghi rõ `:3000` trên URL thì server thực chất không sử dụng port mặc định (B)."
+        "correct": 1,
+        "explanation": "Cổng mặc định chuẩn của giao thức HTTP là 80. Khi người dùng phải gõ rõ `:3000` trên đường dẫn URL (`http://www.tomang.net:3000`), điều đó chứng tỏ Web server không sử dụng port mặc định mà chạy trên một cổng tùy ý (3000)."
       },
       {
         "id": 1157,
@@ -7459,8 +7459,8 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Địa chỉ IP đích, số port đích",
           "Địa chỉ IP nguồn, địa chỉ IP đích, số port nguồn, số port đích"
         ],
-        "correct": 0,
-        "explanation": "Đáp án trong ngân hàng câu hỏi PTIT chọn A. Lưu ý theo lý thuyết chuẩn (Kurose & Ross): để phân kênh gói tin tới đúng tiến trình, một UDP socket thực chất được xác định bởi bộ 2 gồm (Địa chỉ IP đích, số port đích) — tức phương án C."
+        "correct": 2,
+        "explanation": "UDP là giao thức phi kết nối nên một UDP socket được hệ điều hành định danh và phân kênh dựa trên bộ 2 thành phần: (Địa chỉ IP đích, số port đích). Ngược lại, TCP socket mới cần bộ 4 thành phần (IP nguồn, port nguồn, IP đích, port đích)."
       },
       {
         "id": 1158,
@@ -7614,8 +7614,8 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Từ 131.107.2.48 đến 131.107.2.62",
           "Từ 131.107.2.55 đến 131.107.2.126"
         ],
-        "correct": 2,
-        "explanation": "Với prefix /28, kích thước mỗi mạng con là 2⁴ = 16 địa chỉ; do 48 ≤ 56 ≤ 63 nên mạng con chứa 131.107.2.56 có địa chỉ mạng 131.107.2.48, dải host dùng được từ 131.107.2.49 đến 131.107.2.62 và broadcast 131.107.2.63. Đáp án trong ngân hàng PTIT chọn C (131.107.2.48 đến 131.107.2.62; lưu ý chuẩn kỹ thuật thì .48 là địa chỉ mạng, toàn dải subnet là .48–.63 và dải host cấp phát là .49–.62)."
+        "correct": 0,
+        "explanation": "Với mặt nạ /28, mỗi mạng con có kích thước 2⁴ = 16 địa chỉ (bước nhảy 16). Vì 48 ≤ 56 ≤ 63, địa chỉ 131.107.2.56/28 thuộc mạng con có toàn bộ dải địa chỉ từ 131.107.2.48 đến 131.107.2.63 (trong đó .48 là địa chỉ mạng, .49–.62 là dải host dùng được và .63 là địa chỉ broadcast)."
       },
       {
         "id": 1167,
@@ -7920,8 +7920,8 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Đòi hỏi độ tin cậy cao trong quá trình trao đổi thông tin",
           "Yêu cầu kiểm soát luồng và kiểm soát lỗi"
         ],
-        "correct": 0,
-        "explanation": "Đáp án đánh dấu trong Ngân hàng câu hỏi PTIT là A (Hướng liên kết). Lưu ý theo chuẩn RFC 791 và lý thuyết Mạng Máy Tính: giao thức IP thực tế là giao thức không liên kết (connectionless, đáp án B), hoạt động theo cơ chế nỗ lực tối đa (best-effort), không đảm bảo độ tin cậy và không kiểm soát luồng."
+        "correct": 1,
+        "explanation": "Theo chuẩn RFC 791, giao thức IP là giao thức không liên kết (connectionless), truyền gói tin theo cơ chế nỗ lực tối đa (best-effort), không thiết lập kết nối trước, không đảm bảo độ tin cậy và không kiểm soát luồng."
       },
       {
         "id": 1185,
@@ -8022,8 +8022,8 @@ window.MMT_QUESTIONS_BUNDLE = {
           "SMTP",
           "X Windows"
         ],
-        "correct": 2,
-        "explanation": "Đáp án đánh dấu trong Ngân hàng câu hỏi PTIT là C (SMTP). Lưu ý theo chuẩn RFC 792 và lý thuyết Mạng Máy Tính: công cụ dựa trên ICMP thực tế là Ping (đáp án B, dùng bản tin ICMP Echo Request/Echo Reply), còn SMTP là giao thức truyền thư chạy trên TCP cổng 25."
+        "correct": 1,
+        "explanation": "Ping là tiện ích mạng hoạt động trực tiếp trên giao thức ICMP (RFC 792) bằng cách gửi gói tin ICMP Echo Request và nhận lại ICMP Echo Reply để kiểm tra kết nối. DNS dùng UDP/TCP 53, còn SMTP chạy trên TCP 25."
       },
       {
         "id": 1191,
@@ -8294,8 +8294,8 @@ window.MMT_QUESTIONS_BUNDLE = {
           "A và B đều đúng",
           "A và B đều sai"
         ],
-        "correct": 0,
-        "explanation": "Chức năng chính và mục đích cơ bản của Router là kết nối các mạng (network) khác nhau và định tuyến gói tin giữa chúng; việc chia nhỏ broadcast domain là đặc tính kỹ thuật đi kèm ở tầng 3 nên ngân hàng PTIT chọn đáp án A."
+        "correct": 2,
+        "explanation": "Router hoạt động ở tầng Mạng (Layer 3), vừa có chức năng chính là kết nối các mạng (network) khác nhau để định tuyến gói tin, vừa tự động chia nhỏ miền quảng bá (mỗi cổng router là một broadcast domain riêng biệt)."
       },
       {
         "id": 1207,
@@ -8568,8 +8568,8 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Vòng (RING)",
           "Lai ghép BUS-STAR"
         ],
-        "correct": 2,
-        "explanation": "Đáp án ngân hàng PTIT đánh dấu phương án C (Vòng - RING). Lưu ý về mặt lý thuyết chuẩn: CSMA/CD là phương pháp truy nhập ngẫu nhiên của mạng Ethernet (IEEE 802.3), vốn hoạt động trên cấu trúc hình BUS (đường trục dùng chung), trong khi mạng hình Vòng (RING) thường sử dụng cơ chế chuyển thẻ bài (Token Ring)."
+        "correct": 1,
+        "explanation": "CSMA/CD (Carrier Sense Multiple Access with Collision Detection) là phương pháp truy nhập ngẫu nhiên của mạng Ethernet chuẩn IEEE 802.3, được thiết kế cho mạng có cấu trúc hình BUS (đường trục dùng chung). Mạng hình vòng (RING) sử dụng cơ chế chuyển thẻ bài (Token Ring)."
       },
       {
         "id": 1223,
@@ -8789,8 +8789,8 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Tạo đường truyền tin cậy",
           "Câu A và B đều đúng"
         ],
-        "correct": 3,
-        "explanation": "Tầng liên kết dữ liệu có nhiệm vụ cơ bản là đóng gói datagram từ tầng mạng vào các khung (Frame) để truyền qua liên kết vật lý. Lưu ý: Đáp án ngân hàng PTIT chọn D (cả A và B), tuy nhiên theo chuẩn mô hình OSI chặt chẽ, việc mã hóa các bit thành tín hiệu vật lý (phương án B) thuộc trách nhiệm của tầng Vật lý (Physical Layer), còn phương án A mới là dịch vụ đặc trưng của tầng Liên kết dữ liệu."
+        "correct": 0,
+        "explanation": "Chức năng đặc trưng của tầng Liên kết dữ liệu (Data Link Layer – tầng 2) là đóng gói gói tin từ tầng mạng vào các khung (Frame) để truyền qua liên kết. Việc mã hóa các bit thành tín hiệu vật lý thuộc trách nhiệm của tầng Vật lý (Layer 1)."
       },
       {
         "id": 1236,
@@ -9231,8 +9231,8 @@ window.MMT_QUESTIONS_BUNDLE = {
           "DLC",
           "Tất cả phương án trên"
         ],
-        "correct": 3,
-        "explanation": "Đáp án ngân hàng PTIT đánh dấu phương án D (Tất cả phương án trên). Lưu ý về mặt lý thuyết chuẩn: Trong 3 giao thức trên, chỉ có TCP/IP là giao thức có khả năng định tuyến (routable) để hoạt động trên mạng diện rộng WAN, còn NetBEUI và DLC là các giao thức không định tuyến (non-routable), vốn chỉ dùng trong phạm vi mạng cục bộ LAN."
+        "correct": 0,
+        "explanation": "Trong các giao thức đã cho, chỉ có TCP/IP là giao thức có khả năng định tuyến (routable) để hoạt động xuyên suốt trên mạng diện rộng WAN và Internet. NetBEUI và DLC là các giao thức không định tuyến (non-routable), chỉ dùng trong phạm vi mạng cục bộ LAN."
       },
       {
         "id": 1262,
@@ -9626,8 +9626,8 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Route",
           "Tracert"
         ],
-        "correct": 0,
-        "explanation": "Đáp án tô đỏ trong tài liệu Ngân hàng câu hỏi PTIT là A (Nslookup). Lưu ý thực tế trên Windows: lệnh xác định đường đi (route) của gói tin là Tracert (D), còn Nslookup dùng để tra cứu DNS."
+        "correct": 3,
+        "explanation": "Trên hệ điều hành Windows, lệnh `tracert` (Trace Route) được dùng để xác định đường truyền và liệt kê các router trung gian (hop) mà gói tin đi qua tới đích. Lệnh `nslookup` dùng để tra cứu DNS, `ipconfig` xem cấu hình IP và `route` xem/sửa bảng định tuyến."
       },
       {
         "id": 1285,
@@ -9694,8 +9694,8 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Dùng software để dò Username và Password",
           "Không thể khôi phục mật khẩu mặc định"
         ],
-        "correct": 0,
-        "explanation": "Đáp án tô đỏ trong tài liệu Ngân hàng câu hỏi PTIT là A. Lưu ý thực tế: để khôi phục mật khẩu mặc định khi quên mật khẩu đã đổi trên ADSL Router, cần nhấn giữ nút Reset phần cứng (B)."
+        "correct": 1,
+        "explanation": "Khi quên mật khẩu quản trị đã thay đổi trên ADSL Router, cách khôi phục về cấu hình và mật khẩu mặc định của nhà sản xuất là cấp điện cho thiết bị rồi nhấn giữ nút Reset phần cứng trong khoảng 10–15 giây (Factory Reset)."
       },
       {
         "id": 1289,
@@ -9813,8 +9813,8 @@ window.MMT_QUESTIONS_BUNDLE = {
           "Phương thức yêu cầu POST",
           "A và B"
         ],
-        "correct": 3,
-        "explanation": "Đáp án trong ngân hàng câu hỏi PTIT chọn D (A và B). Trong đó, cơ chế cốt lõi của Web cache (Conditional GET trong HTTP) là dùng cặp tiêu đề `Last-Modified` và `If-Modified-Since` (B) để kiểm tra đối tượng có thay đổi không (nếu không server trả về `304 Not Modified`); lưu ý mã `401 Authorization Required` (A) thực chất thuộc cơ chế xác thực truy cập HTTP."
+        "correct": 1,
+        "explanation": "Cơ chế cốt lõi để cài đặt và xác thực dữ liệu trong Web cache (Conditional GET của HTTP) là cặp trường tiêu đề `Last-Modified` và `If-Modified-Since` (nếu đối tượng chưa thay đổi, server trả về `304 Not Modified`). Mã `401 Authorization Required` thuộc cơ chế xác thực người dùng, không phải Web cache."
       },
       {
         "id": 1296,
