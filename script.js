@@ -842,6 +842,153 @@ function bindEvents() {
       executePagedAction(action, false);
     }
   });
+
+  // Hỗ trợ vuốt ngang trên giao diện mobile (trái -> phải: câu trước, phải -> trái: câu tiếp)
+  initMobileSwipeNavigation();
+}
+
+function initMobileSwipeNavigation() {
+  const swipeZone = dom.mainQuizContainer ? dom.mainQuizContainer.parentElement : null;
+  if (!swipeZone) return;
+
+  let startX = 0;
+  let startY = 0;
+  let startTime = 0;
+  let tracking = false;
+  let directionLocked = null; // 'horizontal' | 'vertical' | null
+  let activeCard = null;
+
+  function resetCardTransform(animate = true) {
+    if (!activeCard) return;
+    activeCard.style.transition = animate ? 'transform 0.18s ease-out' : '';
+    activeCard.style.transform = '';
+    if (animate) {
+      const cardRef = activeCard;
+      setTimeout(() => {
+        if (cardRef) cardRef.style.transition = '';
+      }, 200);
+    }
+  }
+
+  swipeZone.addEventListener('touchstart', (e) => {
+    if (state.viewType !== 'paged' || state.filteredQuestions.length <= 1) return;
+    if (e.touches.length !== 1) {
+      tracking = false;
+      return;
+    }
+    if (dom.settingsPanel && !dom.settingsPanel.classList.contains('hidden')) return;
+
+    const target = e.target;
+    if (!target) return;
+    const tag = target.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+
+    // Bỏ qua nếu đang chạm vào khối code có thanh cuộn ngang (route print, Wireshark...)
+    const pre = target.closest ? target.closest('pre') : null;
+    if (pre && pre.scrollWidth > pre.clientWidth + 2) return;
+
+    const touch = e.touches[0];
+    startX = touch.clientX;
+    startY = touch.clientY;
+    startTime = performance.now();
+    tracking = true;
+    directionLocked = null;
+    activeCard = dom.mainQuizContainer.firstElementChild;
+    if (activeCard) {
+      activeCard.style.transition = 'none';
+    }
+  }, { passive: true });
+
+  swipeZone.addEventListener('touchmove', (e) => {
+    if (!tracking || e.touches.length !== 1) return;
+    const touch = e.touches[0];
+    const dx = touch.clientX - startX;
+    const dy = touch.clientY - startY;
+
+    if (!directionLocked) {
+      if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return;
+      if (Math.abs(dx) > Math.abs(dy) * 1.35) {
+        directionLocked = 'horizontal';
+      } else {
+        directionLocked = 'vertical';
+        tracking = false;
+        resetCardTransform(false);
+        return;
+      }
+    }
+
+    if (directionLocked === 'horizontal' && activeCard) {
+      // Nếu người dùng đang bôi đen văn bản thì không kéo thẻ câu hỏi
+      const sel = window.getSelection ? window.getSelection().toString().trim() : '';
+      if (sel.length > 0) {
+        tracking = false;
+        resetCardTransform(false);
+        return;
+      }
+
+      const canGoPrev = dx > 0 && state.currentIndex > 0;
+      const canGoNext = dx < 0 && state.currentIndex < state.filteredQuestions.length - 1;
+      const factor = (canGoPrev || canGoNext) ? 0.28 : 0.1;
+      const maxOffset = (canGoPrev || canGoNext) ? 56 : 16;
+      const clamped = Math.max(-maxOffset, Math.min(maxOffset, dx * factor));
+      activeCard.style.transform = `translateX(${clamped}px)`;
+    }
+  }, { passive: true });
+
+  swipeZone.addEventListener('touchend', (e) => {
+    if (!tracking) return;
+    tracking = false;
+
+    const touch = e.changedTouches && e.changedTouches[0];
+    if (!touch) {
+      resetCardTransform(true);
+      return;
+    }
+
+    const dx = touch.clientX - startX;
+    const dy = touch.clientY - startY;
+    const elapsed = performance.now() - startTime;
+    const sel = window.getSelection ? window.getSelection().toString().trim() : '';
+
+    const isSwipe =
+      sel.length === 0 &&
+      Math.abs(dx) > Math.abs(dy) * 1.35 &&
+      (Math.abs(dx) >= 55 || (Math.abs(dx) >= 35 && elapsed <= 260));
+
+    if (!isSwipe) {
+      resetCardTransform(true);
+      return;
+    }
+
+    // Trái -> phải (dx > 0): quay về câu trước; Phải -> trái (dx < 0): sang câu tiếp theo
+    if (dx > 0 && state.currentIndex > 0) {
+      state.currentIndex--;
+      renderApp();
+      const newCard = dom.mainQuizContainer.firstElementChild;
+      if (newCard) {
+        newCard.classList.remove('fade-in');
+        newCard.classList.add('slide-in-left');
+      }
+      scrollToQuestion();
+    } else if (dx < 0 && state.currentIndex < state.filteredQuestions.length - 1) {
+      state.currentIndex++;
+      renderApp();
+      const newCard = dom.mainQuizContainer.firstElementChild;
+      if (newCard) {
+        newCard.classList.remove('fade-in');
+        newCard.classList.add('slide-in-right');
+      }
+      scrollToQuestion();
+    } else {
+      resetCardTransform(true);
+    }
+  }, { passive: true });
+
+  swipeZone.addEventListener('touchcancel', () => {
+    tracking = false;
+    directionLocked = null;
+    resetCardTransform(true);
+  }, { passive: true });
 }
 
 function setViewType(type) {
