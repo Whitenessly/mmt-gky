@@ -62,8 +62,34 @@ body {
   to { opacity: 1; transform: translateY(0); }
 }
 
+@keyframes slideInFromRight {
+  from { opacity: 0.25; transform: translateX(28px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInFromLeft {
+  from { opacity: 0.25; transform: translateX(-28px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
 .fade-in {
   animation: fadeIn 0.22s ease-out forwards;
+}
+
+.slide-in-right {
+  animation: slideInFromRight 0.22s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.slide-in-left {
+  animation: slideInFromLeft 0.22s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+#mainQuizContainer {
+  touch-action: pan-y;
+}
+
+#mainQuizContainer pre {
+  touch-action: pan-x pan-y;
 }
 
 .main-quiz-area {
